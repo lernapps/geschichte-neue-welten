@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Fahrten ins Unbekannte
+  en: Voyages into the unknown
+summary:
+  de: Warum Europäer über die Ozeane fuhren und was ihre Eroberungen für die Menschen in Amerika bedeuteten.
+  en: Why Europeans sailed across the oceans and what their conquests meant for the people of the Americas.
+pages: [entdeckungsfahrten]
