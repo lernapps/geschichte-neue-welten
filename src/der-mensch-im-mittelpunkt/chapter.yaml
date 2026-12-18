@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Mensch im Mittelpunkt
+  en: Humans at the centre
+summary:
+  de: "Renaissance und Humanismus, Kunst und Wissenschaft und der Buchdruck: Wie sich um 1500 das Denken veränderte."
+  en: "Renaissance and humanism, art and science and the printing press: how thinking changed around 1500."
+pages:
+  - wiederholung
+  - renaissance-und-humanismus
+  - kunst-und-wissenschaft
+  - buchdruck

@@ -1,0 +1,426 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Renaissance und Humanismus
+  en: Renaissance and humanism
+description:
+  de: Erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom Menschen veränderte.
+  en: Explain what the Renaissance and humanism were and how the view of humans changed.
+competencies:
+  - renaissance-und-humanismus
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Bilder, zwei Sichtweisen
+      en: Two pictures, two views
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Leitfrage dieses Kapitels: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?**
+
+
+            Auf dieser Seite lernst du: Was waren Renaissance und Humanismus, und wie veränderte sich das Bild vom Menschen? Du baust auf dem Kapitel zur Antike und zum Glauben im Mittelalter auf.
+
+            "
+          en:
+            "**Key question of this chapter: What was new about thinking around 1500, and why could it spread so fast?**
+
+
+            On this page you learn: What were the Renaissance and humanism, and how did the view of humans change? You build on what you know about antiquity and about faith in the Middle Ages.
+
+            "
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1350
+            bis: 1550
+            name:
+              de: Renaissance
+              en: Renaissance
+          ereignisse:
+            - name:
+                de: Pico schreibt seine Rede
+                en: Pico writes his speech
+              jahr: 1486
+            - name:
+                de: Gutenberg druckt die Bibel
+                en: Gutenberg prints the Bible
+              jahr: 1455
+          texte:
+            massstab:
+              de: "Maßstab: die großen Epochen"
+              en: "Scale: the great periods"
+            kaestchen:
+              de: " "
+              en: " "
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            satz:
+              de: "Zeitstrahl: Die Renaissance liegt von 1350 bis 1550 am Ende des Mittelalters und am Anfang der Neuzeit."
+              en: "Timeline: The Renaissance lies from 1350 to 1550 at the end of the Middle Ages and the start of modern times."
+        nojs:
+          de: "Zeitstrahl: die Renaissance von 1350 bis 1550. Eingetragen: 1455 Gutenberg druckt die Bibel, 1486 Pico schreibt seine Rede."
+          en: "Timeline: the Renaissance from 1350 to 1550. Marked: 1455 Gutenberg prints the Bible, 1486 Pico writes his speech."
+      - type: single-choice
+        id: bild-unterschied
+        text:
+          de: Wodurch wirkt das zweite Bild (Raum mit Fußboden und Fenster) räumlicher als das erste (goldener Hintergrund)?
+          en: What makes the second picture (room with floor and window) look more three-dimensional than the first (golden background)?
+        options:
+          - text:
+              de: Linien laufen auf einen Punkt zu, und Dinge werden nach hinten kleiner.
+              en: Lines run to one point, and things get smaller towards the back.
+            correct: true
+            info:
+              de: Das nennt man Perspektive. Sie lässt das Auge Tiefe sehen.
+              en: This is called perspective. It lets the eye see depth.
+          - text:
+              de: Es hat mehr Gold.
+              en: It has more gold.
+            correct: false
+            info:
+              de: Gold gibt es nur im ersten Bild. Es macht den Hintergrund flach.
+              en: Gold is only in the first picture. It makes the background flat.
+          - text:
+              de: Alle Figuren sind gleich groß.
+              en: All figures are the same size.
+            correct: false
+            info:
+              de: Gleich große Figuren ohne Raum zeigt das erste Bild.
+              en: The first picture shows equally big figures without space.
+        explanation:
+          de: Die Maler der Renaissance zeichneten Räume mit Perspektive. So wirken Menschen und Dinge wie in der Wirklichkeit.
+          en: Renaissance painters drew rooms with perspective. That makes people and things look as in reality.
+        material:
+          - type: figure
+            image: images/bildvergleich.svg
+            alt:
+              de: Zwei Bilder nebeneinander. Das linke hat einen goldenen Hintergrund, flache Figuren und einen Heiligenschein, aber keinen Raum. Das rechte zeigt einen Raum mit Fußboden und Fenster, in dem Linien auf einen Punkt zulaufen, und Menschen, die nach hinten kleiner werden.
+              en: Two pictures side by side. The left one has a golden background, flat figures and a halo but no space. The right one shows a room with a floor and a window in which lines run to one point, and people who get smaller towards the back.
+            caption:
+              de: "Zeichnung (Nachzeichnung des Prinzips, keine Kopie eines Gemäldes): links ein Bild im Stil des Mittelalters, rechts ein Bild im Stil der Renaissance."
+              en: "Drawing (a redrawn principle, not a copy of a painting): on the left a picture in the style of the Middle Ages, on the right one in the style of the Renaissance."
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Was ist neu?
+      en: What is new?
+    blocks:
+      - type: text
+        text:
+          de:
+            "Um 1350 beginnt in Italien die **Renaissance**. Das Wort heißt „Wiedergeburt“: Man wollte die Kunst und das Wissen der Antike neu beleben. Reiche Kaufleute und Bankiers in Städten wie Florenz, zum Beispiel die Familie Medici, bezahlten Künstler und Gelehrte.
+
+
+            Gelehrte, die **Humanisten**, lasen antike Texte im Original und fragten: Was kann der Mensch? Sie wollten Bildung für viele und glaubten an die Würde des Menschen. Das nennt man **Humanismus**. Die meisten Humanisten blieben gläubig. Aber der Mensch stand nun mehr im Mittelpunkt als im Mittelalter.
+
+            "
+          en:
+            'Around 1350 the **Renaissance** begins in Italy. The word means "rebirth": People wanted to bring the art and knowledge of antiquity back to life. Rich merchants and bankers in cities such as Florence, for example the Medici family, paid artists and scholars.
+
+
+            Scholars, the **humanists**, read ancient texts in the original and asked: What can humans do? They wanted education for many and believed in human dignity. This is called **humanism**. Most humanists stayed believers. But humans stood more at the centre than in the Middle Ages.
+
+            '
+      - type: definition
+        term:
+          de: Renaissance
+          en: Renaissance
+        explanation:
+          de: Die Zeit ab etwa 1350, in der Menschen in Italien Kunst und Wissen der Antike neu belebten. Das Wort heißt „Wiedergeburt“.
+          en: The time from about 1350 when people in Italy brought the art and knowledge of antiquity back to life. The word means "rebirth".
+      - type: definition
+        term:
+          de: Humanismus
+          en: Humanism
+        explanation:
+          de: Eine Denkweise, die den Menschen, seine Würde und seine Bildung in den Mittelpunkt stellt.
+          en: A way of thinking that puts humans, their dignity and their education at the centre.
+      - type: labelled-figure
+        image: images/bildvergleich.svg
+        alt:
+          de: "Zeichnung zweier Bilder. Marke 1 links: goldener Hintergrund ohne Raum. Marke 2 links: Heiligenschein. Marke 3 rechts: Fluchtpunkt, auf den die Linien des Bodens zulaufen. Marke 4 rechts: Menschen, die nach hinten kleiner werden."
+          en: "Drawing of two pictures. Marker 1 on the left: golden background without space. Marker 2 on the left: halo. Marker 3 on the right: vanishing point to which the lines of the floor run. Marker 4 on the right: people who get smaller towards the back."
+        caption:
+          de: Die Bildzeichnung noch einmal, mit Marken. Links das flache Bild, rechts das Bild mit Perspektive.
+          en: The drawing again, with markers. On the left the flat picture, on the right the picture with perspective.
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        legend: true
+        labels:
+          - marker: "1"
+            x: 50
+            y: 20
+            text:
+              de: "Goldener Hintergrund: kein Raum"
+              en: "Golden background: no space"
+          - marker: "2"
+            x: 50
+            y: 32
+            text:
+              de: "Heiligenschein: das Heilige wird gezeigt"
+              en: "Halo: the holy is shown"
+          - marker: "3"
+            x: 75
+            y: 62
+            text:
+              de: "Fluchtpunkt: hier treffen sich die Linien"
+              en: "Vanishing point: the lines meet here"
+          - marker: "4"
+            x: 62
+            y: 50
+            text:
+              de: Der Mensch wird nach hinten kleiner, wie im Leben
+              en: The person gets smaller towards the back, as in life
+  - type: section
+    id: quelle
+    title:
+      de: Eine Quelle lesen
+      en: Reading a source
+    blocks:
+      - type: text
+        text:
+          de:
+            "Ein Humanist schrieb 1486 eine berühmte Rede. Darin spricht Gott zum ersten Menschen. Das Zitat ist ein Satz aus der Rede.
+
+            "
+          en:
+            "A humanist wrote a famous speech in 1486. In it God speaks to the first human. The quotation is one sentence from the speech.
+
+            "
+      - type: quote
+        text:
+          de: „Wir haben dir keinen festen Platz gegeben und kein Aussehen, das nur dir gehört. Du sollst selbst bestimmen, wer du sein willst.“
+          en: '"We have given you no fixed place and no appearance that belongs only to you. You shall decide for yourself who you want to be."'
+        origin:
+          author:
+            de: Giovanni Pico della Mirandola
+            en: Giovanni Pico della Mirandola
+          work:
+            de: Rede über die Würde des Menschen
+            en: Oration on the Dignity of Man
+          year: 1486
+        source:
+          de: eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt
+          en: own translation from the Latin, in the sense of the text and shortened
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Picos Satz
+          en: Source card for Pico's sentence
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus einer Rede, in der Gott zum ersten Menschen spricht
+              en: A sentence from a speech in which God speaks to the first human
+          - - de: Wer?
+              en: Who?
+            - de: Giovanni Pico della Mirandola, italienischer Gelehrter und Humanist
+              en: Giovanni Pico della Mirandola, Italian scholar and humanist
+          - - de: Wann?
+              en: When?
+            - de: "1486"
+              en: "1486"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gelehrte Männer, die darüber streiten sollten
+              en: For learned men who were meant to debate it
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte zeigen, dass der Mensch Würde hat und frei wählen kann.
+              en: He wanted to show that humans have dignity and can choose freely.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: Er schrieb den Text, damit andere ihn lesen."
+              en: "Tradition: He wrote the text so that others would read it."
+      - type: single-choice
+        id: pico-sinn
+        text:
+          de: Was sagt Pico über den Menschen?
+          en: What does Pico say about humans?
+        options:
+          - text:
+              de: Der Mensch kann selbst bestimmen, was er aus sich macht.
+              en: Humans can decide for themselves what they make of themselves.
+            correct: true
+            info:
+              de: "So steht es im Satz: Der Mensch hat keinen festen Platz und wählt selbst."
+              en: "That is what the sentence says: Humans have no fixed place and choose for themselves."
+          - text:
+              de: Jeder Mensch hat seinen festen Platz in der Welt von Geburt an.
+              en: Every human has a fixed place in the world from birth.
+            correct: false
+            info:
+              de: "Das sagt Pico gerade nicht. Er sagt: kein fester Platz."
+              en: "Pico says exactly the opposite: no fixed place."
+          - text:
+              de: Nur Gelehrte dürfen selbst bestimmen.
+              en: Only scholars may decide for themselves.
+            correct: false
+            info:
+              de: Davon steht nichts im Satz. Er spricht vom Menschen allgemein.
+              en: The sentence says nothing of that. It speaks of humans in general.
+        explanation:
+          de: "Der Satz zeigt das neue Bild vom Menschen: Er ist frei und kann sich entwickeln."
+          en: "The sentence shows the new view of humans: they are free and can develop."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: begriffe
+        text:
+          de: Ordne jedem Begriff zu, was er bedeutet.
+          en: Match each term with its meaning.
+        pairs:
+          - left:
+              de: Renaissance
+              en: Renaissance
+            right:
+              de: Wiedergeburt von Kunst und Wissen der Antike
+              en: Rebirth of the art and knowledge of antiquity
+          - left:
+              de: Humanismus
+              en: Humanism
+            right:
+              de: Der Mensch und seine Bildung stehen im Mittelpunkt.
+              en: Humans and their education stand at the centre.
+          - left:
+              de: Medici
+              en: Medici
+            right:
+              de: Reiche Familie in Florenz, die Künstler bezahlte
+              en: Rich family in Florence that paid artists
+          - left:
+              de: Perspektive
+              en: Perspective
+            right:
+              de: Darstellung von Tiefe in einem Bild
+              en: A way to show depth in a picture
+        explanation:
+          de: Die Renaissance ist die Zeit, der Humanismus die Denkweise. Die Medici gaben Geld, die Perspektive ist ein Mittel der Maler.
+          en: The Renaissance is the time, humanism the way of thinking. The Medici gave money, perspective is a tool of painters.
+        distractors:
+          - de: Eine Burg im Mittelalter
+            en: A castle in the Middle Ages
+      - type: multiple-choice
+        id: renaissance-merkmale
+        text:
+          de: Woran erkennt man die Renaissance? Wähle alles, was stimmt.
+          en: How do you recognise the Renaissance? Choose everything that is right.
+        options:
+          - text:
+              de: Man liest und bewundert antike Schriften.
+              en: Ancient writings are read and admired.
+            correct: true
+            info:
+              de: "Das ist der Kern: die Antike neu entdecken."
+              en: "That is the core: rediscovering antiquity."
+          - text:
+              de: Maler zeigen Tiefe mit Perspektive.
+              en: Painters show depth with perspective.
+            correct: true
+            info:
+              de: Das war eine neue Technik.
+              en: This was a new technique.
+          - text:
+              de: Reiche Kaufleute bezahlen Künstler.
+              en: Rich merchants pay artists.
+            correct: true
+            info:
+              de: Zum Beispiel die Medici in Florenz.
+              en: For example the Medici in Florence.
+          - text:
+              de: Alle Menschen sollen nur den Glauben des Pfarrers übernehmen.
+              en: Everybody should simply take over the priest's belief.
+            correct: false
+            info:
+              de: Humanisten wollten selbst lesen und denken.
+              en: Humanists wanted to read and think for themselves.
+        explanation:
+          de: Antike, Perspektive und Geld der Kaufleute gehören zusammen.
+          en: Antiquity, perspective and merchants' money belong together.
+      - type: true-false
+        id: nur-kunst
+        text:
+          de: In der Renaissance spielte der Glaube keine Rolle mehr.
+          en: In the Renaissance faith no longer played a role.
+        answer: false
+        explanation:
+          de: Die meisten Humanisten blieben gläubig. Sie fragten aber mehr nach dem Menschen.
+          en: Most humanists stayed believers. But they asked more about humans.
+      - type: single-choice
+        id: wo-begann
+        text:
+          de: Wo begann die Renaissance?
+          en: Where did the Renaissance begin?
+        options:
+          - text:
+              de: In Italien
+              en: In Italy
+            correct: true
+            info:
+              de: Zum Beispiel in Florenz.
+              en: For example in Florence.
+          - text:
+              de: In England
+              en: In England
+            correct: false
+            info:
+              de: England kam später dazu.
+              en: England followed later.
+          - text:
+              de: In Amerika
+              en: In America
+            correct: false
+            info:
+              de: Von Europa aus gesehen war Amerika um 1350 noch unbekannt.
+              en: Seen from Europe, America was still unknown around 1350.
+        explanation:
+          de: Die reichen Städte Italiens waren der Anfang.
+          en: The rich cities of Italy were the start.

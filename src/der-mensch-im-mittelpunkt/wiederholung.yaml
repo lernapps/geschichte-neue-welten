@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap:
+  - geschichte/erbe-der-antike
+  - geschichte/glaube-im-mittelalter
+blocks:
+  - type: text
+    text:
+      de: "Kannst du das schon? Du brauchst es für dieses Kapitel.
+
+
+        **Erbe der Antike:** Ich kann Spuren der griechischen und römischen Antike in unserer Kultur zeigen, zum Beispiel in Sprache, Bauwerken, Recht und Politik. Beispiel: Viele Wörter, Säulen an Gebäuden und Ideen der Demokratie kommen aus der Antike.
+
+
+        **Glaube und Kirche im Mittelalter:** Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten. Beispiel: Die Kirche prägte den Alltag, die Bildung und das Bild von der Welt. Gelehrte waren oft Geistliche.
+
+        "
+      en: "Can you do this already? You need it for this chapter.
+
+
+        **The legacy of antiquity:** I can show traces of Greek and Roman antiquity in our culture, for example in language, buildings, law and politics. Example: Many words, columns on buildings and ideas of democracy come from antiquity.
+
+
+        **Faith and church in the Middle Ages:** I can explain what role the Christian faith and the church played in the lives of people in the Middle Ages. Example: The church shaped daily life, education and the view of the world. Scholars were often clergy.
+
+        "

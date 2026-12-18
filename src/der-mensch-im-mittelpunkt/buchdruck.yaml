@@ -1,0 +1,404 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gutenbergs Buchdruck
+  en: Gutenberg's printing press
+description:
+  de: Erklären, wie Gutenbergs Buchdruck die Verbreitung von Wissen und Meinungen veränderte.
+  en: Explain how Gutenberg's printing press changed the spread of knowledge and opinions.
+competencies:
+  - buchdruck
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wie entsteht eine Druckseite?
+      en: How does a printed page come about?
+    blocks:
+      - type: text
+        text:
+          de:
+            "Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der ersten Seite auf: Menschen wollten wissen und lesen.
+
+
+            Die Bildfolge zeigt fünf Schritte. Schau sie dir an.
+
+            "
+          en:
+            "On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the first page: People wanted to know and to read.
+
+
+            The picture series shows five steps. Look at it.
+
+            "
+      - type: labelled-figure
+        image: images/buchdruck-schritte.svg
+        alt:
+          de: "Fünf Bilder nebeneinander. Marke 1: Eine Form, in die flüssiges Metall tropft: Lettern gießen. Marke 2: Eine Reihe kleiner Metallstäbe mit Buchstaben: Lettern zu Zeilen setzen. Marke 3: Eine Walze mit Farbe über dem Satz: einfärben. Marke 4: Eine Spindelpresse: pressen. Marke 5: Ein Blatt mit Textzeilen: der fertige Bogen."
+          en: "Five pictures side by side. Marker 1: A mould into which liquid metal drips: casting type. Marker 2: A row of small metal bars with letters: setting type in lines. Marker 3: A dabber with ink above the type: inking. Marker 4: A screw press: pressing. Marker 5: A sheet with lines of text: the finished sheet."
+        caption:
+          de: "Zeichnung: So entsteht eine Druckseite mit beweglichen Lettern."
+          en: "Drawing: How a printed page is made with movable type."
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        legend: true
+        labels:
+          - marker: "1"
+            x: 10
+            y: 20
+            text:
+              de: Lettern aus Metall gießen
+              en: Cast metal type
+          - marker: "2"
+            x: 30
+            y: 35
+            text:
+              de: Lettern zu Zeilen setzen
+              en: Set type in lines
+          - marker: "3"
+            x: 50
+            y: 40
+            text:
+              de: Den Satz mit Farbe einfärben
+              en: Ink the type
+          - marker: "4"
+            x: 70
+            y: 45
+            text:
+              de: Ein Blatt in der Presse auf den Satz drücken
+              en: Press a sheet onto the type
+          - marker: "5"
+            x: 90
+            y: 55
+            text:
+              de: Der fertige Bogen mit Text
+              en: The finished printed sheet
+  - type: section
+    id: erklaerung
+    title:
+      de: Was änderte sich?
+      en: What changed?
+    blocks:
+      - type: text
+        text:
+          de:
+            "Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe war ein kleines Stück Metall. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
+
+
+            Danach gab es bald in vielen Städten Druckereien. Bücher und Flugblätter wurden billiger. Mehr Menschen konnten lesen. Wissen und Meinungen verbreiteten sich schneller als je zuvor.
+
+            "
+          en:
+            "Before 1450 monks and scribes copied books by hand. That took months and cost a lot. Around 1450 **Johannes Gutenberg** developed **printing with movable type** in Mainz. Each letter was a small piece of metal. The letters could be put together again and again. His famous Bible was made around 1455.
+
+
+            Soon there were print shops in many towns. Books and leaflets became cheaper. More people could read. Knowledge and opinions spread faster than ever.
+
+            "
+      - type: definition
+        term:
+          de: Buchdruck
+          en: Printing
+        explanation:
+          de: Das Herstellen vieler gleicher Seiten mit beweglichen Buchstaben aus Metall, Farbe und einer Presse.
+          en: Making many identical pages with movable metal letters, ink and a press.
+      - type: definition
+        term:
+          de: Flugblatt
+          en: Leaflet
+        explanation:
+          de: Ein einzelnes gedrucktes Blatt mit Nachrichten oder einer Meinung, das schnell verteilt wurde.
+          en: A single printed sheet with news or an opinion that was handed out quickly.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                "Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. Neu waren die beweglichen Metall-Lettern. Mit ihnen konnte man schnell viele verschiedene Seiten setzen.
+
+                "
+              en:
+                "Gutenberg did not invent printing as such. Woodblock printing already existed. New were the movable metal letters. With them one could set many different pages quickly.
+
+                "
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: druckschritte
+        text:
+          de: Bringe die Schritte des Buchdrucks in die richtige Reihenfolge, den ersten zuerst.
+          en: Put the steps of printing in the right order, the first first.
+        items:
+          - de: Man gießt Buchstaben aus Metall.
+            en: Letters are cast from metal.
+          - de: Man setzt die Buchstaben zu Zeilen zusammen.
+            en: The letters are set together in lines.
+          - de: Man färbt die Buchstaben mit Farbe ein.
+            en: The letters are inked.
+          - de: Man drückt ein Blatt Papier in der Presse auf die Buchstaben.
+            en: A sheet of paper is pressed onto the letters in the press.
+          - de: Man hängt den bedruckten Bogen zum Trocknen auf.
+            en: The printed sheet is hung up to dry.
+        explanation:
+          de: Erst braucht man die Lettern, dann den Satz, dann Farbe und Presse. Zuletzt trocknet der Bogen.
+          en: First you need the type, then the set page, then ink and press. Last the sheet dries.
+      - type: single-choice
+        id: neu-bei-gutenberg
+        text:
+          de: Was war bei Gutenberg wirklich neu?
+          en: What was really new with Gutenberg?
+        options:
+          - text:
+              de: Bewegliche Buchstaben aus Metall
+              en: Movable letters made of metal
+            correct: true
+            info:
+              de: Damit konnte man schnell neue Seiten setzen.
+              en: With them one could set new pages quickly.
+          - text:
+              de: Das Drucken überhaupt
+              en: Printing as such
+            correct: false
+            info:
+              de: Holzdruck gab es schon vorher.
+              en: Woodblock printing existed before.
+          - text:
+              de: Das Papier
+              en: Paper
+            correct: false
+            info:
+              de: Papier kannte man schon.
+              en: Paper was already known.
+        explanation:
+          de: Die beweglichen Metall-Lettern waren die Neuerung.
+          en: The movable metal letters were the innovation.
+      - type: multiple-choice
+        id: folgen
+        text:
+          de: Was änderte sich durch den Buchdruck? Wähle alles, was stimmt.
+          en: What changed because of printing? Choose everything that is right.
+        options:
+          - text:
+              de: Bücher wurden billiger.
+              en: Books became cheaper.
+            correct: true
+            info:
+              de: Viele Kopien entstanden schneller.
+              en: Many copies were made faster.
+          - text:
+              de: Meinungen verbreiteten sich schneller.
+              en: Opinions spread faster.
+            correct: true
+            info:
+              de: Zum Beispiel auf Flugblättern.
+              en: For example on leaflets.
+          - text:
+              de: Mehr Menschen konnten lesen und lernen.
+              en: More people could read and learn.
+            correct: true
+            info:
+              de: Es gab mehr Lesestoff.
+              en: There was more to read.
+          - text:
+              de: Es gab ab sofort keine Schreiber mehr.
+              en: From then on there were no scribes.
+            correct: false
+            info:
+              de: Das ging nur langsam. Handschriften gab es noch lange.
+              en: This happened only slowly. Manuscripts existed for a long time.
+        explanation:
+          de: Billigere Bücher und schnelle Verbreitung veränderten die Welt.
+          en: Cheaper books and fast spreading changed the world.
+      - type: number
+        id: abstand
+        text:
+          de: Gutenbergs Bibel entstand um 1455. Kolumbus landete 1492 in Amerika. Wie viele Jahre liegen dazwischen?
+          en: Gutenberg's Bible was made around 1455. Columbus landed in America in 1492. How many years lie between?
+        answer: 37
+        tolerance: 0
+        explanation:
+          de: 1492 minus 1455 sind 37 Jahre. Die Ideen der Renaissance und der Buchdruck waren also schon da, als die Schiffe aufbrachen.
+          en: 1492 minus 1455 is 37 years. So the ideas of the Renaissance and printing were already there when the ships set out.
+        unit:
+          de: Jahre
+          en: years
+        mistakes:
+          - answer: 47
+            message:
+              de: Du hast dich bei der Zehnerstelle verrechnet. Rechne 1492 minus 1455.
+              en: You slipped at the tens place. Calculate 1492 minus 1455.
+      - type: true-false
+        id: gutenberg-erfinder
+        text:
+          de: Gutenberg erfand das Drucken überhaupt.
+          en: Gutenberg invented printing as such.
+        answer: false
+        explanation:
+          de: Neu waren die beweglichen Metall-Lettern, nicht das Drucken.
+          en: What was new were the movable metal letters, not printing.
+  - type: section
+    id: heute
+    title:
+      de: Und heute? Buchdruck und Internet
+      en: And today? Printing and the internet
+    blocks:
+      - type: text
+        text:
+          de: "Der Buchdruck verbreitete Wissen schnell. Heute tut das Internet. Vergleiche beide.
+
+            "
+          en: "Printing spread knowledge fast. Today the internet does. Compare the two.
+
+            "
+      - type: table
+        caption:
+          de: Buchdruck um 1500 und Internet heute
+          en: Printing around 1500 and the internet today
+        header:
+          - de: Frage
+            en: Question
+          - de: Buchdruck um 1500
+            en: Printing around 1500
+          - de: Internet heute
+            en: Internet today
+        rowHeaders: true
+        rows:
+          - - de: Wie schnell kommt etwas an?
+              en: How fast does it arrive?
+            - de: Tage und Wochen
+              en: Days and weeks
+            - de: Sekunden
+              en: Seconds
+          - - de: Wer kann veröffentlichen?
+              en: Who can publish?
+            - de: Wer eine Druckerei hat oder bezahlt
+              en: Those who own or pay a print shop
+            - de: Fast jeder mit einem Gerät
+              en: Almost anyone with a device
+          - - de: Wissen wir, wer es schrieb?
+              en: Do we know who wrote it?
+            - de: Meist ja, die Drucker nannten sich oft.
+              en: Mostly yes, printers often named themselves.
+            - de: Oft nicht. Man muss prüfen.
+              en: Often not. You have to check.
+      - type: multiple-choice
+        id: internet-vergleich
+        text:
+          de: Was haben Buchdruck und Internet gemeinsam? Wähle alles, was stimmt.
+          en: What do printing and the internet have in common? Choose everything that is right.
+        options:
+          - text:
+              de: Beide verbreiten Wissen und Meinungen schnell.
+              en: Both spread knowledge and opinions fast.
+            correct: true
+            info:
+              de: Das ist der Kern.
+              en: That is the core.
+          - text:
+              de: Bei beiden muss man prüfen, ob etwas stimmt.
+              en: With both you have to check whether something is true.
+            correct: true
+            info:
+              de: Gedrucktes und Gepostetes kann falsch sein.
+              en: Printed and posted things can be wrong.
+          - text:
+              de: Beide gibt es nur mit Strom.
+              en: Both only work with electricity.
+            correct: false
+            info:
+              de: Gedruckt wurde von Hand mit einer Presse.
+              en: Printing was done by hand with a press.
+        explanation:
+          de: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
+          en: Both spread fast, and both need critical reading.
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Leitfrage: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?** Du hast jetzt Belege.
+
+            "
+          en:
+            "**Key question: What was new about thinking around 1500, and why could it spread so fast?** Now you have evidence.
+
+            "
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: Was belegt die Antwort auf die Leitfrage? Wähle alles, was hilft.
+          en: What supports the answer to the key question? Choose everything that helps.
+        options:
+          - text:
+              de: "Pico: Der Mensch bestimmt selbst, was er aus sich macht."
+              en: "Pico: Humans decide for themselves what they make of themselves."
+            correct: true
+            info:
+              de: Das zeigt das neue Bild vom Menschen.
+              en: This shows the new view of humans.
+          - text:
+              de: Kopernikus fragte, ob sich die Erde bewegt.
+              en: Copernicus asked whether the Earth moves.
+            correct: true
+            info:
+              de: "Das zeigt: Man fragte und rechnete nach."
+              en: "This shows: People asked and calculated."
+          - text:
+              de: Gutenbergs Lettern machten Bücher billiger.
+              en: Gutenberg's type made books cheaper.
+            correct: true
+            info:
+              de: Das zeigt, warum sich Neues schnell verbreitete.
+              en: This shows why new things spread fast.
+          - text:
+              de: Es gab damals schon das Internet.
+              en: The internet already existed.
+            correct: false
+            info:
+              de: Das ist falsch, es gab Druckerpressen.
+              en: That is wrong; there were printing presses.
+        explanation:
+          de: Neues Menschenbild, Fragen und Druck gehören zusammen.
+          en: A new view of humans, questions and printing belong together.
+      - type: single-choice
+        id: urteil-art
+        text:
+          de: Welche Antwort auf die Leitfrage passt am besten?
+          en: Which answer to the key question fits best?
+        options:
+          - text:
+              de: Neu war, dass Menschen selbst fragten und beobachteten, und der Buchdruck brachte ihre Ideen schnell zu vielen.
+              en: What was new was that people asked and observed for themselves, and printing brought their ideas quickly to many.
+            correct: true
+            info:
+              de: Das verbindet Denken und Verbreitung.
+              en: This joins thinking and spreading.
+          - text:
+              de: Neu war nur die Kunst, über das Denken lässt sich nichts sagen.
+              en: Only art was new; nothing can be said about thinking.
+            correct: false
+            info:
+              de: Kopernikus und Pico zeigen neues Denken.
+              en: Copernicus and Pico show new thinking.
+          - text:
+              de: Neu war nur der Buchdruck, das Denken blieb wie im Mittelalter.
+              en: Only printing was new; thinking stayed as in the Middle Ages.
+            correct: false
+            info:
+              de: Das Menschenbild hatte sich gewandelt.
+              en: The view of humans had changed.
+        explanation:
+          de: Eine gute Antwort nennt Denken und Verbreitung.
+          en: A good answer names thinking and spreading.
