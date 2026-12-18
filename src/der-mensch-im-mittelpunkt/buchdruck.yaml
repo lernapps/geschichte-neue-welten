@@ -235,15 +235,33 @@ blocks:
             message:
               de: Du hast dich bei der Zehnerstelle verrechnet. Rechne 1492 minus 1455.
               en: You slipped at the tens place. Calculate 1492 minus 1455.
-      - type: true-false
-        id: gutenberg-erfinder
+      - type: matching
+        id: gutenberg-neu
         text:
-          de: Gutenberg erfand das Drucken überhaupt.
-          en: Gutenberg invented printing as such.
-        answer: false
+          de: "Ordne zu: Was gab es schon, was war neu, und was entstand um 1455?"
+          en: "Match: What already existed, what was new, and what was made around 1455?"
+        pairs:
+          - left:
+              de: Holzdruck
+              en: Woodblock printing
+            right:
+              de: gab es schon vor Gutenberg
+              en: existed before Gutenberg
+          - left:
+              de: Bewegliche Metall-Lettern
+              en: Movable metal type
+            right:
+              de: Neuerung von Gutenberg
+              en: Gutenberg's innovation
+          - left:
+              de: Gutenberg-Bibel
+              en: Gutenberg Bible
+            right:
+              de: entstand in Mainz um 1455
+              en: made in Mainz around 1455
         explanation:
-          de: Neu waren die beweglichen Metall-Lettern, nicht das Drucken.
-          en: What was new were the movable metal letters, not printing.
+          de: Neu waren die beweglichen Metall-Lettern, nicht das Drucken selbst.
+          en: What was new were the movable metal letters, not printing itself.
   - type: section
     id: heute
     title:
