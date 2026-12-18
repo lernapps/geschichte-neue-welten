@@ -1,0 +1,369 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Fugger
+  en: The Fuggers
+description:
+  de: Am Beispiel der Fugger erklären, wie Kaufleute mit Handel, Bergbau und Bankgeschäften reich und politisch mächtig wurden.
+  en: Explain with the Fuggers how merchants became rich and politically powerful through trade, mining and banking.
+competencies:
+  - fugger
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Kaufmann und der Kaiser
+      en: A merchant and the emperor
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Leitfrage dieses Kapitels: Wie machte Geld Kaufleute mächtig, und wer zahlte den Preis des Welthandels?**
+
+
+            Auf dieser Seite lernst du: Wie wurden die Fugger reich und mächtig? Du baust auf dem Fernhandel des Mittelalters auf.
+
+            "
+          en:
+            "**Key question of this chapter: How did money make merchants powerful, and who paid the price of world trade?**
+
+
+            On this page you learn: How did the Fuggers become rich and powerful? You build on the long-distance trade of the Middle Ages.
+
+            "
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1450
+            bis: 1550
+            name:
+              de: Die Fugger
+              en: The Fuggers
+          ereignisse:
+            - name:
+                de: Karl V. wird Kaiser
+                en: Charles V becomes emperor
+              jahr: 1519
+            - name:
+                de: Fuggerei gegründet
+                en: Fuggerei founded
+              jahr: 1521
+            - name:
+                de: Fuggers Brief an Karl V.
+                en: Fugger's letter to Charles V
+              jahr: 1523
+          texte:
+            massstab:
+              de: "Maßstab: die großen Epochen"
+              en: "Scale: the great periods"
+            kaestchen:
+              de: " "
+              en: " "
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            satz:
+              de: "Zeitstrahl: Die Fugger werden von 1450 bis 1550 mächtig, am Anfang der Neuzeit."
+              en: "Timeline: The Fuggers grow powerful from 1450 to 1550, at the start of modern times."
+        nojs:
+          de: "Zeitstrahl von 1450 bis 1550. Eingetragen: 1519 Karl V. wird Kaiser, 1521 Fuggerei gegründet, 1523 Fuggers Brief an Karl V."
+          en: "Timeline from 1450 to 1550. Marked: 1519 Charles V becomes emperor, 1521 Fuggerei founded, 1523 Fugger's letter to Charles V."
+      - type: timeline
+        events:
+          - date: 1459
+            title:
+              de: Jakob Fugger wird in Augsburg geboren
+              en: Jakob Fugger is born in Augsburg
+          - date: 1519
+            title:
+              de: Fugger leiht Geld für die Wahl Karls V. zum Kaiser
+              en: Fugger lends money for the election of Charles V as emperor
+          - date: 1521
+            title:
+              de: Fugger gründet die Fuggerei für arme Menschen
+              en: Fugger founds the Fuggerei for poor people
+          - date: 1525
+            title:
+              de: Jakob Fugger stirbt
+              en: Jakob Fugger dies
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie wurde man so reich?
+      en: How did one get so rich?
+    blocks:
+      - type: text
+        text:
+          de:
+            "Die Familie **Fugger** aus Augsburg begann als Tuchhändler. **Jakob Fugger** (1459 bis 1525) machte sie reich. Er kaufte Anteile an Silber- und Kupferbergwerken. Er verlieh auch Geld an Herrscher, das nennt man **Kredit**. Dafür bekam er Zinsen und Rechte an Bergwerken als Sicherheit.
+
+
+            1519 wurde Karl V. Kaiser. Die Kurfürsten ließen sich ihre Stimme bezahlen. Fugger lieh Karl den größten Teil des Geldes. Wer dem Kaiser Geld leiht, hat Einfluss. 1521 gründete Jakob Fugger die **Fuggerei**, eine Siedlung für arme Augsburger. Die Jahresmiete bleibt bis heute ein rheinischer Gulden, das sind weniger als ein Euro.
+
+            "
+          en:
+            "The **Fugger** family from Augsburg began as cloth merchants. **Jakob Fugger** (1459 to 1525) made them rich. He bought shares in silver and copper mines. He also lent money to rulers, which is called a **loan** or **credit**. In return he got interest and rights to mines as security.
+
+
+            In 1519 Charles V became emperor. The electors had their votes paid for. Fugger lent Charles the largest part of the money. Whoever lends the emperor money has influence. In 1521 Jakob Fugger founded the **Fuggerei**, a settlement for poor people of Augsburg. The yearly rent is still one Rhenish guilder, which is less than one euro.
+
+            "
+      - type: definition
+        term:
+          de: Kredit
+          en: Credit
+        explanation:
+          de: Geld, das man leiht und später mit Zinsen zurückzahlen muss.
+          en: Money that you borrow and have to pay back later with interest.
+      - type: definition
+        term:
+          de: Bergbau
+          en: Mining
+        explanation:
+          de: Das Graben von Erz, zum Beispiel Silber und Kupfer, aus der Erde.
+          en: Digging ore, for example silver and copper, out of the earth.
+      - type: table
+        caption:
+          de: Wie das Geld der Fugger wuchs
+          en: How the Fuggers' money grew
+        header:
+          - de: Schritt
+            en: Step
+          - de: Was geschah?
+            en: What happened?
+        rowHeaders: true
+        rows:
+          - - de: Handel
+              en: Trade
+            - de: Tuch und andere Waren bringen Gewinn.
+              en: Cloth and other goods bring profit.
+          - - de: Bergbau
+              en: Mining
+            - de: Anteile an Silber- und Kupferbergwerken bringen noch mehr Gewinn.
+              en: Shares in silver and copper mines bring even more profit.
+          - - de: Kredit
+              en: Credit
+            - de: Das Geld wird an Herrscher verliehen.
+              en: The money is lent to rulers.
+          - - de: Macht
+              en: Power
+            - de: Die Herrscher sind auf Fugger angewiesen.
+              en: The rulers depend on Fugger.
+  - type: section
+    id: quelle
+    title:
+      de: Der Brief an den Kaiser
+      en: The letter to the emperor
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Lena** (Schreiberin im Kontor der Fugger, erfunden): „Jeden Tag schreibe ich Briefe. Wer schuldet uns Geld? Wo liegt Silber bereit? Ohne uns kann der Kaiser seine Soldaten nicht bezahlen.“
+
+
+            Jakob Fugger selbst schrieb 1523 an den Kaiser. Das Zitat ist in heutiges Deutsch übertragen.
+
+            "
+          en:
+            '**Lena** (a clerk in the Fuggers'' counting house, invented): "Every day I write letters. Who owes us money? Where is silver ready? Without us the emperor cannot pay his soldiers."
+
+
+            Jakob Fugger himself wrote to the emperor in 1523. The quotation is rendered in today''s language.
+
+            '
+      - type: quote
+        text:
+          de: „Es ist bekannt und liegt klar vor Augen, dass Eure Majestät die römische Krone ohne meine Hilfe nicht hätte erlangen können. Ich bitte Euch, mir mein Geld mit Zinsen zurückzugeben.“
+          en: '"It is well known and plain to see that Your Majesty could not have gained the Roman crown without my help. I ask you to give me back my money with interest."'
+        origin:
+          author:
+            de: Jakob Fugger (echt)
+            en: Jakob Fugger (real)
+          work:
+            de: Brief an Karl V.
+            en: Letter to Charles V
+          year: 1523
+        source:
+          de: eigene Übertragung ins heutige Deutsch, sinngemäß und gekürzt
+          en: own rendering into modern English, in the sense of the text and shortened
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Fuggers Brief
+          en: Source card for Fugger's letter
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Brief mit einer Forderung an den Kaiser
+              en: A letter with a demand to the emperor
+          - - de: Wer?
+              en: Who?
+            - de: Jakob Fugger, Kaufmann und Bankier aus Augsburg
+              en: Jakob Fugger, merchant and banker from Augsburg
+          - - de: Wann?
+              en: When?
+            - de: "1523"
+              en: "1523"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Kaiser Karl V.
+              en: For Emperor Charles V
+          - - de: Warum?
+              en: Why?
+            - de: Fugger wollte sein verliehenes Geld mit Zinsen zurück.
+              en: Fugger wanted his lent money back with interest.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: Ein Brief im Alltag, nicht für spätere Leser geschrieben."
+              en: "Remnant: A letter of everyday business, not written for later readers."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: reichtum
+        text:
+          de: Womit wurden die Fugger reich? Wähle alles, was stimmt.
+          en: How did the Fuggers become rich? Choose everything that is right.
+        options:
+          - text:
+              de: Mit dem Handel von Tuch und anderen Waren
+              en: With trading cloth and other goods
+            correct: true
+            info:
+              de: Hier begann die Familie.
+              en: This is where the family began.
+          - text:
+              de: Mit Bergwerken für Silber und Kupfer
+              en: With mines for silver and copper
+            correct: true
+            info:
+              de: Das brachte großen Gewinn.
+              en: This brought great profit.
+          - text:
+              de: Mit Krediten an Herrscher
+              en: With loans to rulers
+            correct: true
+            info:
+              de: Dafür gab es Zinsen und Rechte.
+              en: They brought interest and rights.
+          - text:
+              de: Mit der Eroberung fremder Länder
+              en: With conquering foreign countries
+            correct: false
+            info:
+              de: Das taten die Spanier, nicht die Fugger.
+              en: The Spaniards did that, not the Fuggers.
+        explanation:
+          de: Handel, Bergbau und Kredite zusammen machten die Fugger reich.
+          en: Trade, mining and credit together made the Fuggers rich.
+      - type: single-choice
+        id: brief-sinn
+        text:
+          de: Was zeigt Fuggers Brief über sein Verhältnis zum Kaiser?
+          en: What does Fugger's letter show about his relationship with the emperor?
+        options:
+          - text:
+              de: Der Kaiser war von Fuggers Geld abhängig.
+              en: The emperor depended on Fugger's money.
+            correct: true
+            info:
+              de: "Fugger betont: Ohne meine Hilfe keine Krone."
+              en: "Fugger stresses: Without my help no crown."
+          - text:
+              de: Fugger war ein Diener ohne Einfluss.
+              en: Fugger was a servant without influence.
+            correct: false
+            info:
+              de: Er forderte selbstbewusst sein Geld.
+              en: He confidently demanded his money.
+          - text:
+              de: Der Kaiser hatte alles bezahlt.
+              en: The emperor had paid everything.
+            correct: false
+            info:
+              de: Fugger bittet ja um Rückzahlung.
+              en: Fugger is asking for repayment.
+        explanation:
+          de: "Der Brief zeigt: Geld bedeutet Macht."
+          en: "The letter shows: Money means power."
+      - type: ordering
+        id: aufstieg
+        text:
+          de: Bringe den Aufstieg in die richtige Reihenfolge, den Anfang zuerst.
+          en: Put the rise in the right order, the beginning first.
+        items:
+          - de: Die Familie handelt mit Tuch.
+            en: The family trades in cloth.
+          - de: Jakob kauft Anteile an Silber- und Kupferbergwerken.
+            en: Jakob buys shares in silver and copper mines.
+          - de: Er leiht Herrschern Geld.
+            en: He lends rulers money.
+          - de: Er finanziert die Wahl Karls V. zum Kaiser.
+            en: He finances the election of Charles V as emperor.
+        explanation:
+          de: Erst Handel, dann Bergbau, dann Kredite, zuletzt die Kaiserwahl.
+          en: First trade, then mining, then credit, finally the imperial election.
+      - type: true-false
+        id: nur-kaufleute
+        text:
+          de: Die Fugger verliehen Geld nur an andere Kaufleute.
+          en: The Fuggers lent money only to other merchants.
+        answer: false
+        explanation:
+          de: Sie verliehen es auch an Könige und Kaiser.
+          en: They also lent it to kings and emperors.
+      - type: number
+        id: alter
+        text:
+          de: Jakob Fugger lebte von 1459 bis 1525. Wie viele Jahre wurde er ungefähr alt?
+          en: Jakob Fugger lived from 1459 to 1525. About how many years did he live?
+        answer: 66
+        tolerance: 1
+        explanation:
+          de: 1525 minus 1459 sind 66 Jahre.
+          en: 1525 minus 1459 is 66 years.
+        unit:
+          de: Jahre
+          en: years
+        mistakes:
+          - answer: 76
+            message:
+              de: Ziehe 1459 von 1525 ab.
+              en: Subtract 1459 from 1525.
