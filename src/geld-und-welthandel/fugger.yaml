@@ -307,19 +307,19 @@ blocks:
               de: "Fugger betont: Ohne meine Hilfe keine Krone."
               en: "Fugger stresses: Without my help no crown."
           - text:
-              de: Fugger war ein Diener ohne Einfluss.
-              en: Fugger was a servant without influence.
+              de: Fugger bat den Kaiser untertänig um ein Geschenk.
+              en: Fugger humbly asked the emperor for a gift.
             correct: false
             info:
-              de: Er forderte selbstbewusst sein Geld.
-              en: He confidently demanded his money.
+              de: Er forderte sein Geld mit Zinsen zurück.
+              en: He demanded his money back with interest.
           - text:
-              de: Der Kaiser hatte alles bezahlt.
-              en: The emperor had paid everything.
+              de: Der Kaiser hatte Fugger das Geld schon zurückgezahlt.
+              en: The emperor had already paid Fugger back.
             correct: false
             info:
-              de: Fugger bittet ja um Rückzahlung.
-              en: Fugger is asking for repayment.
+              de: Dann hätte Fugger nicht geschrieben.
+              en: Then Fugger would not have written.
         explanation:
           de: "Der Brief zeigt: Geld bedeutet Macht."
           en: "The letter shows: Money means power."
@@ -340,30 +340,69 @@ blocks:
         explanation:
           de: Erst Handel, dann Bergbau, dann Kredite, zuletzt die Kaiserwahl.
           en: First trade, then mining, then credit, finally the imperial election.
-      - type: true-false
-        id: nur-kaufleute
+      - type: single-choice
+        id: sicherheit
         text:
-          de: Die Fugger verliehen Geld nur an andere Kaufleute.
-          en: The Fuggers lent money only to other merchants.
-        answer: false
+          de: Warum nahm Fugger Rechte an Bergwerken als Sicherheit für seine Kredite?
+          en: Why did Fugger take rights to mines as security for his loans?
+        options:
+          - text:
+              de: Konnte der Herrscher nicht zahlen, bekam Fugger das Silber und Kupfer.
+              en: If the ruler could not pay, Fugger got the silver and copper.
+            correct: true
+            info:
+              de: "Sicherheit heißt: Es gibt etwas als Ersatz, wenn das Geld ausbleibt."
+              en: "Security means: There is something in return if the money does not come."
+          - text:
+              de: Die Bergleute sollten dem Herrscher als Soldaten dienen.
+              en: The miners were to serve the ruler as soldiers.
+            correct: false
+            info:
+              de: Davon steht nichts im Text.
+              en: The text says nothing of that.
+          - text:
+              de: Der Kaiser wollte den Bergbau allein für sich behalten.
+              en: The emperor wanted to keep mining for himself alone.
+            correct: false
+            info:
+              de: "Im Gegenteil: Er gab Rechte an Fugger ab."
+              en: "On the contrary: He handed rights to Fugger."
         explanation:
-          de: Sie verliehen es auch an Könige und Kaiser.
-          en: They also lent it to kings and emperors.
-      - type: number
-        id: alter
+          de: Ohne Sicherheit wäre ein Kredit an einen Herrscher riskant.
+          en: Without security a loan to a ruler would be risky.
+      - type: matching
+        id: begriffe-fugger
         text:
-          de: Jakob Fugger lebte von 1459 bis 1525. Wie viele Jahre wurde er ungefähr alt?
-          en: Jakob Fugger lived from 1459 to 1525. About how many years did he live?
-        answer: 66
-        tolerance: 1
+          de: Ordne jedem Begriff zu, was er bedeutet.
+          en: Match each term with its meaning.
+        pairs:
+          - left:
+              de: Kredit
+              en: Credit
+            right:
+              de: Geld, das man leiht und mit Zinsen zurückzahlt
+              en: Money you borrow and pay back with interest
+          - left:
+              de: Bergbau
+              en: Mining
+            right:
+              de: Erz wie Silber und Kupfer aus der Erde holen
+              en: Getting ore such as silver and copper out of the earth
+          - left:
+              de: Fuggerei
+              en: Fuggerei
+            right:
+              de: Siedlung für arme Menschen in Augsburg
+              en: Settlement for poor people in Augsburg
+          - left:
+              de: Kurfürsten
+              en: Electors
+            right:
+              de: Mächtige Fürsten, die den Kaiser wählten
+              en: Powerful princes who chose the emperor
         explanation:
-          de: 1525 minus 1459 sind 66 Jahre.
-          en: 1525 minus 1459 is 66 years.
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 76
-            message:
-              de: Ziehe 1459 von 1525 ab.
-              en: Subtract 1459 from 1525.
+          de: Diese vier Begriffe erklären den Aufstieg der Fugger.
+          en: These four terms explain the rise of the Fuggers.
+        distractors:
+          - de: Ein Schiff der Entdecker
+            en: A ship of the explorers

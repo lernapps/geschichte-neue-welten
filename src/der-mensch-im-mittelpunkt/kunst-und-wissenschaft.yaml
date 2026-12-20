@@ -191,8 +191,8 @@ blocks:
           de: Leonardo zeichnete genau, Michelangelo war Bildhauer, Kopernikus Astronom.
           en: Leonardo drew exactly, Michelangelo was a sculptor, Copernicus an astronomer.
         distractors:
-          - de: Er baute die erste Dampfmaschine.
-            en: He built the first steam engine.
+          - de: Er schrieb die Rede über die Würde des Menschen.
+            en: He wrote the oration on the dignity of man.
       - type: single-choice
         id: kopernikus-neu
         text:
@@ -214,12 +214,12 @@ blocks:
               de: Das wussten Gelehrte schon seit der Antike.
               en: Scholars had known that since antiquity.
           - text:
-              de: Der Mond kreist um die Sonne.
-              en: The Moon circles the Sun.
+              de: Die Sonne dreht sich jeden Tag um die Erde.
+              en: The Sun circles the Earth every day.
             correct: false
             info:
-              de: Der Mond kreist um die Erde.
-              en: The Moon circles the Earth.
+              de: Das war das alte Weltbild, gegen das Kopernikus argumentierte.
+              en: That was the old view that Copernicus argued against.
         explanation:
           de: Neu war die Rolle der Sonne.
           en: The role of the Sun was new.
@@ -251,39 +251,72 @@ blocks:
               de: Das Bild wirkt wie ein Raum.
               en: The picture looks like a room.
           - text:
-              de: Verbot, Fragen zu stellen
-              en: A ban on asking questions
+              de: Man vertraut nur den Büchern der Kirche und fragt nicht weiter.
+              en: People trust only the books of the church and ask no further.
             correct: false
             info:
-              de: Fragen stellen war gerade der neue Weg.
-              en: Asking questions was exactly the new path.
+              de: Gerade das Weiterfragen war neu.
+              en: Asking further was exactly what was new.
         explanation:
           de: Beobachten, Rechnen und Perspektive zeigen das neue Denken.
           en: Observing, calculating and perspective show the new thinking.
-      - type: true-false
-        id: kugel-kopernikus
+      - type: matching
+        id: weltbilder
         text:
-          de: Kopernikus entdeckte, dass die Erde eine Kugel ist.
-          en: Copernicus discovered that the Earth is a sphere.
-        answer: false
+          de: "Ordne zu: Welches Weltbild oder welche Arbeitsweise passt?"
+          en: "Match: Which view of the universe or way of working fits?"
+        pairs:
+          - left:
+              de: Weltbild im Mittelalter
+              en: View of the universe in the Middle Ages
+            right:
+              de: Die Erde steht still in der Mitte.
+              en: The Earth stands still in the middle.
+          - left:
+              de: Weltbild des Kopernikus
+              en: View of Copernicus
+            right:
+              de: Die Sonne steht in der Mitte, die Erde kreist.
+              en: The Sun stands in the middle, the Earth circles.
+          - left:
+              de: Arbeitsweise Leonardos
+              en: Leonardo's way of working
+            right:
+              de: Genau beobachten und dann zeichnen
+              en: Observe closely and then draw
         explanation:
-          de: "Die Kugelgestalt war längst bekannt. Er veränderte die Ordnung: Sonne in der Mitte."
-          en: "The round shape was long known. He changed the order: Sun in the middle."
-      - type: number
-        id: leonardo
+          de: Kopernikus änderte die Mitte des Weltbilds, Leonardo stand für genaues Beobachten.
+          en: Copernicus changed the centre of the view, Leonardo stood for close observation.
+        distractors:
+          - de: Die Erde ist eine flache Scheibe.
+            en: The Earth is a flat disc.
+      - type: single-choice
+        id: kopernikus-absicht
         text:
-          de: Leonardo da Vinci lebte von 1452 bis 1519. Wie viele Jahre wurde er ungefähr alt?
-          en: Leonardo da Vinci lived from 1452 to 1519. About how many years did he live?
-        answer: 67
-        tolerance: 2
+          de: Was verrät das Quellenkärtchen über die Absicht des Kopernikus im Vorwort?
+          en: What does the source card tell about Copernicus's intention in the preface?
+        options:
+          - text:
+              de: Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen.
+              en: He wanted to explain how he had come to his new idea so that readers would take it seriously.
+            correct: true
+            info:
+              de: Das Vorwort war für den Papst und Gelehrte bestimmt.
+              en: The preface was meant for the pope and scholars.
+          - text:
+              de: Er wollte seine Idee geheim halten und niemandem zeigen.
+              en: He wanted to keep his idea secret and show it to nobody.
+            correct: false
+            info:
+              de: Er ließ das Buch drucken.
+              en: He had the book printed.
+          - text:
+              de: Er wollte den Papst bitten, sein Buch zu verbieten.
+              en: He wanted to ask the pope to ban his book.
+            correct: false
+            info:
+              de: Er widmete das Buch dem Papst.
+              en: He dedicated the book to the pope.
         explanation:
-          de: 1519 minus 1452 sind 67 Jahre. Ein, zwei Jahre Unterschied gelten noch als richtig.
-          en: 1519 minus 1452 is 67 years. A difference of one or two years still counts as right.
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 77
-            message:
-              de: "Prüfe die Zehnerstelle: Ziehe 1452 von 1519 ab."
-              en: "Check the tens place: subtract 1452 from 1519."
+          de: Ein Vorwort will Leser gewinnen. Das gehört zur Quellenfrage „Warum?“.
+          en: A preface wants to win readers. That belongs to the source question "Why?".

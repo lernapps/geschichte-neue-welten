@@ -334,19 +334,19 @@ blocks:
               de: Der König sollte sein Vorgehen gutheißen.
               en: The king was to approve of his actions.
           - text:
-              de: Er wollte den Azteken helfen.
-              en: He wanted to help the Aztecs.
+              de: Er wollte dem König beweisen, dass die Azteken friedlich waren.
+              en: He wanted to prove to the king that the Aztecs were peaceful.
             correct: false
             info:
-              de: Er eroberte ihr Reich.
-              en: He conquered their empire.
+              de: Er eroberte ihr Reich und wollte das begründen.
+              en: He conquered their empire and wanted to justify it.
           - text:
-              de: Er schrieb nur für sich selbst.
-              en: He wrote only for himself.
+              de: Er wollte weitere Soldaten aus Spanien anfordern.
+              en: He wanted to ask for more soldiers from Spain.
             correct: false
             info:
-              de: Der Brief war für den König bestimmt.
-              en: The letter was meant for the king.
+              de: Davon handelt der Absatz nicht. Er beschreibt die Stadt und ihren Reichtum.
+              en: The passage is not about that. It describes the city and its wealth.
         explanation:
           de: Wer schreibt, will oft etwas erreichen. Das gehört zur Quellenfrage „Warum?“.
           en: Writers often want to achieve something. That belongs to the source question "Why?".
@@ -413,24 +413,36 @@ blocks:
         explanation:
           de: Ohne Verbündete und Krankheiten wäre es kaum gelungen.
           en: Without allies and diseases it would hardly have worked.
-      - type: number
-        id: jahre
+      - type: single-choice
+        id: quellen-vergleich
         text:
-          de: Cortés landete 1519. Pizarro nahm 1532 den Inka-Herrscher gefangen. Wie viele Jahre liegen dazwischen?
-          en: Cortés landed in 1519. Pizarro captured the Inca ruler in 1532. How many years lie between?
-        answer: 13
-        tolerance: 0
+          de: Beide Quellen sprechen über die Spanier in Tenochtitlan. Was unterscheidet sie, wie die Kärtchen zeigen?
+          en: Both sources speak about the Spaniards in Tenochtitlan. What distinguishes them, as the cards show?
+        options:
+          - text:
+              de: Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben.
+              en: Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision.
+            correct: true
+            info:
+              de: "Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand."
+              en: "Both sources have limits: purpose and time gap."
+          - text:
+              de: Cortés' Brief ist eine Darstellung, der Codex eine Quelle.
+              en: Cortés's letter is an account, the Codex is a source.
+            correct: false
+            info:
+              de: Beide stammen aus der Zeit und sind Quellen.
+              en: Both come from the time and are sources.
+          - text:
+              de: Beide wurden von Azteken geschrieben und zeigen die gleiche Sicht.
+              en: Both were written by Aztecs and show the same view.
+            correct: false
+            info:
+              de: Cortés war Spanier. Die Sichten unterscheiden sich.
+              en: Cortés was a Spaniard. The views differ.
         explanation:
-          de: 1532 minus 1519 sind 13 Jahre.
-          en: 1532 minus 1519 is 13 years.
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 23
-            message:
-              de: Rechne 1532 minus 1519. Zähle noch einmal nach.
-              en: Calculate 1532 minus 1519. Count again.
+          de: "Quellen vergleichen heißt: Wer schrieb wann für wen, und was fehlt?"
+          en: "Comparing sources means: Who wrote when for whom, and what is missing?"
   - type: section
     id: urteil
     title:
@@ -466,12 +478,12 @@ blocks:
               de: Sie zahlten den Preis.
               en: They paid the price.
           - text:
-              de: Die Azteken und Inka wurden reicher.
-              en: The Aztecs and Incas became richer.
+              de: Pferde und Waffen aus Europa halfen den Azteken und Inka.
+              en: Horses and weapons from Europe helped the Aztecs and Incas.
             correct: false
             info:
-              de: Ihre Reiche wurden erobert.
-              en: Their empires were conquered.
+              de: Sie halfen den Spaniern, nicht den Eroberten.
+              en: They helped the Spaniards, not the conquered.
         explanation:
           de: Der Nutzen lag vor allem in Europa, den Preis zahlten die Menschen in Amerika.
           en: The gain lay mostly in Europe; the price was paid by the people in the Americas.

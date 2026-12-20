@@ -95,33 +95,33 @@ blocks:
       - type: single-choice
         id: bild-unterschied
         text:
-          de: Wodurch wirkt das zweite Bild (Raum mit Fußboden und Fenster) räumlicher als das erste (goldener Hintergrund)?
-          en: What makes the second picture (room with floor and window) look more three-dimensional than the first (golden background)?
+          de: Was wollten Maler der Renaissance mit der Perspektive erreichen, wie das zweite Bild (Raum mit Fußboden und Fenster) sie zeigt?
+          en: What did Renaissance painters want to achieve with perspective, as the second picture (room with floor and window) shows it?
         options:
           - text:
-              de: Linien laufen auf einen Punkt zu, und Dinge werden nach hinten kleiner.
-              en: Lines run to one point, and things get smaller towards the back.
+              de: Menschen und Räume so zeigen, wie das Auge sie wirklich sieht
+              en: Show people and rooms as the eye really sees them
             correct: true
             info:
-              de: Das nennt man Perspektive. Sie lässt das Auge Tiefe sehen.
-              en: This is called perspective. It lets the eye see depth.
+              de: Die Perspektive lässt Dinge nach hinten kleiner werden. So wirkt das Bild wie ein Blick in die Wirklichkeit.
+              en: Perspective makes things smaller towards the back. So the picture looks like a view of reality.
           - text:
-              de: Es hat mehr Gold.
-              en: It has more gold.
+              de: Die heiligen Figuren größer machen als alle anderen
+              en: Make the holy figures bigger than all the others
             correct: false
             info:
-              de: Gold gibt es nur im ersten Bild. Es macht den Hintergrund flach.
-              en: Gold is only in the first picture. It makes the background flat.
+              de: Das taten Maler im Mittelalter. Die Größe zeigte, wie wichtig jemand war.
+              en: Painters did this in the Middle Ages. Size showed how important someone was.
           - text:
-              de: Alle Figuren sind gleich groß.
-              en: All figures are the same size.
+              de: Den Blick vom Diesseits ablenken und auf den goldenen Himmel richten
+              en: Turn the eye away from this world to the golden heaven
             correct: false
             info:
-              de: Gleich große Figuren ohne Raum zeigt das erste Bild.
-              en: The first picture shows equally big figures without space.
+              de: Das ist die Wirkung des Goldgrunds im ersten Bild, nicht der Perspektive.
+              en: That is the effect of the golden ground in the first picture, not of perspective.
         explanation:
-          de: Die Maler der Renaissance zeichneten Räume mit Perspektive. So wirken Menschen und Dinge wie in der Wirklichkeit.
-          en: Renaissance painters drew rooms with perspective. That makes people and things look as in reality.
+          de: Perspektive zeigt die Welt, wie wir sie sehen. Das passt zum neuen Blick auf den Menschen.
+          en: Perspective shows the world as we see it. That fits the new view of humans.
         material:
           - type: figure
             image: images/bildvergleich.svg
@@ -279,33 +279,33 @@ blocks:
       - type: single-choice
         id: pico-sinn
         text:
-          de: Was sagt Pico über den Menschen?
-          en: What does Pico say about humans?
+          de: Was sagt Pico in dem Satz über den Menschen?
+          en: What does Pico say about humans in this sentence?
         options:
           - text:
-              de: Der Mensch kann selbst bestimmen, was er aus sich macht.
-              en: Humans can decide for themselves what they make of themselves.
+              de: Der Mensch ist frei und kann selbst bestimmen, was er aus sich macht.
+              en: Humans are free and can decide for themselves what they make of themselves.
             correct: true
             info:
-              de: "So steht es im Satz: Der Mensch hat keinen festen Platz und wählt selbst."
-              en: "That is what the sentence says: Humans have no fixed place and choose for themselves."
+              de: Der Satz nimmt dem Menschen jeden festen Platz. Er wählt selbst.
+              en: The sentence takes away any fixed place from humans. They choose for themselves.
           - text:
-              de: Jeder Mensch hat seinen festen Platz in der Welt von Geburt an.
-              en: Every human has a fixed place in the world from birth.
+              de: Der Mensch muss den Platz einnehmen, den Gott ihm von Geburt an zuweist.
+              en: Humans must take the place that God assigns to them from birth.
             correct: false
             info:
-              de: "Das sagt Pico gerade nicht. Er sagt: kein fester Platz."
-              en: "Pico says exactly the opposite: no fixed place."
+              de: "So dachte man im Mittelalter. Pico sagt: kein fester Platz."
+              en: "That is how people thought in the Middle Ages. Pico says: no fixed place."
           - text:
-              de: Nur Gelehrte dürfen selbst bestimmen.
-              en: Only scholars may decide for themselves.
+              de: Der Mensch darf selbst wählen, aber nur als Gelehrter oder als Priester.
+              en: Humans may choose for themselves, but only as scholars or as priests.
             correct: false
             info:
               de: Davon steht nichts im Satz. Er spricht vom Menschen allgemein.
               en: The sentence says nothing of that. It speaks of humans in general.
         explanation:
-          de: "Der Satz zeigt das neue Bild vom Menschen: Er ist frei und kann sich entwickeln."
-          en: "The sentence shows the new view of humans: they are free and can develop."
+          de: "Der Satz zeigt das neue Bild vom Menschen: frei und entwicklungsfähig."
+          en: "The sentence shows the new view of humans: free and able to develop."
   - type: section
     id: uebung
     title:
@@ -346,8 +346,8 @@ blocks:
           de: Die Renaissance ist die Zeit, der Humanismus die Denkweise. Die Medici gaben Geld, die Perspektive ist ein Mittel der Maler.
           en: The Renaissance is the time, humanism the way of thinking. The Medici gave money, perspective is a tool of painters.
         distractors:
-          - de: Eine Burg im Mittelalter
-            en: A castle in the Middle Ages
+          - de: Streit zwischen Kaiser und Papst im Mittelalter
+            en: Dispute between emperor and pope in the Middle Ages
       - type: multiple-choice
         id: renaissance-merkmale
         text:
@@ -376,51 +376,72 @@ blocks:
               de: Zum Beispiel die Medici in Florenz.
               en: For example the Medici in Florence.
           - text:
-              de: Alle Menschen sollen nur den Glauben des Pfarrers übernehmen.
-              en: Everybody should simply take over the priest's belief.
+              de: Maler zeigen Heilige auf Goldgrund ohne Raum.
+              en: Painters show saints on a golden ground without space.
             correct: false
             info:
-              de: Humanisten wollten selbst lesen und denken.
-              en: Humanists wanted to read and think for themselves.
+              de: Das ist die Malerei des Mittelalters.
+              en: That is the painting of the Middle Ages.
         explanation:
           de: Antike, Perspektive und Geld der Kaufleute gehören zusammen.
           en: Antiquity, perspective and merchants' money belong together.
-      - type: true-false
+      - type: single-choice
         id: nur-kunst
         text:
-          de: In der Renaissance spielte der Glaube keine Rolle mehr.
-          en: In the Renaissance faith no longer played a role.
-        answer: false
+          de: Was stimmt über die Humanisten?
+          en: What is true of the humanists?
+        options:
+          - text:
+              de: Sie blieben meist gläubig, stellten aber den Menschen und seine Bildung stärker in den Mittelpunkt.
+              en: They mostly stayed believers but put humans and their education more at the centre.
+            correct: true
+            info:
+              de: Humanismus heißt nicht Abkehr vom Glauben.
+              en: Humanism does not mean turning away from faith.
+          - text:
+              de: Sie wandten sich vom Glauben ab und lehnten die Kirche grundsätzlich ab.
+              en: They turned away from faith and rejected the church altogether.
+            correct: false
+            info:
+              de: Die meisten Humanisten blieben Christen.
+              en: Most humanists stayed Christians.
+          - text:
+              de: Sie beschäftigten sich nur mit Kunst und nicht mit Wissen und Sprachen.
+              en: They dealt only with art and not with knowledge and languages.
+            correct: false
+            info:
+              de: Sie lasen antike Texte und förderten Bildung.
+              en: They read ancient texts and promoted education.
         explanation:
-          de: Die meisten Humanisten blieben gläubig. Sie fragten aber mehr nach dem Menschen.
-          en: Most humanists stayed believers. But they asked more about humans.
+          de: Humanisten fragten nach dem Menschen, ohne den Glauben aufzugeben.
+          en: Humanists asked about humans without giving up faith.
       - type: single-choice
         id: wo-begann
         text:
-          de: Wo begann die Renaissance?
-          en: Where did the Renaissance begin?
+          de: Warum begann die Renaissance gerade in Städten wie Florenz?
+          en: Why did the Renaissance begin in cities such as Florence?
         options:
           - text:
-              de: In Italien
-              en: In Italy
+              de: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
+              en: There rich merchants and bankers could pay artists and scholars.
             correct: true
             info:
-              de: Zum Beispiel in Florenz.
-              en: For example in Florence.
+              de: Geld und Handel machten Kunst und Bildung möglich.
+              en: Money and trade made art and education possible.
           - text:
-              de: In England
-              en: In England
+              de: Dort lebten die meisten Bauern, die etwas Neues wollten.
+              en: Most peasants lived there, and they wanted something new.
             correct: false
             info:
-              de: England kam später dazu.
-              en: England followed later.
+              de: Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
+              en: The innovators were scholars and artists, paid by merchants.
           - text:
-              de: In Amerika
-              en: In America
+              de: Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues.
+              en: There the pope had banned old art, so artists looked for something new.
             correct: false
             info:
-              de: Von Europa aus gesehen war Amerika um 1350 noch unbekannt.
-              en: Seen from Europe, America was still unknown around 1350.
+              de: "Im Gegenteil: Man bewunderte die Kunst der Antike."
+              en: "On the contrary: People admired the art of antiquity."
         explanation:
-          de: Die reichen Städte Italiens waren der Anfang.
-          en: The rich cities of Italy were the start.
+          de: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
+          en: Trade made the cities rich, and the money paid for the Renaissance.

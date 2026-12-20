@@ -283,31 +283,52 @@ blocks:
               de: In China war Silber sehr gefragt.
               en: Silver was in great demand in China.
           - text:
-              de: Man wollte dort Kartoffeln anbauen.
-              en: People wanted to grow potatoes there.
+              de: Man tauschte das Silber gegen Gold, weil Gold in Asien billig war.
+              en: The silver was exchanged for gold because gold was cheap in Asia.
             correct: false
             info:
-              de: Das war nicht der Grund der Fahrt.
-              en: That was not the reason for the voyage.
+              de: Der Text nennt Seide und Porzellan als Tauschwaren.
+              en: The text names silk and porcelain as goods in exchange.
           - text:
-              de: Man wollte die Erde umrunden.
-              en: People wanted to sail round the Earth.
+              de: Man brachte das Silber hin, um Soldaten in Manila zu bezahlen.
+              en: The silver was taken there to pay soldiers in Manila.
             correct: false
             info:
-              de: Das war Magellans Fahrt, nicht der Handel.
-              en: That was Magellan's voyage, not trade.
+              de: Es ging um den Handel mit China.
+              en: It was about trade with China.
         explanation:
           de: Silber verband Amerika, Europa und Asien.
           en: Silver linked America, Europe and Asia.
-      - type: true-false
-        id: handel-wie-jeder
+      - type: single-choice
+        id: unrecht
         text:
-          de: Der Dreieckshandel war ein Handel wie jeder andere.
-          en: The triangular trade was trade like any other.
-        answer: false
+          de: Warum gilt der Dreieckshandel als besonders schweres Unrecht?
+          en: Why is the triangular trade seen as a particularly grave injustice?
+        options:
+          - text:
+              de: Menschen wurden wie Waren gekauft, verschleppt und zur Arbeit gezwungen.
+              en: People were bought like goods, carried away and forced to work.
+            correct: true
+            info:
+              de: Das macht ihn zu etwas anderem als gewöhnlichem Handel.
+              en: This makes it different from ordinary trade.
+          - text:
+              de: Europäer zahlten den Afrikanern zu wenig für Zucker und Tabak.
+              en: Europeans paid Africans too little for sugar and tobacco.
+            correct: false
+            info:
+              de: Zucker und Tabak kamen aus Amerika, gehandelt wurden Menschen.
+              en: Sugar and tobacco came from America; people were what was traded.
+          - text:
+              de: Die Schiffe waren oft zu klein für so viele Waren.
+              en: The ships were often too small for so many goods.
+            correct: false
+            info:
+              de: Das Unrecht lag nicht in der Schiffsgröße.
+              en: The injustice did not lie in the size of the ships.
         explanation:
-          de: Menschen wurden als Ware behandelt. Das war Unrecht.
-          en: People were treated as goods. That was an injustice.
+          de: Der Kern ist, dass Menschen zur Ware gemacht wurden.
+          en: The core is that people were made into goods.
       - type: number
         id: ueberlebt
         text:
@@ -363,12 +384,12 @@ blocks:
               de: Das tut auch die Frage nach fairem Handel.
               en: So does the question of fair trade.
           - text:
-              de: Die Welt ist weniger verbunden als damals.
-              en: The world is less connected than back then.
+              de: Heute gewinnen alle am Welthandel Beteiligten ähnlich viel.
+              en: Today all involved in world trade gain about the same.
             correct: false
             info:
-              de: Sie ist stärker verbunden.
-              en: It is more connected.
+              de: Auch heute fragt man, wer verdient und wer den Preis zahlt.
+              en: Today too people ask who earns and who pays the price.
         explanation:
           de: Die Verbindung der Welt begann um 1500 und prägt unseren Alltag.
           en: The linking of the world began around 1500 and shapes our daily life.

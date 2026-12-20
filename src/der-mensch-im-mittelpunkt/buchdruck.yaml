@@ -162,15 +162,15 @@ blocks:
               de: Damit konnte man schnell neue Seiten setzen.
               en: With them one could set new pages quickly.
           - text:
-              de: Das Drucken überhaupt
-              en: Printing as such
+              de: Das Drucken mit Holztafeln
+              en: Printing with woodblocks
             correct: false
             info:
               de: Holzdruck gab es schon vorher.
               en: Woodblock printing existed before.
           - text:
-              de: Das Papier
-              en: Paper
+              de: Das Schreiben auf Papier
+              en: Writing on paper
             correct: false
             info:
               de: Papier kannte man schon.
@@ -178,61 +178,66 @@ blocks:
         explanation:
           de: Die beweglichen Metall-Lettern waren die Neuerung.
           en: The movable metal letters were the innovation.
-      - type: multiple-choice
+      - type: matching
         id: folgen
         text:
-          de: Was änderte sich durch den Buchdruck? Wähle alles, was stimmt.
-          en: What changed because of printing? Choose everything that is right.
+          de: "Ordne zu: Was gehört zu Abschreiben von Hand, was zum Druck mit Lettern?"
+          en: "Match: What belongs to copying by hand and what to printing with type?"
+        pairs:
+          - left:
+              de: Abschreiben von Hand
+              en: Copying by hand
+            right:
+              de: Ein Buch dauert Monate und ist teuer.
+              en: A book takes months and is expensive.
+          - left:
+              de: Druck mit Lettern
+              en: Printing with type
+            right:
+              de: Viele gleiche Seiten entstehen schnell.
+              en: Many identical pages are made quickly.
+          - left:
+              de: Flugblatt
+              en: Leaflet
+            right:
+              de: Eine Meinung erreicht schnell viele Menschen.
+              en: An opinion reaches many people quickly.
+        explanation:
+          de: Der Druck machte Kopien billig und schnell, deshalb verbreiteten sich Meinungen rascher.
+          en: Printing made copies cheap and fast, so opinions spread faster.
+        distractors:
+          - de: Ein Buch darf nur in Klöstern entstehen.
+            en: A book may only be made in monasteries.
+      - type: single-choice
+        id: druck-folge-wissen
+        text:
+          de: Warum verbreiteten sich neue Ideen nach 1450 schneller als vorher?
+          en: Why did new ideas spread faster after 1450 than before?
         options:
           - text:
-              de: Bücher wurden billiger.
-              en: Books became cheaper.
+              de: Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate.
+              en: Printed pages could be made in numbers and cheaply, whereas copying took months.
             correct: true
             info:
-              de: Viele Kopien entstanden schneller.
-              en: Many copies were made faster.
+              de: "Das ist der Kern: Viele gleiche Seiten entstehen schnell."
+              en: "That is the core: many identical pages are made quickly."
           - text:
-              de: Meinungen verbreiteten sich schneller.
-              en: Opinions spread faster.
-            correct: true
-            info:
-              de: Zum Beispiel auf Flugblättern.
-              en: For example on leaflets.
-          - text:
-              de: Mehr Menschen konnten lesen und lernen.
-              en: More people could read and learn.
-            correct: true
-            info:
-              de: Es gab mehr Lesestoff.
-              en: There was more to read.
-          - text:
-              de: Es gab ab sofort keine Schreiber mehr.
-              en: From then on there were no scribes.
+              de: Die Kirche ließ neue Ideen in allen Kirchen verlesen, damit alle sie hörten.
+              en: The church had new ideas read out in all churches so that everyone heard them.
             correct: false
             info:
-              de: Das ging nur langsam. Handschriften gab es noch lange.
-              en: This happened only slowly. Manuscripts existed for a long time.
+              de: Der Buchdruck war nicht Sache der Kirche. Er verbreitete auch Meinungen, die sie nicht wollte.
+              en: Printing was not the church's business. It also spread opinions that it did not want.
+          - text:
+              de: Die Menschen konnten nun alle lesen und brauchten deshalb keine Bücher mehr zu kaufen.
+              en: People could now all read and so no longer needed to buy books.
+            correct: false
+            info:
+              de: Mehr Menschen lasen, aber längst nicht alle.
+              en: More people read, but by no means everyone.
         explanation:
-          de: Billigere Bücher und schnelle Verbreitung veränderten die Welt.
-          en: Cheaper books and fast spreading changed the world.
-      - type: number
-        id: abstand
-        text:
-          de: Gutenbergs Bibel entstand um 1455. Kolumbus landete 1492 in Amerika. Wie viele Jahre liegen dazwischen?
-          en: Gutenberg's Bible was made around 1455. Columbus landed in America in 1492. How many years lie between?
-        answer: 37
-        tolerance: 0
-        explanation:
-          de: 1492 minus 1455 sind 37 Jahre. Die Ideen der Renaissance und der Buchdruck waren also schon da, als die Schiffe aufbrachen.
-          en: 1492 minus 1455 is 37 years. So the ideas of the Renaissance and printing were already there when the ships set out.
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 47
-            message:
-              de: Du hast dich bei der Zehnerstelle verrechnet. Rechne 1492 minus 1455.
-              en: You slipped at the tens place. Calculate 1492 minus 1455.
+          de: Der Buchdruck machte Kopien billig und schnell.
+          en: Printing made copies cheap and fast.
       - type: matching
         id: gutenberg-neu
         text:
@@ -326,12 +331,12 @@ blocks:
               de: Gedrucktes und Gepostetes kann falsch sein.
               en: Printed and posted things can be wrong.
           - text:
-              de: Bei beiden weiß man immer sicher, ob etwas stimmt.
-              en: With both you always know for sure whether something is true.
+              de: Bei beiden wird jeder Inhalt geprüft, bevor er verbreitet wird.
+              en: With both, every piece of content is checked before it is spread.
             correct: false
             info:
-              de: Auch Gedrucktes kann falsch sein.
-              en: Printed things can be wrong too.
+              de: Gedrucktes und Gepostetes kann falsch sein, auch wenn es verbreitet wird.
+              en: Printed and posted things can be wrong even though they are spread.
         explanation:
           de: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
           en: Both spread fast, and both need critical reading.
@@ -379,12 +384,12 @@ blocks:
               de: Das zeigt, warum sich Neues schnell verbreitete.
               en: This shows why new things spread fast.
           - text:
-              de: Alle Menschen durften nun frei bestimmen, wie sie leben.
-              en: All people were now free to decide how to live.
+              de: Die Kirche verbot im 15. Jahrhundert jedes neue Buch.
+              en: The church banned every new book in the 15th century.
             correct: false
             info:
-              de: Das stimmt nicht. Viele Menschen hatten weiter feste Pflichten.
-              en: That is not true. Many people still had fixed duties.
+              de: Das stimmt nicht. Bücher wurden in vielen Städten gedruckt.
+              en: That is not true. Books were printed in many towns.
         explanation:
           de: Neues Menschenbild, Fragen und Druck gehören zusammen.
           en: A new view of humans, questions and printing belong together.
@@ -395,26 +400,26 @@ blocks:
           en: Which answer to the key question fits best?
         options:
           - text:
-              de: Neu war, dass Menschen selbst fragten und beobachteten, und der Buchdruck brachte ihre Ideen schnell zu vielen.
-              en: What was new was that people asked and observed for themselves, and printing brought their ideas quickly to many.
+              de: Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen.
+              en: People asked and observed for themselves, and printing brought their ideas quickly to many.
             correct: true
             info:
               de: Das verbindet Denken und Verbreitung.
               en: This joins thinking and spreading.
           - text:
-              de: Neu war vor allem die Kunst, das Denken der Menschen blieb wie im Mittelalter.
-              en: What was new was mostly art; people's thinking stayed as in the Middle Ages.
+              de: Künstler malten genauer, und der Buchdruck machte ihre Bilder bekannt, doch das Denken blieb gleich.
+              en: Artists painted more exactly and printing made their pictures known, but thinking stayed the same.
             correct: false
             info:
-              de: Kopernikus und Pico zeigen neues Denken.
-              en: Copernicus and Pico show new thinking.
+              de: Pico und Kopernikus zeigen neues Denken.
+              en: Pico and Copernicus show new thinking.
           - text:
-              de: Neu war vor allem der Buchdruck, die Menschen fragten und rechneten nicht anders als zuvor.
-              en: What was new was mostly printing; people did not ask or calculate differently than before.
+              de: Die Antike wurde zum Vorbild, und der Buchdruck verbreitete nur alte Schriften weiter.
+              en: Antiquity became the model, and printing only spread old writings further.
             correct: false
             info:
-              de: Das Menschenbild hatte sich gewandelt.
-              en: The view of humans had changed.
+              de: Gedruckt wurden auch neue Ideen und Meinungen.
+              en: New ideas and opinions were printed too.
         explanation:
           de: Eine gute Antwort nennt Denken und Verbreitung.
           en: A good answer names thinking and spreading.
