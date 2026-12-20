@@ -160,6 +160,29 @@ blocks:
       de: Eine Stimme der Betroffenen
       en: A voice of those affected
     blocks:
+      - type: text
+        text:
+          de:
+            "Die nächste Quelle ist schwer anzusehen. Sie zeigt, wie Menschen auf einem Schiff eingepfercht wurden. Gemacht haben sie Gegner des Sklavenhandels.
+
+            "
+          en:
+            "The next source is hard to look at. It shows how people were packed into a ship. It was made by opponents of the slave trade.
+
+            "
+      - type: figure
+        image: images/brookes-1788.jpg
+        alt:
+          de: Ein Plakat mit dem Grundriss und Schnitt eines Schiffs. Auf dem Deck und im Schiffsraum sind sehr viele kleine Figuren dicht an dicht eingezeichnet.
+          en: A poster with the plan and section of a ship. On the deck and in the hold very many small figures are drawn packed close together.
+        caption:
+          de: Plan des Schiffs „Brookes“, 1788. Gegner des Sklavenhandels in Plymouth ließen ihn drucken, um zu zeigen, wie eng die Menschen lagen. Es ist eine Quelle mit einer Absicht.
+          en: Plan of the ship "Brookes", 1788. Opponents of the slave trade in Plymouth had it printed to show how tightly people were packed. It is a source with a purpose.
+        source:
+          de: Library of Congress, über Wikimedia Commons
+          en: Library of Congress, via Wikimedia Commons
+        author: Plymouth-Zweig der Gesellschaft zur Abschaffung des Sklavenhandels
+        licence: gemeinfrei
       - type: quote
         text:
           de: „Der Gestank im Schiffsraum war kaum auszuhalten. Ich war so krank, dass ich nichts essen konnte. Ich wünschte mir zu sterben.“

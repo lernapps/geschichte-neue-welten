@@ -228,44 +228,18 @@ blocks:
         explanation:
           de: Ein Weg über das Meer von einem Ort zu einem anderen.
           en: A way over the sea from one place to another.
-      - type: labelled-figure
-        image: images/radkarte.svg
+      - type: figure
+        image: images/hereford-mappa-mundi.jpg
         alt:
-          de: Zeichnung einer mittelalterlichen Radkarte. Ein Kreis, oben Asien, unten links Europa, unten rechts Afrika. Die Meere bilden ein T. Marke 1 Asien, Marke 2 Europa, Marke 3 Afrika, Marke 4 Jerusalem in der Mitte.
-          en: Drawing of a medieval wheel map. A circle with Asia at the top, Europe at the bottom left and Africa at the bottom right. The seas form a T. Marker 1 Asia, marker 2 Europe, marker 3 Africa, marker 4 Jerusalem in the middle.
+          de: Eine runde mittelalterliche Weltkarte auf Pergament mit vielen kleinen Bildern. Osten liegt oben, Jerusalem etwa in der Mitte. Es gibt nur Europa, Asien und Afrika.
+          en: A round medieval map of the world on parchment with many small pictures. East is at the top, Jerusalem about in the middle. There are only Europe, Asia and Africa.
         caption:
-          de: "Zeichnung einer mittelalterlichen Radkarte (T-O-Karte). Das Weltbild: drei Erdteile um Jerusalem. Amerika fehlt."
-          en: "Drawing of a medieval wheel map (T-O map). The view of the world: three continents around Jerusalem. The Americas are missing."
+          de: "Die Hereford-Weltkarte, um 1300. Das Weltbild: drei Erdteile um Jerusalem, Osten oben. Amerika fehlt."
+          en: "The Hereford map of the world, about 1300. The view of the world: three continents around Jerusalem, east at the top. The Americas are missing."
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: CC0-1.0
-        legend: true
-        labels:
-          - marker: "1"
-            x: 50
-            y: 25
-            text:
-              de: Asien
-              en: Asia
-          - marker: "2"
-            x: 27
-            y: 75
-            text:
-              de: Europa
-              en: Europe
-          - marker: "3"
-            x: 73
-            y: 75
-            text:
-              de: Afrika
-              en: Africa
-          - marker: "4"
-            x: 50
-            y: 50
-            text:
-              de: Jerusalem
-              en: Jerusalem
+          de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
+          en: Wikimedia Commons, reproduction of a public-domain work
+        licence: gemeinfrei
       - type: text
         text:
           de:

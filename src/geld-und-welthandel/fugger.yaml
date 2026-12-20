@@ -30,6 +30,19 @@ blocks:
             On this page you learn: How did the Fuggers become rich and powerful? You build on the long-distance trade of the Middle Ages.
 
             "
+      - type: figure
+        image: images/fugger-duerer.jpg
+        alt:
+          de: Das Brustbild eines älteren Mannes mit einer goldenen Haube und einem dunklen Pelzmantel.
+          en: A half-length portrait of an older man with a golden cap and a dark fur coat.
+        caption:
+          de: "Albrecht Dürer: Jakob Fugger, um 1519. Der Kaufmann ließ sich als reicher und mächtiger Mann malen."
+          en: "Albrecht Dürer: Jakob Fugger, about 1519. The merchant had himself painted as a rich and powerful man."
+        source:
+          de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
+          en: Wikimedia Commons, reproduction of a public-domain work
+        author: Albrecht Dürer
+        licence: gemeinfrei
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:

@@ -32,7 +32,7 @@ Quellenkärtchen lesen (`single-choice` zur Quelle), Zuordnen (`matching`, auch 
 
 ## Figures
 
-Karten: `KarteAnzeige` (G-02) mit `src/data/welt-grundkarte.yaml` (Natural Earth via world-atlas, ganze Welt, Plattkarte x = (Länge + 180) · 2,7778, y = (84 − Breite) · 2,2), `welt-gebiete.yaml` (Gebiete und Wege), `welt-orte.yaml`. Wege sind schmale Bänder (`meer: true`, Erweiterung des Feldes `Gebiet`: nicht auf das Land beschnitten). Zeitstrahl: `ZeitstrahlAnzeige` (G-01) mit `abschnitt`, `ereignisse`. Bilder in `src/images/`, selbst gezeichnete SVG ohne Text (`bildvergleich`, `weltbild`, `buchdruck-schritte`, `radkarte`), über `labelled-figure` beschriftet, Quelle „eigene Zeichnung“, Lizenz CC0-1.0. Nachzeichnungen heißen so.
+Karten: `KarteAnzeige` (G-02) mit `src/data/welt-grundkarte.yaml` (Natural Earth via world-atlas, ganze Welt, Plattkarte x = (Länge + 180) · 2,7778, y = (84 − Breite) · 2,2), `welt-gebiete.yaml` (Gebiete und Wege), `welt-orte.yaml`. Wege sind schmale Bänder (`meer: true`, Erweiterung des Feldes `Gebiet`: nicht auf das Land beschnitten). Zeitstrahl: `ZeitstrahlAnzeige` (G-01) mit `abschnitt`, `ereignisse`. Bilder in `src/images/`: historische Gemälde, Drucke und Karten als Originale (gemeinfrei, Nachweis aus `vorgaben/bilder/geschichte-neue-welten/nachweis.yaml`): `masaccio-trinitaet`, `mona-lisa`, `buchdrucker-amman-1568`, `gutenberg-bibel` (CC-BY-SA-2.0, Urheber genannt), `hereford-mappa-mundi`, `fugger-duerer`, `brookes-1788`, jeweils als `figure` mit `source`, `author`, `licence`. Keine gezeichnete Figur als historische Person (Nachtrag 4). Eigene SVG nur für Schaubilder: `weltbild.svg`, beschriftet über `labelled-figure`.
 
 ## Sources
 

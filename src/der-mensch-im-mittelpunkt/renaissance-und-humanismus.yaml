@@ -11,8 +11,8 @@ blocks:
   - type: section
     id: einstieg
     title:
-      de: Zwei Bilder, zwei Sichtweisen
-      en: Two pictures, two views
+      de: Ein Bild mit Tiefe
+      en: A picture with depth
     blocks:
       - type: text
         text:
@@ -95,46 +95,62 @@ blocks:
       - type: single-choice
         id: bild-unterschied
         text:
-          de: Was wollten Maler der Renaissance mit der Perspektive erreichen, wie das zweite Bild (Raum mit Fußboden und Fenster) sie zeigt?
-          en: What did Renaissance painters want to achieve with perspective, as the second picture (room with floor and window) shows it?
+          de: Was wollte der Maler mit dem Gewölbe erreichen, das im Bild wie ein echter Raum wirkt?
+          en: What did the painter want to achieve with the vault that looks like a real space in the picture?
         options:
           - text:
-              de: Menschen und Räume so zeigen, wie das Auge sie wirklich sieht
-              en: Show people and rooms as the eye really sees them
+              de: Den Raum zeigen, wie das Auge ihn wirklich sieht, mit Linien, die in die Tiefe laufen
+              en: Show the space as the eye really sees it, with lines that run into depth
             correct: true
             info:
-              de: Die Perspektive lässt Dinge nach hinten kleiner werden. So wirkt das Bild wie ein Blick in die Wirklichkeit.
-              en: Perspective makes things smaller towards the back. So the picture looks like a view of reality.
+              de: "Das ist Perspektive: Dinge werden nach hinten kleiner, Linien laufen auf einen Punkt zu."
+              en: "That is perspective: things get smaller towards the back and lines run to one point."
           - text:
-              de: Die heiligen Figuren größer machen als alle anderen
-              en: Make the holy figures bigger than all the others
+              de: Die heiligen Figuren größer machen als alle anderen, wie im Mittelalter
+              en: Make the holy figures bigger than all the others, as in the Middle Ages
             correct: false
             info:
               de: Das taten Maler im Mittelalter. Die Größe zeigte, wie wichtig jemand war.
               en: Painters did this in the Middle Ages. Size showed how important someone was.
           - text:
-              de: Den Blick vom Diesseits ablenken und auf den goldenen Himmel richten
-              en: Turn the eye away from this world to the golden heaven
+              de: Den Blick vom Diesseits ablenken und auf einen goldenen Himmel richten
+              en: Turn the eye away from this world to a golden heaven
             correct: false
             info:
-              de: Das ist die Wirkung des Goldgrunds im ersten Bild, nicht der Perspektive.
-              en: That is the effect of the golden ground in the first picture, not of perspective.
+              de: Gold als Hintergrund war mittelalterlich. Hier ist der Raum gemalt.
+              en: Gold as a background was medieval. Here the space is painted.
         explanation:
           de: Perspektive zeigt die Welt, wie wir sie sehen. Das passt zum neuen Blick auf den Menschen.
           en: Perspective shows the world as we see it. That fits the new view of humans.
         material:
           - type: figure
-            image: images/bildvergleich.svg
+            image: images/masaccio-trinitaet.jpg
             alt:
-              de: Zwei Bilder nebeneinander. Das linke hat einen goldenen Hintergrund, flache Figuren und einen Heiligenschein, aber keinen Raum. Das rechte zeigt einen Raum mit Fußboden und Fenster, in dem Linien auf einen Punkt zulaufen, und Menschen, die nach hinten kleiner werden.
-              en: Two pictures side by side. The left one has a golden background, flat figures and a halo but no space. The right one shows a room with a floor and a window in which lines run to one point, and people who get smaller towards the back.
+              de: Ein Wandbild in einer Kirche. Unter einem Rundbogen steht ein Gewölbe mit Kassetten, das in die Tiefe führt. Davor sieht man Christus am Kreuz, Maria, Johannes und zwei kniende Stifter.
+              en: A wall painting in a church. Under an arch stands a coffered vault that leads into depth. In front are Christ on the cross, Mary, John and two kneeling donors.
             caption:
-              de: "Zeichnung (Nachzeichnung des Prinzips, keine Kopie eines Gemäldes): links ein Bild im Stil des Mittelalters, rechts ein Bild im Stil der Renaissance."
-              en: "Drawing (a redrawn principle, not a copy of a painting): on the left a picture in the style of the Middle Ages, on the right one in the style of the Renaissance."
+              de: "Masaccio: Die Heilige Dreifaltigkeit, Wandbild in Florenz, um 1425. Es gilt als frühes Beispiel für Zentralperspektive. Das Gewölbe wirkt wie ein echter Raum."
+              en: "Masaccio: The Holy Trinity, wall painting in Florence, about 1425. It is seen as an early example of central perspective. The vault looks like a real space."
             source:
-              de: eigene Zeichnung
-              en: own drawing
-            licence: CC0-1.0
+              de: Wikimedia Commons, Reproduktion eines gemeinfreien Gemäldes
+              en: Wikimedia Commons, reproduction of a public-domain painting
+            author: Masaccio
+            licence: gemeinfrei
+      - type: note
+        title:
+          de: "Merke: Perspektive"
+          en: "Remember: perspective"
+        blocks:
+          - type: text
+            text:
+              de:
+                "Bei der Perspektive laufen Linien auf einen Punkt zu, den Fluchtpunkt. Dinge werden nach hinten kleiner. Im Mittelalter malte man oft Gold als Hintergrund und machte Wichtiges größer.
+
+                "
+              en:
+                "With perspective, lines run to one point, the vanishing point. Things get smaller towards the back. In the Middle Ages people often painted a gold background and made important things bigger.
+
+                "
   - type: section
     id: erklaerung
     title:
@@ -171,44 +187,36 @@ blocks:
         explanation:
           de: Eine Denkweise, die den Menschen, seine Würde und seine Bildung in den Mittelpunkt stellt.
           en: A way of thinking that puts humans, their dignity and their education at the centre.
-      - type: labelled-figure
-        image: images/bildvergleich.svg
-        alt:
-          de: "Zeichnung zweier Bilder. Marke 1 links: goldener Hintergrund ohne Raum. Marke 2 links: Heiligenschein. Marke 3 rechts: Fluchtpunkt, auf den die Linien des Bodens zulaufen. Marke 4 rechts: Menschen, die nach hinten kleiner werden."
-          en: "Drawing of two pictures. Marker 1 on the left: golden background without space. Marker 2 on the left: halo. Marker 3 on the right: vanishing point to which the lines of the floor run. Marker 4 on the right: people who get smaller towards the back."
-        caption:
-          de: Die Bildzeichnung noch einmal, mit Marken. Links das flache Bild, rechts das Bild mit Perspektive.
-          en: The drawing again, with markers. On the left the flat picture, on the right the picture with perspective.
-        source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: CC0-1.0
-        legend: true
-        labels:
-          - marker: "1"
-            x: 50
-            y: 20
-            text:
-              de: "Goldener Hintergrund: kein Raum"
-              en: "Golden background: no space"
-          - marker: "2"
-            x: 50
-            y: 32
-            text:
-              de: "Heiligenschein: das Heilige wird gezeigt"
-              en: "Halo: the holy is shown"
-          - marker: "3"
-            x: 75
-            y: 62
-            text:
-              de: "Fluchtpunkt: hier treffen sich die Linien"
-              en: "Vanishing point: the lines meet here"
-          - marker: "4"
-            x: 62
-            y: 50
-            text:
-              de: Der Mensch wird nach hinten kleiner, wie im Leben
-              en: The person gets smaller towards the back, as in life
+      - type: single-choice
+        id: wo-begann
+        text:
+          de: Warum begann die Renaissance gerade in Städten wie Florenz?
+          en: Why did the Renaissance begin in cities such as Florence?
+        options:
+          - text:
+              de: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
+              en: There rich merchants and bankers could pay artists and scholars.
+            correct: true
+            info:
+              de: Geld und Handel machten Kunst und Bildung möglich.
+              en: Money and trade made art and education possible.
+          - text:
+              de: Dort lebten die meisten Bauern, die etwas Neues wollten.
+              en: Most peasants lived there, and they wanted something new.
+            correct: false
+            info:
+              de: Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
+              en: The innovators were scholars and artists, paid by merchants.
+          - text:
+              de: Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues.
+              en: There the pope had banned old art, so artists looked for something new.
+            correct: false
+            info:
+              de: "Im Gegenteil: Man bewunderte die Kunst der Antike."
+              en: "On the contrary: People admired the art of antiquity."
+        explanation:
+          de: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
+          en: Trade made the cities rich, and the money paid for the Renaissance.
   - type: section
     id: quelle
     title:
@@ -415,33 +423,3 @@ blocks:
         explanation:
           de: Humanisten fragten nach dem Menschen, ohne den Glauben aufzugeben.
           en: Humanists asked about humans without giving up faith.
-      - type: single-choice
-        id: wo-begann
-        text:
-          de: Warum begann die Renaissance gerade in Städten wie Florenz?
-          en: Why did the Renaissance begin in cities such as Florence?
-        options:
-          - text:
-              de: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
-              en: There rich merchants and bankers could pay artists and scholars.
-            correct: true
-            info:
-              de: Geld und Handel machten Kunst und Bildung möglich.
-              en: Money and trade made art and education possible.
-          - text:
-              de: Dort lebten die meisten Bauern, die etwas Neues wollten.
-              en: Most peasants lived there, and they wanted something new.
-            correct: false
-            info:
-              de: Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
-              en: The innovators were scholars and artists, paid by merchants.
-          - text:
-              de: Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues.
-              en: There the pope had banned old art, so artists looked for something new.
-            correct: false
-            info:
-              de: "Im Gegenteil: Man bewunderte die Kunst der Antike."
-              en: "On the contrary: People admired the art of antiquity."
-        explanation:
-          de: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
-          en: Trade made the cities rich, and the money paid for the Renaissance.

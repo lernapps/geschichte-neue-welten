@@ -20,60 +20,29 @@ blocks:
             "Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der ersten Seite auf: Menschen wollten wissen und lesen.
 
 
-            Die Bildfolge zeigt fünf Schritte. Schau sie dir an.
+            Ammans Holzschnitt zeigt eine Druckerei. Der Druck hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall, setzt sie zu Zeilen zusammen, färbt sie mit Farbe ein, drückt in der Presse ein Blatt Papier darauf und hat dann das bedruckte Blatt.
 
             "
           en:
             "On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the first page: People wanted to know and to read.
 
 
-            The picture series shows five steps. Look at it.
+            Amman's woodcut shows a print shop. Printing has five steps: Letters (type) are cast from metal, set together in lines, inked, a sheet of paper is pressed onto them in the press, and then you have the printed sheet.
 
             "
-      - type: labelled-figure
-        image: images/buchdruck-schritte.svg
+      - type: figure
+        image: images/buchdrucker-amman-1568.jpg
         alt:
-          de: "Fünf Bilder nebeneinander. Marke 1: Eine Form, in die flüssiges Metall tropft: Lettern gießen. Marke 2: Eine Reihe kleiner Metallstäbe mit Buchstaben: Lettern zu Zeilen setzen. Marke 3: Eine Walze mit Farbe über dem Satz: einfärben. Marke 4: Eine Spindelpresse: pressen. Marke 5: Ein Blatt mit Textzeilen: der fertige Bogen."
-          en: "Five pictures side by side. Marker 1: A mould into which liquid metal drips: casting type. Marker 2: A row of small metal bars with letters: setting type in lines. Marker 3: A dabber with ink above the type: inking. Marker 4: A screw press: pressing. Marker 5: A sheet with lines of text: the finished sheet."
+          de: Ein Holzschnitt einer Druckerwerkstatt. Links setzt ein Mann Buchstaben in Zeilen, rechts färbt einer den Satz ein, ein anderer bedient die Presse.
+          en: A woodcut of a print shop. On the left a man sets letters in lines, on the right one inks the type and another works the press.
         caption:
-          de: "Zeichnung: So entsteht eine Druckseite mit beweglichen Lettern."
-          en: "Drawing: How a printed page is made with movable type."
+          de: "Holzschnitt von Jost Amman, 1568: Eine Druckerei. Hier arbeiten Setzer, Drucker und Presse zusammen. Das Bild ist eine Darstellung aus späterer Zeit, nicht aus Gutenbergs Werkstatt."
+          en: "Woodcut by Jost Amman, 1568: A print shop. Typesetter, printer and press work together. The picture shows a later time, not Gutenberg's workshop."
         source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: CC0-1.0
-        legend: true
-        labels:
-          - marker: "1"
-            x: 10
-            y: 20
-            text:
-              de: Lettern aus Metall gießen
-              en: Cast metal type
-          - marker: "2"
-            x: 30
-            y: 35
-            text:
-              de: Lettern zu Zeilen setzen
-              en: Set type in lines
-          - marker: "3"
-            x: 50
-            y: 40
-            text:
-              de: Den Satz mit Farbe einfärben
-              en: Ink the type
-          - marker: "4"
-            x: 70
-            y: 45
-            text:
-              de: Ein Blatt in der Presse auf den Satz drücken
-              en: Press a sheet onto the type
-          - marker: "5"
-            x: 90
-            y: 55
-            text:
-              de: Der fertige Bogen mit Text
-              en: The finished printed sheet
+          de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
+          en: Wikimedia Commons, reproduction of a public-domain work
+        author: Jost Amman
+        licence: gemeinfrei
   - type: section
     id: erklaerung
     title:
@@ -96,6 +65,19 @@ blocks:
             Soon there were print shops in many towns. Books and leaflets became cheaper. More people could read. Knowledge and opinions spread faster than ever.
 
             "
+      - type: figure
+        image: images/gutenberg-bibel.jpg
+        alt:
+          de: Eine aufgeschlagene alte Bibel in einer Vitrine, zwei Spalten dichter schwarzer Schrift auf jeder Seite.
+          en: An old Bible open in a display case, two columns of dense black script on each page.
+        caption:
+          de: Die Gutenberg-Bibel, gedruckt um 1455, hier ein Exemplar in New York. Jede Seite hat zwei Spalten.
+          en: The Gutenberg Bible, printed around 1455, here a copy in New York. Each page has two columns.
+        source:
+          de: "Wikimedia Commons, Foto: NYC Wanderer (Kevin Eng), 2009"
+          en: "Wikimedia Commons, photo: NYC Wanderer (Kevin Eng), 2009"
+        author: NYC Wanderer (Kevin Eng)
+        licence: CC-BY-SA-2.0
       - type: definition
         term:
           de: Buchdruck
