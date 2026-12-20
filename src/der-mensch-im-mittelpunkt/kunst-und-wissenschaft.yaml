@@ -93,11 +93,11 @@ blocks:
           - type: text
             text:
               de:
-                "Kopernikus hat nicht entdeckt, dass die Erde rund ist. Das wussten gebildete Menschen schon lange. Neu war, dass die Erde um die Sonne kreist.
+                "Kopernikus hat nicht entdeckt, dass die Erde rund ist. Das wussten gebildete Menschen schon lange. Neu in Europa war, dass er die Bewegung der Erde um die Sonne genau durchrechnete. Gedacht hatte schon in der Antike Aristarch daran.
 
                 "
               en:
-                "Copernicus did not discover that the Earth is round. Educated people had known that for a long time. What was new was that the Earth circles the Sun.
+                "Copernicus did not discover that the Earth is round. Educated people had known that for a long time. What was new in Europe was that he worked out in detail how the Earth circles the Sun. Aristarchus had thought of it in antiquity.
 
                 "
   - type: section
@@ -120,7 +120,7 @@ blocks:
           year: 1543
         source:
           de: eigene Übersetzung aus dem Lateinischen, sinngemäß
-          en: own translation from the Latin, in the sense of the text
+          en: own translation from the Latin, freely translated
         licence: CC0-1.0
       - type: table
         caption:
@@ -139,8 +139,8 @@ blocks:
               en: A sentence from the preface of a book on the movement of the heavenly bodies
           - - de: Wer?
               en: Who?
-            - de: Nikolaus Kopernikus, Domherr und Gelehrter aus Polen
-              en: Nicolaus Copernicus, a canon and scholar from Poland
+            - de: Nikolaus Kopernikus, Gelehrter und Kirchenmann aus Polen
+              en: Nicolaus Copernicus, a scholar and churchman from Poland
           - - de: Wann?
               en: When?
             - de: 1543, im Jahr seines Todes gedruckt
@@ -153,8 +153,8 @@ blocks:
               en: Why?
             - de: Er erklärte, wie er auf seine neue Idee gekommen war.
               en: He explained how he had come to his new idea.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Tradition: Er schrieb es für Leser."
               en: "Tradition: He wrote it for readers."
   - type: section
@@ -285,5 +285,5 @@ blocks:
         mistakes:
           - answer: 77
             message:
-              de: "Du hast das Rechnen verschoben: Ziehe 1452 von 1519 ab."
-              en: "You made a slip: subtract 1452 from 1519."
+              de: "Prüfe die Zehnerstelle: Ziehe 1452 von 1519 ab."
+              en: "Check the tens place: subtract 1452 from 1519."

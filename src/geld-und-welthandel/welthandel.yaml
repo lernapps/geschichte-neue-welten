@@ -20,14 +20,14 @@ blocks:
             "Auf dieser Seite lernst du: Wie entstand nach 1492 ein Handel rund um die Welt, und wer zahlte den Preis? Du baust auf den Fahrten und der Eroberung Amerikas auf.
 
 
-            Die Karte zeigt die Wege der Waren. Schalte die Stände um. Die Wege sind schmale Bänder und nur grob gezeichnet.
+            Die Karte zeigt die Wege der Waren. Wähle einen Zeitpunkt. Die Wege sind schmale Bänder und nur grob gezeichnet.
 
             "
           en:
             "On this page you learn: How did trade around the world arise after 1492, and who paid the price? You build on the voyages and the conquest of the Americas.
 
 
-            The map shows the routes of goods. Switch between the stages. The routes are narrow bands, drawn only roughly.
+            The map shows the routes of goods. Choose a point in time. The routes are narrow bands, drawn only roughly.
 
             "
       - type: vue-component
@@ -83,8 +83,8 @@ blocks:
                 - guinea
                 - karibik
               satz:
-                de: "17. und 18. Jahrhundert: Schiffe bringen Waren nach Westafrika, verschleppen versklavte Menschen nach Amerika und bringen Zucker und Tabak nach Europa."
-                en: "17th and 18th century: Ships carry goods to West Africa, transport enslaved people to the Americas and bring sugar and tobacco to Europe."
+                de: "Vom 16. bis zum 19. Jahrhundert, am meisten im 18.: Schiffe bringen Waren nach Westafrika, verschleppen versklavte Menschen nach Amerika und bringen Zucker und Tabak nach Europa."
+                en: "From the 16th to the 19th century, most in the 18th: Ships carry goods to West Africa, transport enslaved people to the Americas and bring sugar and tobacco to Europe."
           texte:
             staende:
               de: Stand der Karte
@@ -119,17 +119,17 @@ blocks:
       - type: text
         text:
           de:
-            "Nach 1492 tauschte man zwischen den Erdteilen Pflanzen, Tiere und Waren. Aus Amerika kamen Kartoffeln, Mais, Tomaten, Kakao, Tabak und viel Silber. Nach Amerika brachten die Europäer Pferde, Rinder, Weizen und Zuckerrohr. Gewürze kamen nun auf dem Seeweg aus Asien. Spanische Schiffe brachten Silber über Manila bis nach China. So entstand der **Welthandel**.
+            "Nach 1492 tauschte man zwischen den Erdteilen Pflanzen, Tiere und Waren. Aus Amerika kamen Kartoffeln, Mais, Tomaten, Kakao, Tabak und viel Silber. Nach Amerika brachten die Europäer Pferde, Rinder, Weizen und Zuckerrohr. Gewürze kamen nun auf dem Seeweg aus Asien. Spanische Schiffe, die Manila-Galeonen, brachten Silber über den Pazifik nach Manila. In China war Silber sehr gefragt, dafür gab es Seide und Porzellan. So entstand der **Welthandel**.
 
 
-            Auf den Plantagen in Amerika wuchsen Zucker, Tabak und Baumwolle. Dafür wurden Menschen aus Afrika versklavt und verschleppt. Das nennt man **Dreieckshandel**. Rund 12 Millionen Menschen wurden über den Atlantik gebracht, viele starben schon auf der Überfahrt.
+            Auf den **Plantagen** in Amerika, großen Feldern für ein Erzeugnis, wuchsen Zucker, Tabak und Baumwolle. Dafür wurden Menschen aus Afrika versklavt und verschleppt. Das nennt man **Dreieckshandel**. In Wirklichkeit fuhren viele Schiffe auch direkt von Afrika nach Südamerika. In den Silberminen, zum Beispiel in Potosí, mussten Einheimische Zwangsarbeit leisten. Rund 12 Millionen Menschen wurden über den Atlantik gebracht, rund 2 Millionen starben schon auf der Überfahrt.
 
             "
           en:
-            "After 1492 plants, animals and goods were exchanged between the continents. From America came potatoes, maize, tomatoes, cocoa, tobacco and a lot of silver. The Europeans brought horses, cattle, wheat and sugar cane to America. Spices now came by sea from Asia. Spanish ships carried silver via Manila as far as China. This is how **world trade** came about.
+            "After 1492 plants, animals and goods were exchanged between the continents. From America came potatoes, maize, tomatoes, cocoa, tobacco and a lot of silver. The Europeans brought horses, cattle, wheat and sugar cane to America. Spices now came by sea from Asia. Spanish ships, the Manila galleons, carried silver across the Pacific to Manila. Silver was in great demand in China, and it bought silk and porcelain. This is how **world trade** came about.
 
 
-            On plantations in America sugar, tobacco and cotton were grown. For this, people from Africa were enslaved and carried away. This is called the **triangular trade**. About 12 million people were taken across the Atlantic, and many died on the crossing.
+            On the **plantations** in America, large fields for one crop, sugar, tobacco and cotton were grown. For this, people from Africa were enslaved and carried away. This is called the **triangular trade**. In reality many ships also sailed straight from Africa to South America. In the silver mines, for example in Potosí, local people had to do forced labour. About 12 million people were taken across the Atlantic, and about 2 million died on the crossing.
 
             "
       - type: definition
@@ -151,7 +151,7 @@ blocks:
 
                 "
               en:
-                "The triangular trade was not trade like any other. People were treated as goods. This was a grave wrong.
+                "The triangular trade was not trade like any other. People were treated as goods. This was a grave injustice.
 
                 "
   - type: section
@@ -169,12 +169,12 @@ blocks:
             de: Olaudah Equiano (echt)
             en: Olaudah Equiano (real)
           work:
-            de: Merkwürdige Lebensgeschichte
+            de: Die interessante Lebensgeschichte
             en: The Interesting Narrative
           year: 1789
         source:
           de: eigene Übertragung ins Deutsche, sinngemäß und stark gekürzt
-          en: own rendering in English, in the sense of the text and much shortened
+          en: own rendering in English, freely translated and much shortened
         licence: CC0-1.0
       - type: table
         caption:
@@ -193,8 +193,8 @@ blocks:
               en: A report on the crossing in the hold of a slave ship
           - - de: Wer?
               en: Who?
-            - de: Olaudah Equiano, in Westafrika geboren, als Kind versklavt, später frei
-              en: Olaudah Equiano, born in West Africa, enslaved as a child, later free
+            - de: Olaudah Equiano, nach eigenen Angaben in Westafrika geboren, als Kind versklavt, später frei
+              en: Olaudah Equiano, by his own account born in West Africa, enslaved as a child, later free
           - - de: Wann?
               en: When?
             - de: Erlebt um 1756, aufgeschrieben 1789
@@ -207,8 +207,8 @@ blocks:
               en: Why?
             - de: Er wollte zeigen, was Sklaverei bedeutet, und sie beenden helfen.
               en: He wanted to show what slavery means and to help end it.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Tradition: Er schrieb es als Buch für die Öffentlichkeit."
               en: "Tradition: He wrote it as a book for the public."
   - type: section
@@ -307,7 +307,7 @@ blocks:
         answer: false
         explanation:
           de: Menschen wurden als Ware behandelt. Das war Unrecht.
-          en: People were treated as goods. That was a wrong.
+          en: People were treated as goods. That was an injustice.
       - type: number
         id: ueberlebt
         text:
@@ -414,11 +414,11 @@ blocks:
               de: Sie zahlten den höchsten Preis.
               en: They paid the highest price.
           - text:
-              de: Alle Beteiligten hatten gleich viel Vorteil.
+              de: Alle Beteiligten hatten ähnlich viel Vorteil.
               en: All involved gained the same.
             correct: false
             info:
-              de: Die Quellen zeigen das Gegenteil.
+              de: "Die Quellen zeigen: Der Gewinn war sehr ungleich verteilt."
               en: The sources show the opposite.
         explanation:
           de: Gewinn und Preis waren sehr ungleich verteilt.
@@ -437,19 +437,19 @@ blocks:
               de: Das verbindet beide Teile der Frage.
               en: This joins both parts of the question.
           - text:
-              de: Geld machte niemanden mächtig.
-              en: Money made nobody powerful.
+              de: Geld machte Kaufleute nicht mächtig, die Herrscher entschieden allein.
+              en: Money did not make merchants powerful; rulers decided alone.
             correct: false
             info:
-              de: Fugger zeigt das Gegenteil.
+              de: Fuggers Brief zeigt das Gegenteil.
               en: Fugger shows the opposite.
           - text:
-              de: Der Welthandel war für alle gerecht.
-              en: World trade was fair for everyone.
+              de: Der Welthandel nützte allen gleich, überall entstanden neue Märkte.
+              en: World trade benefited all equally; new markets arose everywhere.
             correct: false
             info:
-              de: Die Quellen zeigen Unrecht.
-              en: The sources show wrong.
+              de: Die Quellen zeigen Unrecht an versklavten Menschen.
+              en: The sources show injustice.
         explanation:
           de: Eine gute Antwort nennt Macht und Preis.
           en: A good answer names power and price.

@@ -20,14 +20,14 @@ blocks:
             "Auf dieser Seite lernst du: Wie eroberten die Spanier die Reiche der Azteken und Inka, und was bedeutete das für die Menschen dort? Du baust auf den Entdeckungsfahrten auf: Nach Kolumbus kamen Eroberer.
 
 
-            Die Karte zeigt die beiden Reiche und was sich bis 1550 änderte. Schalte die Stände um.
+            Die Karte zeigt die beiden Reiche und was sich bis 1550 änderte. Wähle einen Zeitpunkt.
 
             "
           en:
             "On this page you learn: How did the Spaniards conquer the Aztec and Inca empires, and what did this mean for the people there? You build on the voyages of discovery: After Columbus came conquerors.
 
 
-            The map shows the two empires and what changed by 1550. Switch between the stages.
+            The map shows the two empires and what changed by 1550. Choose a point in time.
 
             "
       - type: vue-component
@@ -87,8 +87,8 @@ blocks:
               orte:
                 - tenochtitlan
               satz:
-                de: "Um 1550: Die Spanier herrschen in Neuspanien (Mexiko) und im Vizekönigreich Peru."
-                en: "About 1550: The Spaniards rule in New Spain (Mexico) and in the Viceroyalty of Peru."
+                de: "Um 1550: Die Spanier haben Neuspanien (Mexiko) und das Vizekönigreich Peru gegründet. Ihre Herrschaft reicht vor allem in Städte und Bergbaugebiete."
+                en: "About 1550: The Spaniards have founded New Spain (Mexico) and the Viceroyalty of Peru. Their rule reaches mainly into towns and mining areas."
               ausschnitt: *id001
           texte:
             staende:
@@ -124,14 +124,14 @@ blocks:
       - type: text
         text:
           de:
-            "1519 landete **Hernán Cortés** mit rund 500 Soldaten bei Veracruz. Er zog nach **Tenochtitlan**, in die Hauptstadt der Azteken. Herrscher **Moctezuma** empfing ihn. Gegen die Azteken kämpften viele Völker mit, die unter ihrer Herrschaft litten, zum Beispiel die Tlaxcalteken. Dazu kamen Pferde und Feuerwaffen der Spanier. Vor allem aber brachten die Spanier Krankheiten wie die Pocken mit. Sie töteten viele Menschen. 1521 fiel Tenochtitlan.
+            "1519 landete **Hernán Cortés** mit rund 500 Soldaten bei Veracruz. Er zog nach **Tenochtitlan**, in die Hauptstadt der Azteken. Herrscher **Moctezuma** empfing ihn. Gegen die Azteken kämpften viele Völker als Verbündete der Spanier, die unter ihrer Herrschaft litten, zum Beispiel die Tlaxcalteken. Dazu kamen Pferde und Feuerwaffen der Spanier. Vor allem aber brachten die Spanier Krankheiten mit. Ab 1520 breiteten sich die Pocken aus und töteten viele Menschen. 1521 fiel Tenochtitlan.
 
 
             1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Auch das Inkareich wurde erobert.
 
             "
           en:
-            "In 1519 **Hernán Cortés** landed near Veracruz with about 500 soldiers. He marched to **Tenochtitlan**, the Aztec capital. The ruler **Moctezuma** received him. Many peoples who suffered under Aztec rule fought against the Aztecs, for example the Tlaxcalans. In addition there were horses and firearms of the Spaniards. Above all, the Spaniards brought diseases such as smallpox. They killed many people. In 1521 Tenochtitlan fell.
+            "In 1519 **Hernán Cortés** landed near Veracruz with about 500 soldiers. He marched to **Tenochtitlan**, the Aztec capital. The ruler **Moctezuma** received him. Many peoples who suffered under Aztec rule fought against the Aztecs as allies of the Spaniards, for example the Tlaxcalans. In addition there were horses and firearms of the Spaniards. Above all, the Spaniards brought diseases. From 1520 smallpox spread and killed many people. In 1521 Tenochtitlan fell.
 
 
             In 1532 **Francisco Pizarro** captured the ruler of the Incas, Atahualpa. The Inca Empire was conquered too.
@@ -161,7 +161,7 @@ blocks:
       - type: text
         text:
           de:
-            "Hier berichten zwei Seiten. Lies beide und vergleiche. Beide Zitate sind sinngemäß in eigenen Worten übertragen.
+            "Hier berichten zwei Seiten. Lies beide und vergleiche. Die zwei echten Zitate danach sind sinngemäß in eigenen Worten übertragen.
 
 
             **Inés** (Händlerstochter in Sevilla, erfunden): „Mein Onkel zog mit Cortés. Er schreibt von einer Stadt voller Gold. Ich möchte sie sehen.“
@@ -171,7 +171,7 @@ blocks:
 
             "
           en:
-            'Two sides report here. Read both and compare. Both quotations are given in the sense of the text in our own words.
+            'Two sides report here. Read both and compare. Both quotations are given freely translated in our own words.
 
 
             **Inés** (a merchant''s daughter in Seville, invented): "My uncle went with Cortés. He writes of a city full of gold. I would like to see it."
@@ -194,7 +194,7 @@ blocks:
           year: 1520
         source:
           de: eigene Übertragung ins Deutsche, sinngemäß und gekürzt
-          en: own rendering in English, in the sense of the text and shortened
+          en: own rendering in English, freely translated and shortened
         licence: CC0-1.0
       - type: table
         caption:
@@ -227,8 +227,8 @@ blocks:
               en: Why?
             - de: Er wollte dem König berichten und sein Vorgehen rechtfertigen.
               en: He wanted to report to the king and justify his actions.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Tradition: Er schrieb es, damit der König es liest."
               en: "Tradition: He wrote it so that the king would read it."
       - type: quote
@@ -247,7 +247,7 @@ blocks:
             en: after 1555
         source:
           de: eigene Nacherzählung nach dem Florentiner Codex, sinngemäß
-          en: own retelling after the Florentine Codex, in the sense of the text
+          en: own retelling after the Florentine Codex, freely translated
         licence: CC0-1.0
       - type: table
         caption:
@@ -280,8 +280,8 @@ blocks:
               en: Why?
             - de: Sahagún wollte die Kultur kennenlernen, um die Menschen zum christlichen Glauben zu führen.
               en: Sahagún wanted to learn about the culture in order to lead the people to the Christian faith.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Tradition: erzählt und später aufgeschrieben"
               en: "Tradition: told and written down later"
   - type: section
@@ -297,8 +297,8 @@ blocks:
           en: Who says or writes this? Match.
         pairs:
           - left:
-              de: „Die Stadt ist groß und reich, ich berichte dem König.“
-              en: '"The city is big and rich, I report to the king."'
+              de: „Der Marktplatz ist doppelt so groß wie der von Salamanca.“
+              en: '"The market square is twice as big as that of Salamanca."'
             right:
               de: Cortés (Spanier)
               en: Cortés (Spaniard)
@@ -378,7 +378,7 @@ blocks:
               de: Aber allein hätten 500 Soldaten es nicht geschafft.
               en: But 500 soldiers alone could not have done it.
           - text:
-              de: Die Spanier waren viel mehr Soldaten.
+              de: Die Spanier hatten viel mehr Soldaten.
               en: The Spaniards had many more soldiers.
             correct: false
             info:
@@ -429,8 +429,8 @@ blocks:
         mistakes:
           - answer: 23
             message:
-              de: Rechne 1532 minus 1519, nicht plus.
-              en: Calculate 1532 minus 1519.
+              de: Rechne 1532 minus 1519. Zähle noch einmal nach.
+              en: Calculate 1532 minus 1519. Count again.
   - type: section
     id: urteil
     title:
@@ -452,8 +452,8 @@ blocks:
           en: What shows who gained? Choose everything that is right.
         options:
           - text:
-              de: Gold und Silber gingen nach Spanien und Portugal.
-              en: Gold and silver went to Spain and Portugal.
+              de: Gold und Silber gingen vor allem nach Spanien.
+              en: Gold and silver went mostly to Spain.
             correct: true
             info:
               de: Die Herrscher in Europa wurden reicher.
@@ -482,25 +482,25 @@ blocks:
           en: Which answer to the key question fits best?
         options:
           - text:
-              de: Nutzen hatten vor allem Herrscher und Kaufleute in Europa, den Preis zahlten Menschen in Amerika.
+              de: Vor allem Herrscher und Kaufleute in Europa gewannen, und Menschen in Amerika zahlten den Preis.
               en: The gain went mostly to rulers and merchants in Europe; the price was paid by people in the Americas.
             correct: true
             info:
               de: Das stützt sich auf Quellen beider Seiten.
               en: This rests on sources from both sides.
           - text:
-              de: Alle hatten gleich viel Nutzen.
-              en: Everyone gained the same.
+              de: Alle Beteiligten gewannen ähnlich viel, auch die Azteken und Inka.
+              en: All involved gained about the same, the Aztecs and Incas too.
             correct: false
             info:
-              de: Die Quellen zeigen das Gegenteil.
-              en: The sources show the opposite.
+              de: Die Quellen zeigen, dass die Eroberten litten.
+              en: The sources show that the conquered suffered.
           - text:
-              de: Niemand hatte Nutzen.
-              en: Nobody gained.
+              de: Nutzen hatten vor allem die Menschen in Amerika, weil Europäer ihnen neue Tiere brachten.
+              en: The gain went mostly to the people of the Americas, because Europeans brought them new animals.
             correct: false
             info:
-              de: Europäische Herrscher gewannen Reichtum.
+              de: Europäische Herrscher gewannen Reichtum, die Menschen in Amerika verloren viel.
               en: European rulers gained wealth.
         explanation:
           de: Eine gute Antwort vergleicht die Sichten.

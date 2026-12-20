@@ -9,7 +9,7 @@
   x: 569.4
   y: 140.8
 - id: amerika-unbekannt
-  name: { de: "Amerika: den Europäern unbekannt", en: "The Americas: unknown to Europeans" }
+  name: { de: "Amerika: den meisten Europäern unbekannt", en: "The Americas: unknown to most Europeans" }
   kuerzel: U
   muster: 4
   pfad: M27.8 310.2L27.8 0.0L291.7 0.0L291.7 52.8L375.0 52.8L408.3 70.4L408.3 310.2Z
@@ -50,7 +50,7 @@
   name: { de: Reich der Azteken, en: Aztec Empire }
   kuerzel: Z
   muster: 1
-  pfad: M208.3 132.0L241.7 132.0L241.7 151.8L208.3 151.8Z
+  pfad: M216.7 137.5L238.9 137.5L238.9 151.8L216.7 151.8Z
   x: 225.0
   y: 140.8
 - id: inka

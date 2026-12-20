@@ -149,26 +149,27 @@ Neue Seiten später: Eintrag in chapter.yaml und app.yaml, Abschnitts-ids wie ob
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Seite renaissance-und-humanismus komplett (de, en): Bildvergleich, Quelle Pico mit Kärtchen, Leitfrage, Zeitstrahl, Übungen
+- [x] Seite renaissance-und-humanismus komplett (de, en): Bildvergleich, Quelle Pico mit Kärtchen, Leitfrage, Zeitstrahl, Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1: Wiederholung, kunst-und-wissenschaft, buchdruck mit Bildfolge, Internetvergleich und Urteil
-- [ ] Grundkarte Welt, Gebiete und Orte als Daten, Karten und Bilder für Kapitel 2
-- [ ] Kapitel 2: Wiederholung, entdeckungsfahrten, eroberung-amerikas mit Stimmen und Urteil
-- [ ] Kapitel 3: Wiederholung, fugger, welthandel mit Dreieckshandel, Gegenwartsbezug und Urteil
-- [ ] Glossar, Quellen, Medienübersicht und Englisch prüfen
+      Creator: Orchestrator: Auftrag gilt, ohne Warten weiterbauen; Seiten stehen
+- [x] Kapitel 1: Wiederholung, kunst-und-wissenschaft, buchdruck mit Bildfolge, Internetvergleich und Urteil
+- [x] Grundkarte Welt, Gebiete und Orte als Daten, Karten und Bilder für Kapitel 2
+- [x] Kapitel 2: Wiederholung, entdeckungsfahrten, eroberung-amerikas mit Stimmen und Urteil
+- [x] Kapitel 3: Wiederholung, fugger, welthandel mit Dreieckshandel, Gegenwartsbezug und Urteil
+- [x] Glossar, Quellen, Medienübersicht und Englisch prüfen
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

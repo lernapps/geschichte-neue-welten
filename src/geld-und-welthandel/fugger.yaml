@@ -126,14 +126,14 @@ blocks:
             "Die Familie **Fugger** aus Augsburg begann als Tuchhändler. **Jakob Fugger** (1459 bis 1525) machte sie reich. Er kaufte Anteile an Silber- und Kupferbergwerken. Er verlieh auch Geld an Herrscher, das nennt man **Kredit**. Dafür bekam er Zinsen und Rechte an Bergwerken als Sicherheit.
 
 
-            1519 wurde Karl V. Kaiser. Die Kurfürsten ließen sich ihre Stimme bezahlen. Fugger lieh Karl den größten Teil des Geldes. Wer dem Kaiser Geld leiht, hat Einfluss. 1521 gründete Jakob Fugger die **Fuggerei**, eine Siedlung für arme Augsburger. Die Jahresmiete bleibt bis heute ein rheinischer Gulden, das sind weniger als ein Euro.
+            1519 wurde Karl V. Kaiser. Die sieben Kurfürsten wählten den Kaiser und nahmen dafür Geld. Fugger lieh Karl den größten Teil des Geldes. Wer dem Kaiser Geld leiht, hat Einfluss. 1521 gründete Jakob Fugger die **Fuggerei**, eine Siedlung für arme Augsburger. Die Jahresmiete bleibt bis heute ein rheinischer Gulden, das sind weniger als ein Euro.
 
             "
           en:
             "The **Fugger** family from Augsburg began as cloth merchants. **Jakob Fugger** (1459 to 1525) made them rich. He bought shares in silver and copper mines. He also lent money to rulers, which is called a **loan** or **credit**. In return he got interest and rights to mines as security.
 
 
-            In 1519 Charles V became emperor. The electors had their votes paid for. Fugger lent Charles the largest part of the money. Whoever lends the emperor money has influence. In 1521 Jakob Fugger founded the **Fuggerei**, a settlement for poor people of Augsburg. The yearly rent is still one Rhenish guilder, which is less than one euro.
+            In 1519 Charles V became emperor. The seven electors chose the emperor and took money for their votes. Fugger lent Charles the largest part of the money. Whoever lends the emperor money has influence. In 1521 Jakob Fugger founded the **Fuggerei**, a settlement for poor people of Augsburg. The yearly rent is still one Rhenish guilder, which is less than one euro.
 
             "
       - type: definition
@@ -186,14 +186,14 @@ blocks:
       - type: text
         text:
           de:
-            "**Lena** (Schreiberin im Kontor der Fugger, erfunden): „Jeden Tag schreibe ich Briefe. Wer schuldet uns Geld? Wo liegt Silber bereit? Ohne uns kann der Kaiser seine Soldaten nicht bezahlen.“
+            "**Lena** (Schreiberin im Büro der Fugger, erfunden): „Jeden Tag schreibe ich Briefe. Wer schuldet uns Geld? Wo liegt Silber bereit? Ohne uns kann der Kaiser seine Soldaten nicht bezahlen.“
 
 
             Jakob Fugger selbst schrieb 1523 an den Kaiser. Das Zitat ist in heutiges Deutsch übertragen.
 
             "
           en:
-            '**Lena** (a clerk in the Fuggers'' counting house, invented): "Every day I write letters. Who owes us money? Where is silver ready? Without us the emperor cannot pay his soldiers."
+            '**Lena** (a clerk in the Fuggers'' office, invented): "Every day I write letters. Who owes us money? Where is silver ready? Without us the emperor cannot pay his soldiers."
 
 
             Jakob Fugger himself wrote to the emperor in 1523. The quotation is rendered in today''s language.
@@ -213,7 +213,7 @@ blocks:
           year: 1523
         source:
           de: eigene Übertragung ins heutige Deutsch, sinngemäß und gekürzt
-          en: own rendering into modern English, in the sense of the text and shortened
+          en: own rendering into modern English, freely translated and shortened
         licence: CC0-1.0
       - type: table
         caption:
@@ -246,8 +246,8 @@ blocks:
               en: Why?
             - de: Fugger wollte sein verliehenes Geld mit Zinsen zurück.
               en: Fugger wanted his lent money back with interest.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Überrest: Ein Brief im Alltag, nicht für spätere Leser geschrieben."
               en: "Remnant: A letter of everyday business, not written for later readers."
   - type: section
@@ -288,8 +288,8 @@ blocks:
               en: With conquering foreign countries
             correct: false
             info:
-              de: Das taten die Spanier, nicht die Fugger.
-              en: The Spaniards did that, not the Fuggers.
+              de: Das taten vor allem Herrscher wie die Spanier. Die Fugger verdienten mit Handel, Bergbau und Krediten.
+              en: That was done mostly by rulers such as the Spaniards. The Fuggers earned with trade, mining and credit.
         explanation:
           de: Handel, Bergbau und Kredite zusammen machten die Fugger reich.
           en: Trade, mining and credit together made the Fuggers rich.

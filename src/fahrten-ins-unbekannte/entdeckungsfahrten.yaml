@@ -18,7 +18,7 @@ blocks:
           de: |
             **Leitfrage dieses Kapitels: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
 
-            Auf dieser Seite lernst du: Warum sind Europäer um 1500 über die Ozeane gefahren, und was half ihnen dabei? Das Bild vom Mensch im Mittelpunkt aus dem ersten Kapitel gehört dazu: Man wollte die Welt erforschen und nutzen.
+            Auf dieser Seite lernst du: Warum sind Europäer um 1500 über die Ozeane gefahren, und was half ihnen dabei? Das Bild vom Menschen im Mittelpunkt aus dem ersten Kapitel gehört dazu: Man wollte die Welt erforschen und nutzen.
           en: |
             **Key question of this chapter: Who gained from the voyages into the unknown, and who paid the price?**
 
@@ -54,9 +54,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Karte zeigt, was die Europäer vor 1492 von der Welt kannten und wie sich das bei drei Fahrten änderte. Schalte die Stände um. Was neu dazukommt, hat einen dicken Rand. Die Wege sind schmale Bänder, die Linien sind nur grob gezeichnet.
+            Die Karte zeigt, was die Europäer vor 1492 von der Welt kannten und wie sich das bei drei Fahrten änderte. Wähle einen Zeitpunkt. Was neu dazukommt, hat einen dicken Rand. Die Wege sind schmale Bänder, die Linien sind nur grob gezeichnet.
           en: |
-            The map shows what Europeans knew of the world before 1492 and how that changed with three voyages. Switch between the stages. What is new has a thick border. The routes are narrow bands, drawn only roughly.
+            The map shows what Europeans knew of the world before 1492 and how that changed with three voyages. Choose a point in time. What is new has a thick border. The routes are narrow bands, drawn only roughly.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -91,8 +91,8 @@ blocks:
               gebiete: [alte-welt, amerika-neu, kolumbus, da-gama, magellan]
               orte: [magellanstrasse, cebu]
               satz:
-                de: "1519 bis 1522: Die Flotte Magellans umrundet als erste die Erde. Magellan selbst stirbt unterwegs."
-                en: "1519 to 1522: Magellan's fleet is the first to sail round the Earth. Magellan himself dies on the way."
+                de: "1519 bis 1522: Die Flotte Magellans umrundet als erste die Erde. Magellan selbst stirbt unterwegs. Nur eines der fünf Schiffe kehrt zurück."
+                en: "1519 to 1522: Magellan's fleet is the first to sail round the Earth. Magellan himself dies on the way. Only one of the five ships comes back."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Auf der Karte:", en: "On the map:" }
@@ -115,9 +115,9 @@ blocks:
       - type: text
         text:
           de: |
-            Europäer wollten **Gewürze** wie Pfeffer, Seide und Gold aus Asien. Auf dem Landweg war die Ware teuer, denn viele Zwischenhändler verdienten mit. Portugal und Spanien suchten deshalb einen **Seeweg** nach Indien. Dazu kamen Neugier, der Wunsch, den christlichen Glauben zu verbreiten, und die Macht der Könige.
+            Europäer wollten **Gewürze** wie Pfeffer. Dazu wollten sie Seide und Gold aus Asien. Auf dem Landweg war die Ware teuer, denn viele Zwischenhändler verdienten mit. Portugal und Spanien suchten deshalb einen **Seeweg** nach Indien. Dazu kamen Neugier, der Wunsch, den christlichen Glauben zu verbreiten, und die Macht der Könige.
           en: |
-            Europeans wanted **spices** such as pepper, silk and gold from Asia. Goods were expensive on the land route, because many middlemen took a share. Portugal and Spain therefore looked for a **sea route** to India. There were also curiosity, the wish to spread the Christian faith and the power of kings.
+            Europeans wanted **spices** such as pepper. They also wanted silk and gold from Asia. Goods were expensive on the land route, because many middlemen took a share. Portugal and Spain therefore looked for a **sea route** to India. There were also curiosity, the wish to spread the Christian faith and the power of kings.
       - type: definition
         term: { de: Gewürze, en: Spices }
         explanation:
@@ -155,8 +155,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Menschen längst. Er wollte auf dem Westweg nach Indien. Er schätzte die Erde zu klein und stieß auf Amerika, wo schon Menschen lebten.
-              en: Columbus did not want to prove that the Earth is round. Educated people had known that for a long time. He wanted to reach India by sailing west. He thought the Earth was smaller than it is and came upon the Americas, where people already lived.
+              de: Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Menschen längst. Er wollte auf dem Westweg nach Indien. Er schätzte die Erde zu klein und stieß auf Amerika, wo schon Menschen lebten. Bis zu seinem Tod glaubte er, in Indien gewesen zu sein.
+              en: Columbus did not want to prove that the Earth is round. Educated people had known that for a long time. He wanted to reach India by sailing west. He thought the Earth was smaller than it is and came upon the Americas, where people already lived. Until his death he believed he had been in India.
   - type: section
     id: uebung
     title:
@@ -263,6 +263,12 @@ blocks:
           de: Nur ein Schiff, die Victoria, kam zurück. Die Fahrt war sehr gefährlich.
           en: Only one ship, the Victoria, came back. The voyage was very dangerous.
         mistakes:
+          - answer: 4
+            message:
+              {
+                de: "Dann wäre fast die ganze Flotte heimgekehrt. Lies noch einmal den Satz unter der Karte.",
+                en: "Then almost the whole fleet would have come home. Read the sentence under the map again.",
+              }
           - answer: 5
             message:
               {

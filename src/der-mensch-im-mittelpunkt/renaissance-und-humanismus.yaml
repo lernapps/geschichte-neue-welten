@@ -239,7 +239,7 @@ blocks:
           year: 1486
         source:
           de: eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt
-          en: own translation from the Latin, in the sense of the text and shortened
+          en: own translation from the Latin, freely translated and shortened
         licence: CC0-1.0
       - type: table
         caption:
@@ -272,8 +272,8 @@ blocks:
               en: Why?
             - de: Er wollte zeigen, dass der Mensch Würde hat und frei wählen kann.
               en: He wanted to show that humans have dignity and can choose freely.
-          - - de: Überrest oder Tradition?
-              en: Remnant or tradition?
+          - - de: Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)?
+              en: Remnant (not made for later) or tradition (made for later readers)?
             - de: "Tradition: Er schrieb den Text, damit andere ihn lesen."
               en: "Tradition: He wrote the text so that others would read it."
       - type: single-choice
@@ -322,8 +322,8 @@ blocks:
               de: Renaissance
               en: Renaissance
             right:
-              de: Wiedergeburt von Kunst und Wissen der Antike
-              en: Rebirth of the art and knowledge of antiquity
+              de: Neubelebung von Kunst und Wissen der Antike
+              en: Reviving of the art and knowledge of antiquity
           - left:
               de: Humanismus
               en: Humanism

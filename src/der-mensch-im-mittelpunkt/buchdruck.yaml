@@ -83,14 +83,14 @@ blocks:
       - type: text
         text:
           de:
-            "Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe war ein kleines Stück Metall. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
+            "Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Die zusammengesetzte Seite heißt **Satz**. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
 
 
             Danach gab es bald in vielen Städten Druckereien. Bücher und Flugblätter wurden billiger. Mehr Menschen konnten lesen. Wissen und Meinungen verbreiteten sich schneller als je zuvor.
 
             "
           en:
-            "Before 1450 monks and scribes copied books by hand. That took months and cost a lot. Around 1450 **Johannes Gutenberg** developed **printing with movable type** in Mainz. Each letter was a small piece of metal. The letters could be put together again and again. His famous Bible was made around 1455.
+            "Before 1450 monks and scribes copied books by hand. That took months and cost a lot. Around 1450 **Johannes Gutenberg** developed **printing with movable type** in Mainz. Each letter, a **type**, was a small piece of metal. The assembled page is called the **set page**. The letters could be put together again and again. His famous Bible was made around 1455.
 
 
             Soon there were print shops in many towns. Books and leaflets became cheaper. More people could read. Knowledge and opinions spread faster than ever.
@@ -118,18 +118,18 @@ blocks:
           - type: text
             text:
               de:
-                "Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. Neu waren die beweglichen Metall-Lettern. Mit ihnen konnte man schnell viele verschiedene Seiten setzen.
+                "Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. In Europa neu waren die beweglichen Metall-Lettern. In Korea druckte man schon früher damit. Mit den Lettern konnte man schnell viele verschiedene Seiten setzen.
 
                 "
               en:
-                "Gutenberg did not invent printing as such. Woodblock printing already existed. New were the movable metal letters. With them one could set many different pages quickly.
+                "Gutenberg did not invent printing as such. Woodblock printing already existed. New in Europe were the movable metal letters. In Korea people had printed with them earlier. With type one could set many different pages quickly.
 
                 "
   - type: section
     id: uebung
     title:
-      de: Üben
-      en: Practise
+      de: Übung
+      en: Practice
     blocks:
       - type: ordering
         id: druckschritte
@@ -145,11 +145,9 @@ blocks:
             en: The letters are inked.
           - de: Man drückt ein Blatt Papier in der Presse auf die Buchstaben.
             en: A sheet of paper is pressed onto the letters in the press.
-          - de: Man hängt den bedruckten Bogen zum Trocknen auf.
-            en: The printed sheet is hung up to dry.
         explanation:
-          de: Erst braucht man die Lettern, dann den Satz, dann Farbe und Presse. Zuletzt trocknet der Bogen.
-          en: First you need the type, then the set page, then ink and press. Last the sheet dries.
+          de: Erst braucht man die Lettern, dann den Satz, dann Farbe und Presse. Zuletzt entsteht das bedruckte Blatt.
+          en: First you need the type, then the set page, then ink and press. Last comes the printed sheet.
       - type: single-choice
         id: neu-bei-gutenberg
         text:
@@ -328,12 +326,12 @@ blocks:
               de: Gedrucktes und Gepostetes kann falsch sein.
               en: Printed and posted things can be wrong.
           - text:
-              de: Beide gibt es nur mit Strom.
-              en: Both only work with electricity.
+              de: Bei beiden weiß man immer sicher, ob etwas stimmt.
+              en: With both you always know for sure whether something is true.
             correct: false
             info:
-              de: Gedruckt wurde von Hand mit einer Presse.
-              en: Printing was done by hand with a press.
+              de: Auch Gedrucktes kann falsch sein.
+              en: Printed things can be wrong too.
         explanation:
           de: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
           en: Both spread fast, and both need critical reading.
@@ -381,12 +379,12 @@ blocks:
               de: Das zeigt, warum sich Neues schnell verbreitete.
               en: This shows why new things spread fast.
           - text:
-              de: Es gab damals schon das Internet.
-              en: The internet already existed.
+              de: Alle Menschen durften nun frei bestimmen, wie sie leben.
+              en: All people were now free to decide how to live.
             correct: false
             info:
-              de: Das ist falsch, es gab Druckerpressen.
-              en: That is wrong; there were printing presses.
+              de: Das stimmt nicht. Viele Menschen hatten weiter feste Pflichten.
+              en: That is not true. Many people still had fixed duties.
         explanation:
           de: Neues Menschenbild, Fragen und Druck gehören zusammen.
           en: A new view of humans, questions and printing belong together.
@@ -404,15 +402,15 @@ blocks:
               de: Das verbindet Denken und Verbreitung.
               en: This joins thinking and spreading.
           - text:
-              de: Neu war nur die Kunst, über das Denken lässt sich nichts sagen.
-              en: Only art was new; nothing can be said about thinking.
+              de: Neu war vor allem die Kunst, das Denken der Menschen blieb wie im Mittelalter.
+              en: What was new was mostly art; people's thinking stayed as in the Middle Ages.
             correct: false
             info:
               de: Kopernikus und Pico zeigen neues Denken.
               en: Copernicus and Pico show new thinking.
           - text:
-              de: Neu war nur der Buchdruck, das Denken blieb wie im Mittelalter.
-              en: Only printing was new; thinking stayed as in the Middle Ages.
+              de: Neu war vor allem der Buchdruck, die Menschen fragten und rechneten nicht anders als zuvor.
+              en: What was new was mostly printing; people did not ask or calculate differently than before.
             correct: false
             info:
               de: Das Menschenbild hatte sich gewandelt.

@@ -5,59 +5,45 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Neue Welten: Renaissance, Buchdruck und Entdeckungen“ (Epic Geschichte, Issue lernapps/apps#512), Strang `geschichte/fruehe-neuzeit`. Sprachen: Deutsch (einfache Sprache, „du“) und Englisch (plain English, „you“).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Lernlandkarte Geschichte (https://lernapps.net/apps/map/geschichte.json), Strang „Frühe Neuzeit“. Keine Klassenstufe in Titeln und Texten (Themen liegen je Bundesland in anderen Jahren). Orientierung: Lehrpläne HE, BY, NW laut `.vibe/research-geschichte.md` in lernapps/apps; nicht erforderlich. Die App folgt der Lernlandkarte.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `der-mensch-im-mittelpunkt`: `renaissance-und-humanismus` (Seite renaissance-und-humanismus), `kunst-und-wissenschaft-der-renaissance` (kunst-und-wissenschaft), `buchdruck` (buchdruck). Recap `wiederholung`: erbe-der-antike, glaube-im-mittelalter.
+Kapitel 2 `fahrten-ins-unbekannte`: `entdeckungsfahrten` (entdeckungsfahrten), `eroberung-amerikas` (eroberung-amerikas). Recap: handel-mit-asien-und-afrika.
+Kapitel 3 `geld-und-welthandel`: `fugger` (fugger), `welthandel` (welthandel). Recap: hanse-und-fernhandel.
+Übungs-ids stehen in den Seiten (z. B. `bild-unterschied`, `urteil-belege`, `urteil-art`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Abschnitts-ids: `einstieg` (Ziel in Kinderworten, bei der ersten Seite eines Kapitels die Leitfrage und die `ZeitstrahlAnzeige`, Karte oder Bild), `erklaerung` (kurzer Text, Definitionen), `quelle` (Zitat mit Quellenkärtchen als `table`, `rowHeaders`, Zeilen Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?), `uebung` (Pflichtübungen), `heute` (Gegenwartsbezug), `urteil` (am Kapitelende: Belege als `multiple-choice`, Urteil als `single-choice`, dieselbe Leitfrage wie am Anfang). Seiten höchstens 350 Wörter Text. `ordering` ohne Zahl in den Optionen.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Begriffe einmal im Glossar (`definition`), beim ersten Vorkommen pro Seite kurz erklärt: Renaissance, Humanismus, Weltbild, Buchdruck, Flugblatt, Gewürze, Seeweg, Kredit, Bergbau, Dreieckshandel. Jahreszahlen „1492“, „um 1450“; Jahrhunderte „16. Jahrhundert“. Figuren tragen die Marke „erfunden“ oder „echt“; echte Menschen sprechen nur mit Worten aus Quellen (eigene Übersetzung, gekennzeichnet).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Quellenkärtchen lesen (`single-choice` zur Quelle), Zuordnen (`matching`, auch Stimmen und Sichten), Reihenfolge (`ordering`, keine Zahlen), Ursachen und Folgen (`multiple-choice`), Jahre rechnen (`number` mit `mistakes`), Urteil mit Belegen. Beispiel: `src/fahrten-ins-unbekannte/eroberung-amerikas.yaml`, ids `stimmen`, `siegursachen`, `urteil-nutzen`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Karten: `KarteAnzeige` (G-02) mit `src/data/welt-grundkarte.yaml` (Natural Earth via world-atlas, ganze Welt, Plattkarte x = (Länge + 180) · 2,7778, y = (84 − Breite) · 2,2), `welt-gebiete.yaml` (Gebiete und Wege), `welt-orte.yaml`. Wege sind schmale Bänder (`meer: true`, Erweiterung des Feldes `Gebiet`: nicht auf das Land beschnitten). Zeitstrahl: `ZeitstrahlAnzeige` (G-01) mit `abschnitt`, `ereignisse`. Bilder in `src/images/`, selbst gezeichnete SVG ohne Text (`bildvergleich`, `weltbild`, `buchdruck-schritte`, `radkarte`), über `labelled-figure` beschriftet, Quelle „eigene Zeichnung“, Lizenz CC0-1.0. Nachzeichnungen heißen so.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Eigene Übersetzungen oder Nacherzählungen, sinngemäß und gekennzeichnet: Pico della Mirandola 1486, Kopernikus 1543, Cortés 1520, Florentiner Codex Buch 12, Fugger-Brief 1523, Equiano 1789. Fakten aus Fachliteratur; Zitate und Zahlen (verschleppte Menschen, Fuggerei-Miete) sind sinngemäß und vor Veröffentlichung fachlich gegenzulesen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz in der Lernlandkarte wählen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, Seiten und, falls nötig, einer `wiederholung` (recap). 3. Kapitel in `src/app.yaml` eintragen. 4. Abschnitte wie oben, Quelle mit Kärtchen, Übungen aus den Mustern, Deutsch und Englisch. 5. Karten: Gebiete und Orte in `src/data/welt-*.yaml` ergänzen. 6. `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Wege auf dem Meer brauchen `meer: true`, sonst beschneidet die Karte sie auf das Land.
+- Mehr als vier Textblöcke hintereinander (auch Definitionen) meldet `explainer-text-load`; eine Karte, ein Bild oder eine Übung dazwischen setzen.
+- Eine Datei in `src/data/`, die keine Seite nutzt, bricht den Build.
