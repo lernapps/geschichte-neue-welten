@@ -420,22 +420,22 @@ blocks:
           en: Both sources speak about the Spaniards in Tenochtitlan. What distinguishes them, as the cards show?
         options:
           - text:
-              de: Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben.
-              en: Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision.
+              de: Cortés schrieb sofort für den König, der Codex entstand Jahrzehnte später.
+              en: Cortés wrote at once for the king, the Codex arose decades later.
             correct: true
             info:
               de: "Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand."
               en: "Both sources have limits: purpose and time gap."
           - text:
-              de: Cortés' Brief ist eine Darstellung, der Codex eine Quelle.
-              en: Cortés's letter is an account, the Codex is a source.
+              de: Cortés' Brief ist eine spätere Darstellung, der Codex eine Quelle aus der Zeit.
+              en: Cortés's letter is a later account, the Codex a source from the time.
             correct: false
             info:
               de: Beide stammen aus der Zeit und sind Quellen.
               en: Both come from the time and are sources.
           - text:
-              de: Beide wurden von Azteken geschrieben und zeigen die gleiche Sicht.
-              en: Both were written by Aztecs and show the same view.
+              de: Beide stammen von Azteken und zeigen darum dieselbe Sicht der Dinge.
+              en: Both come from Aztecs and therefore show the same view of things.
             correct: false
             info:
               de: Cortés war Spanier. Die Sichten unterscheiden sich.

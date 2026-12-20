@@ -297,22 +297,22 @@ blocks:
           en: What does the source card tell about Copernicus's intention in the preface?
         options:
           - text:
-              de: Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen.
-              en: He wanted to explain how he had come to his new idea so that readers would take it seriously.
+              de: Er erklärt, wie er auf seine Idee kam, damit Leser sie ernst nehmen.
+              en: He explains how he came to his idea so that readers take it seriously.
             correct: true
             info:
               de: Das Vorwort war für den Papst und Gelehrte bestimmt.
               en: The preface was meant for the pope and scholars.
           - text:
-              de: Er wollte seine Idee geheim halten und niemandem zeigen.
-              en: He wanted to keep his idea secret and show it to nobody.
+              de: Er hält seine Idee geheim, damit der Papst sie nicht erfährt.
+              en: He keeps his idea secret so that the pope does not learn of it.
             correct: false
             info:
-              de: Er ließ das Buch drucken.
-              en: He had the book printed.
+              de: Er ließ das Buch drucken und widmete es dem Papst.
+              en: He had the book printed and dedicated it to the pope.
           - text:
-              de: Er wollte den Papst bitten, sein Buch zu verbieten.
-              en: He wanted to ask the pope to ban his book.
+              de: Er bittet den Papst, das Buch zu verbieten, weil es zu gefährlich ist.
+              en: He asks the pope to ban the book because it is too dangerous.
             correct: false
             info:
               de: Er widmete das Buch dem Papst.

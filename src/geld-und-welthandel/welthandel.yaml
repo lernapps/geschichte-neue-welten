@@ -451,26 +451,26 @@ blocks:
           en: Which answer to the key question fits best?
         options:
           - text:
-              de: Kaufleute wurden mit Handel, Bergbau und Krediten mächtig; den Preis zahlten vor allem versklavte und eroberte Menschen.
-              en: Merchants became powerful through trade, mining and credit; the price was paid above all by enslaved and conquered people.
+              de: Kaufleute wurden durch Handel und Kredite mächtig, den Preis zahlten Versklavte und Eroberte.
+              en: Merchants became powerful through trade and credit; enslaved and conquered people paid the price.
             correct: true
             info:
               de: Das verbindet beide Teile der Frage.
               en: This joins both parts of the question.
           - text:
-              de: Geld machte Kaufleute nicht mächtig, die Herrscher entschieden allein.
-              en: Money did not make merchants powerful; rulers decided alone.
+              de: Geld machte Kaufleute nicht mächtig, denn die Herrscher entschieden allein über alles.
+              en: Money did not make merchants powerful, because rulers alone decided everything.
             correct: false
             info:
               de: Fuggers Brief zeigt das Gegenteil.
-              en: Fugger shows the opposite.
+              en: Fugger's letter shows the opposite.
           - text:
-              de: Der Welthandel nützte allen gleich, überall entstanden neue Märkte.
-              en: World trade benefited all equally; new markets arose everywhere.
+              de: Der Welthandel nützte allen gleich, denn überall entstanden neue Märkte und Arbeit.
+              en: World trade benefited all equally, because new markets and work arose everywhere.
             correct: false
             info:
               de: Die Quellen zeigen Unrecht an versklavten Menschen.
-              en: The sources show injustice.
+              en: The sources show injustice to enslaved people.
         explanation:
           de: Eine gute Antwort nennt Macht und Preis.
           en: A good answer names power and price.
