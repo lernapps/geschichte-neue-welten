@@ -187,9 +187,9 @@ Many things on your table have travelled far: chocolate, potatoes, tomatoes, sug
 - Task: Which answer to the key question fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Merchants became powerful through trade, mining and credit; the price was paid above all by enslaved and conquered people. – This joins both parts of the question.
-  - ✗ Money did not make merchants powerful; rulers decided alone. – Fugger shows the opposite.
-  - ✗ World trade benefited all equally; new markets arose everywhere. – The sources show injustice.
-- Solution: Merchants became powerful through trade, mining and credit; the price was paid above all by enslaved and conquered people.
+  - ✓ Merchants became powerful through trade and credit; enslaved and conquered people paid the price. – This joins both parts of the question.
+  - ✗ Money did not make merchants powerful, because rulers alone decided everything. – Fugger's letter shows the opposite.
+  - ✗ World trade benefited all equally, because new markets and work arose everywhere. – The sources show injustice to enslaved people.
+- Solution: Merchants became powerful through trade and credit; enslaved and conquered people paid the price.
 - Explanation: A good answer names power and price.
 - Link: [../?via=tutor#urteil-art3](../?via=tutor#urteil-art3)

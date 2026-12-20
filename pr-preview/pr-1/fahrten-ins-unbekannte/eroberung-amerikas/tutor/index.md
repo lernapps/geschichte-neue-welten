@@ -169,10 +169,10 @@ Quellenkärtchen zum Florentiner Codex:
 - Aufgabe: Beide Quellen sprechen über die Spanier in Tenochtitlan. Was unterscheidet sie, wie die Kärtchen zeigen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben. – Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand.
-  - ✗ Cortés' Brief ist eine Darstellung, der Codex eine Quelle. – Beide stammen aus der Zeit und sind Quellen.
-  - ✗ Beide wurden von Azteken geschrieben und zeigen die gleiche Sicht. – Cortés war Spanier. Die Sichten unterscheiden sich.
-- Lösung: Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben.
+  - ✓ Cortés schrieb sofort für den König, der Codex entstand Jahrzehnte später. – Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand.
+  - ✗ Cortés' Brief ist eine spätere Darstellung, der Codex eine Quelle aus der Zeit. – Beide stammen aus der Zeit und sind Quellen.
+  - ✗ Beide stammen von Azteken und zeigen darum dieselbe Sicht der Dinge. – Cortés war Spanier. Die Sichten unterscheiden sich.
+- Lösung: Cortés schrieb sofort für den König, der Codex entstand Jahrzehnte später.
 - Erklärung: Quellen vergleichen heißt: Wer schrieb wann für wen, und was fehlt?
 - Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 

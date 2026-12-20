@@ -169,10 +169,10 @@ Source card for the Florentine Codex:
 - Task: Both sources speak about the Spaniards in Tenochtitlan. What distinguishes them, as the cards show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision. – Both sources have limits: purpose and time gap.
-  - ✗ Cortés's letter is an account, the Codex is a source. – Both come from the time and are sources.
-  - ✗ Both were written by Aztecs and show the same view. – Cortés was a Spaniard. The views differ.
-- Solution: Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision.
+  - ✓ Cortés wrote at once for the king, the Codex arose decades later. – Both sources have limits: purpose and time gap.
+  - ✗ Cortés's letter is a later account, the Codex a source from the time. – Both come from the time and are sources.
+  - ✗ Both come from Aztecs and therefore show the same view of things. – Cortés was a Spaniard. The views differ.
+- Solution: Cortés wrote at once for the king, the Codex arose decades later.
 - Explanation: Comparing sources means: Who wrote when for whom, and what is missing?
 - Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 

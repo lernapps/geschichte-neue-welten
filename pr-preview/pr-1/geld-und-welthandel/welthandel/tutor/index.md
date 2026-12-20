@@ -187,9 +187,9 @@ Viele Dinge auf deinem Tisch haben eine weite Reise hinter sich: Schokolade, Kar
 - Aufgabe: Welche Antwort auf die Leitfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kaufleute wurden mit Handel, Bergbau und Krediten mächtig; den Preis zahlten vor allem versklavte und eroberte Menschen. – Das verbindet beide Teile der Frage.
-  - ✗ Geld machte Kaufleute nicht mächtig, die Herrscher entschieden allein. – Fuggers Brief zeigt das Gegenteil.
-  - ✗ Der Welthandel nützte allen gleich, überall entstanden neue Märkte. – Die Quellen zeigen Unrecht an versklavten Menschen.
-- Lösung: Kaufleute wurden mit Handel, Bergbau und Krediten mächtig; den Preis zahlten vor allem versklavte und eroberte Menschen.
+  - ✓ Kaufleute wurden durch Handel und Kredite mächtig, den Preis zahlten Versklavte und Eroberte. – Das verbindet beide Teile der Frage.
+  - ✗ Geld machte Kaufleute nicht mächtig, denn die Herrscher entschieden allein über alles. – Fuggers Brief zeigt das Gegenteil.
+  - ✗ Der Welthandel nützte allen gleich, denn überall entstanden neue Märkte und Arbeit. – Die Quellen zeigen Unrecht an versklavten Menschen.
+- Lösung: Kaufleute wurden durch Handel und Kredite mächtig, den Preis zahlten Versklavte und Eroberte.
 - Erklärung: Eine gute Antwort nennt Macht und Preis.
 - Link: [../?via=tutor#urteil-art3](../?via=tutor#urteil-art3)

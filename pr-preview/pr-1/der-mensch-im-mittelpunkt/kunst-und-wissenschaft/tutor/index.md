@@ -134,9 +134,9 @@ Quellenkärtchen zu Kopernikus:
 - Aufgabe: Was verrät das Quellenkärtchen über die Absicht des Kopernikus im Vorwort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen. – Das Vorwort war für den Papst und Gelehrte bestimmt.
-  - ✗ Er wollte seine Idee geheim halten und niemandem zeigen. – Er ließ das Buch drucken.
-  - ✗ Er wollte den Papst bitten, sein Buch zu verbieten. – Er widmete das Buch dem Papst.
-- Lösung: Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen.
+  - ✓ Er erklärt, wie er auf seine Idee kam, damit Leser sie ernst nehmen. – Das Vorwort war für den Papst und Gelehrte bestimmt.
+  - ✗ Er hält seine Idee geheim, damit der Papst sie nicht erfährt. – Er ließ das Buch drucken und widmete es dem Papst.
+  - ✗ Er bittet den Papst, das Buch zu verbieten, weil es zu gefährlich ist. – Er widmete das Buch dem Papst.
+- Lösung: Er erklärt, wie er auf seine Idee kam, damit Leser sie ernst nehmen.
 - Erklärung: Ein Vorwort will Leser gewinnen. Das gehört zur Quellenfrage „Warum?“.
 - Link: [../?via=tutor#kopernikus-absicht](../?via=tutor#kopernikus-absicht)

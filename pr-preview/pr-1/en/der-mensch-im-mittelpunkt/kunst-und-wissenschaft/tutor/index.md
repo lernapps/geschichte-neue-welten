@@ -134,9 +134,9 @@ Source card for Copernicus:
 - Task: What does the source card tell about Copernicus's intention in the preface?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wanted to explain how he had come to his new idea so that readers would take it seriously. – The preface was meant for the pope and scholars.
-  - ✗ He wanted to keep his idea secret and show it to nobody. – He had the book printed.
-  - ✗ He wanted to ask the pope to ban his book. – He dedicated the book to the pope.
-- Solution: He wanted to explain how he had come to his new idea so that readers would take it seriously.
+  - ✓ He explains how he came to his idea so that readers take it seriously. – The preface was meant for the pope and scholars.
+  - ✗ He keeps his idea secret so that the pope does not learn of it. – He had the book printed and dedicated it to the pope.
+  - ✗ He asks the pope to ban the book because it is too dangerous. – He dedicated the book to the pope.
+- Solution: He explains how he came to his idea so that readers take it seriously.
 - Explanation: A preface wants to win readers. That belongs to the source question "Why?".
 - Link: [../?via=tutor#kopernikus-absicht](../?via=tutor#kopernikus-absicht)
