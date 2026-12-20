@@ -98,6 +98,19 @@ blocks:
         explanation:
           de: Die Vorstellung, wie die Welt und der Himmel aufgebaut sind.
           en: The idea of how the world and the sky are built.
+      - type: figure
+        image: images/kopernikanisches-weltsystem-fuessli-1732.jpg
+        alt:
+          de: Ein großer Kreis mit strahlender Sonne in der Mitte, um die die Planetenbahnen laufen. Außen stehen die Tierkreiszeichen, in den Ecken kleinere Kreisdiagramme.
+          en: A large circle with a radiant sun in the middle, around which the planetary orbits run. Outside are the signs of the zodiac, in the corners smaller circle diagrams.
+        caption:
+          de: Das Weltsystem des Kopernikus, Kupferstich von 1732. Das ist eine Darstellung aus späterer Zeit, kein Blatt aus dem Buch des Kopernikus von 1543.
+          en: The world system of Copernicus, copper engraving of 1732. This is an account from a later time, not a page from the book of Copernicus of 1543.
+        source:
+          de: Wellcome Collection (Public Domain Mark)
+          en: Wellcome Collection (Public Domain Mark)
+        author: Melchior Füssli und Jacob Andreas Fridrich
+        licence: gemeinfrei
       - type: note
         title:
           de: Merke

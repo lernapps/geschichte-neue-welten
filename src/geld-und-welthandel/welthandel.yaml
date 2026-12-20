@@ -183,6 +183,19 @@ blocks:
           en: Library of Congress, via Wikimedia Commons
         author: Plymouth-Zweig der Gesellschaft zur Abschaffung des Sklavenhandels
         licence: gemeinfrei
+      - type: figure
+        image: images/equiano-frontispiz-1789-ausgabe-1794.jpg
+        alt:
+          de: Ein aufgeschlagenes Buch. Links ein ovales Porträt eines Mannes in Rock und Halsbinde, der ein Buch in der Hand hält, rechts ein Titelblatt mit englischem Text.
+          en: An open book. On the left an oval portrait of a man in a coat and neckcloth holding a book in his hand, on the right a title page with English text.
+        caption:
+          de: "Olaudah Equiano: Porträt von 1789 und Titelblatt seiner Lebensgeschichte, hier in der Ausgabe von 1794. Er ließ sich als gebildeter Mann zeigen."
+          en: "Olaudah Equiano: portrait of 1789 and title page of his life story, here in the edition of 1794. He had himself shown as an educated man."
+        source:
+          de: Library of Congress
+          en: Library of Congress
+        author: Daniel Orme nach William Denton
+        licence: gemeinfrei
       - type: quote
         text:
           de: „Der Gestank im Schiffsraum war kaum auszuhalten. Ich war so krank, dass ich nichts essen konnte. Ich wünschte mir zu sterben.“

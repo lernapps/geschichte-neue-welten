@@ -95,8 +95,8 @@ blocks:
       - type: single-choice
         id: bild-unterschied
         text:
-          de: Was wollte der Maler mit dem Gewölbe erreichen, das im Bild wie ein echter Raum wirkt?
-          en: What did the painter want to achieve with the vault that looks like a real space in the picture?
+          de: Vergleiche Bild A (Gold als Hintergrund) mit Bild B (Gewölbe wie ein echter Raum). Was wollte der Maler von Bild B mit dem Gewölbe erreichen?
+          en: Compare picture A (gold as a background) with picture B (vault like a real space). What did the painter of picture B want to achieve with the vault?
         options:
           - text:
               de: Den Raum zeigen, wie das Auge ihn wirklich sieht, mit Linien, die in die Tiefe laufen
@@ -124,13 +124,26 @@ blocks:
           en: Perspective shows the world as we see it. That fits the new view of humans.
         material:
           - type: figure
+            image: images/madonna-goldgrund-sano-di-pietro-1450.jpg
+            alt:
+              de: Maria im dunkelblauen Mantel hält das Jesuskind im roten Gewand. Hinter ihnen liegt ein reich verzierter goldener Hintergrund, kein Raum.
+              en: Mary in a dark blue cloak holds the child Jesus in a red robe. Behind them is a richly decorated golden background, no space.
+            caption:
+              de: "Bild A: Sano di Pietro, Madonna mit Kind, um 1450, Siena. Gold als Hintergrund, kein Raum. Das Bild ist noch in mittelalterlicher Tradition gemalt."
+              en: "Picture A: Sano di Pietro, Madonna and Child, about 1450, Siena. Gold as a background, no space. The picture is still painted in the medieval tradition."
+            source:
+              de: The Metropolitan Museum of Art, Open Access (CC0)
+              en: The Metropolitan Museum of Art, Open Access (CC0)
+            author: Sano di Pietro
+            licence: CC0-1.0
+          - type: figure
             image: images/masaccio-trinitaet.jpg
             alt:
               de: Ein Wandbild in einer Kirche. Unter einem Rundbogen steht ein Gewölbe mit Kassetten, das in die Tiefe führt. Davor sieht man Christus am Kreuz, Maria, Johannes und zwei kniende Stifter.
               en: A wall painting in a church. Under an arch stands a coffered vault that leads into depth. In front are Christ on the cross, Mary, John and two kneeling donors.
             caption:
-              de: "Masaccio: Die Heilige Dreifaltigkeit, Wandbild in Florenz, um 1425. Es gilt als frühes Beispiel für Zentralperspektive. Das Gewölbe wirkt wie ein echter Raum."
-              en: "Masaccio: The Holy Trinity, wall painting in Florence, about 1425. It is seen as an early example of central perspective. The vault looks like a real space."
+              de: "Bild B: Masaccio, Die Heilige Dreifaltigkeit, Wandbild in Florenz, um 1425. Das Gewölbe wirkt wie ein echter Raum."
+              en: "Picture B: Masaccio, The Holy Trinity, wall painting in Florence, about 1425. The vault looks like a real space."
             source:
               de: Wikimedia Commons, Reproduktion eines gemeinfreien Gemäldes
               en: Wikimedia Commons, reproduction of a public-domain painting
@@ -233,6 +246,19 @@ blocks:
             "A humanist wrote a famous speech in 1486. In it God speaks to the first human. The quotation is one sentence from the speech.
 
             "
+      - type: figure
+        image: images/pico-della-mirandola-stimmer-1589.jpg
+        alt:
+          de: "Ein Holzschnitt im Profil: ein junger Mann mit Mütze und langem lockigem Haar hält ein Buch. Oben steht sein Name auf Latein."
+          en: "A woodcut in profile: a young man with a cap and long curly hair holds a book. His name is written above in Latin."
+        caption:
+          de: Giovanni Pico della Mirandola (1463 bis 1494), Holzschnitt von Tobias Stimmer, 1589. Das Bild entstand erst fast hundert Jahre nach Picos Tod.
+          en: Giovanni Pico della Mirandola (1463 to 1494), woodcut by Tobias Stimmer, 1589. The picture was made nearly a hundred years after Pico's death.
+        source:
+          de: Wellcome Collection (Public Domain Mark)
+          en: Wellcome Collection (Public Domain Mark)
+        author: Tobias Stimmer
+        licence: gemeinfrei
       - type: quote
         text:
           de: „Wir haben dir keinen festen Platz gegeben und kein Aussehen, das nur dir gehört. Du sollst selbst bestimmen, wer du sein willst.“

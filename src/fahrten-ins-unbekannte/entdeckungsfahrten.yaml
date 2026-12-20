@@ -240,6 +240,19 @@ blocks:
           de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
           en: Wikimedia Commons, reproduction of a public-domain work
         licence: gemeinfrei
+      - type: figure
+        image: images/waldseemueller-1507.jpg
+        alt:
+          de: Zwölf Blätter einer großen Weltkarte, nebeneinandergelegt, mit Küsten, Ländern und Randbildern. Ganz im Westen steht ein langer Landstreifen mit dem Namen America.
+          en: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America.
+        caption:
+          de: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs das Weltbild nach 1492.
+          en: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the view of the world grew after 1492.
+        source:
+          de: Library of Congress, über Wikimedia Commons
+          en: Library of Congress, via Wikimedia Commons
+        author: Martin Waldseemüller
+        licence: gemeinfrei
       - type: text
         text:
           de:
