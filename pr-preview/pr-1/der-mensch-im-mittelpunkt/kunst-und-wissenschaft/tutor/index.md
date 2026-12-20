@@ -59,6 +59,8 @@ Bild: Das Brustbild einer Frau mit dunklem Haar und ruhigem Blick vor einer weit
 
 - **Weltbild**: Die Vorstellung, wie die Welt und der Himmel aufgebaut sind.
 
+Bild: Ein großer Kreis mit strahlender Sonne in der Mitte, um die die Planetenbahnen laufen. Außen stehen die Tierkreiszeichen, in den Ecken kleinere Kreisdiagramme. Bildunterschrift: Das Weltsystem des Kopernikus, Kupferstich von 1732. Das ist eine Darstellung aus späterer Zeit, kein Blatt aus dem Buch des Kopernikus von 1543.
+
 **Merke: Merke**
 
 Kopernikus hat nicht entdeckt, dass die Erde rund ist. Das wussten gebildete Menschen schon lange. Neu in Europa war, dass er die Bewegung der Erde um die Sonne genau durchrechnete. Gedacht hatte schon in der Antike Aristarch daran.

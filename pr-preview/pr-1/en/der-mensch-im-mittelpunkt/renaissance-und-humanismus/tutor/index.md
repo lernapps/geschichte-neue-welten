@@ -71,6 +71,8 @@ Scholars, the **humanists**, read ancient texts in the original and asked: What 
 
 A humanist wrote a famous speech in 1486. In it God speaks to the first human. The quotation is one sentence from the speech.
 
+Picture: A woodcut in profile: a young man with a cap and long curly hair holds a book. His name is written above in Latin. Caption: Giovanni Pico della Mirandola (1463 to 1494), woodcut by Tobias Stimmer, 1589. The picture was made nearly a hundred years after Pico's death.
+
 > "We have given you no fixed place and no appearance that belongs only to you. You shall decide for yourself who you want to be."
 >
 > – Giovanni Pico della Mirandola, Oration on the Dignity of Man, 1486
@@ -96,7 +98,7 @@ Source card for Pico's sentence:
 
 ### Exercise bild-unterschied
 
-- Task: What did the painter want to achieve with the vault that looks like a real space in the picture?
+- Task: Compare picture A (gold as a background) with picture B (vault like a real space). What did the painter of picture B want to achieve with the vault?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Show the space as the eye really sees it, with lines that run into depth – That is perspective: things get smaller towards the back and lines run to one point.

@@ -71,6 +71,8 @@ Gelehrte, die **Humanisten**, lasen antike Texte im Original und fragten: Was ka
 
 Ein Humanist schrieb 1486 eine berühmte Rede. Darin spricht Gott zum ersten Menschen. Das Zitat ist ein Satz aus der Rede.
 
+Bild: Ein Holzschnitt im Profil: ein junger Mann mit Mütze und langem lockigem Haar hält ein Buch. Oben steht sein Name auf Latein. Bildunterschrift: Giovanni Pico della Mirandola (1463 bis 1494), Holzschnitt von Tobias Stimmer, 1589. Das Bild entstand erst fast hundert Jahre nach Picos Tod.
+
 > „Wir haben dir keinen festen Platz gegeben und kein Aussehen, das nur dir gehört. Du sollst selbst bestimmen, wer du sein willst.“
 >
 > – Giovanni Pico della Mirandola, Rede über die Würde des Menschen, 1486
@@ -96,7 +98,7 @@ Quellenkärtchen zu Picos Satz:
 
 ### Aufgabe bild-unterschied
 
-- Aufgabe: Was wollte der Maler mit dem Gewölbe erreichen, das im Bild wie ein echter Raum wirkt?
+- Aufgabe: Vergleiche Bild A (Gold als Hintergrund) mit Bild B (Gewölbe wie ein echter Raum). Was wollte der Maler von Bild B mit dem Gewölbe erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Den Raum zeigen, wie das Auge ihn wirklich sieht, mit Linien, die in die Tiefe laufen – Das ist Perspektive: Dinge werden nach hinten kleiner, Linien laufen auf einen Punkt zu.

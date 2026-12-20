@@ -59,6 +59,8 @@ Picture: A half-length portrait of a woman with dark hair and a calm gaze in fro
 
 - **View of the universe**: The idea of how the world and the sky are built.
 
+Picture: A large circle with a radiant sun in the middle, around which the planetary orbits run. Outside are the signs of the zodiac, in the corners smaller circle diagrams. Caption: The world system of Copernicus, copper engraving of 1732. This is an account from a later time, not a page from the book of Copernicus of 1543.
+
 **Remember: Remember**
 
 Copernicus did not discover that the Earth is round. Educated people had known that for a long time. What was new in Europe was that he worked out in detail how the Earth circles the Sun. Aristarchus had thought of it in antiquity.

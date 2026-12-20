@@ -63,6 +63,8 @@ Europäer wollten **Gewürze** wie Pfeffer. Dazu wollten sie Seide und Gold aus 
 
 Bild: Eine runde mittelalterliche Weltkarte auf Pergament mit vielen kleinen Bildern. Osten liegt oben, Jerusalem etwa in der Mitte. Es gibt nur Europa, Asien und Afrika. Bildunterschrift: Die Hereford-Weltkarte, um 1300. Das Weltbild: drei Erdteile um Jerusalem, Osten oben. Amerika fehlt.
 
+Bild: Zwölf Blätter einer großen Weltkarte, nebeneinandergelegt, mit Küsten, Ländern und Randbildern. Ganz im Westen steht ein langer Landstreifen mit dem Namen America. Bildunterschrift: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs das Weltbild nach 1492.
+
 Fahrten über das offene Meer waren nur mit neuer Technik möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das gegen den Wind kreuzen kann. Seekarten und das **Astrolabium** helfen, den Ort auf dem Meer zu bestimmen.
 
 **Merke: Merke**

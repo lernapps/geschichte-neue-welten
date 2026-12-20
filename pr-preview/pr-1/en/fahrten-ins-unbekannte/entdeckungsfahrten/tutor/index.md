@@ -63,6 +63,8 @@ Europeans wanted **spices** such as pepper. They also wanted silk and gold from 
 
 Picture: A round medieval map of the world on parchment with many small pictures. East is at the top, Jerusalem about in the middle. There are only Europe, Asia and Africa. Caption: The Hereford map of the world, about 1300. The view of the world: three continents around Jerusalem, east at the top. The Americas are missing.
 
+Picture: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America. Caption: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the view of the world grew after 1492.
+
 Voyages across the open sea were only possible with new technology. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can sail against the wind. Sea charts and the **astrolabe** help to find a position at sea.
 
 **Remember: Remember**
