@@ -61,7 +61,7 @@ Europeans wanted **spices** such as pepper. They also wanted silk and gold from 
 
 - **Sea route**: A way over the sea from one place to another.
 
-Picture: Drawing of a medieval wheel map. A circle with Asia at the top, Europe at the bottom left and Africa at the bottom right. The seas form a T. Marker 1 Asia, marker 2 Europe, marker 3 Africa, marker 4 Jerusalem in the middle. Caption: Drawing of a medieval wheel map (T-O map). The view of the world: three continents around Jerusalem. The Americas are missing. Labels: 1 Asia, 2 Europe, 3 Africa, 4 Jerusalem
+Picture: A round medieval map of the world on parchment with many small pictures. East is at the top, Jerusalem about in the middle. There are only Europe, Asia and Africa. Caption: The Hereford map of the world, about 1300. The view of the world: three continents around Jerusalem, east at the top. The Americas are missing.
 
 Voyages across the open sea were only possible with new technology. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can sail against the wind. Sea charts and the **astrolabe** help to find a position at sea.
 

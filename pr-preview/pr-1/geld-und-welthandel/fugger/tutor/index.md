@@ -47,6 +47,8 @@ Am Beispiel der Fugger erklären, wie Kaufleute mit Handel, Bergbau und Bankgesc
 
 Auf dieser Seite lernst du: Wie wurden die Fugger reich und mächtig? Du baust auf dem Fernhandel des Mittelalters auf.
 
+Bild: Das Brustbild eines älteren Mannes mit einer goldenen Haube und einem dunklen Pelzmantel. Bildunterschrift: Albrecht Dürer: Jakob Fugger, um 1519. Der Kaufmann ließ sich als reicher und mächtiger Mann malen.
+
 Interaktiv: Zeitstrahl von 1450 bis 1550. Eingetragen: 1519 Karl V. wird Kaiser, 1521 Fuggerei gegründet, 1523 Fuggers Brief an Karl V.
 
 - 1459: Jakob Fugger wird in Augsburg geboren

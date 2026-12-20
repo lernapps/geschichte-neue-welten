@@ -55,6 +55,8 @@ Bild: Zeichnung zweier Weltbilder auf dunklem Grund. Marke 1: die Erde in der Mi
 
 **Wissenschaft:** Im Mittelalter galt: Die Erde steht in der Mitte. Der Gelehrte Nikolaus Kopernikus (1473 bis 1543) rechnete nach und schrieb: Die Sonne steht in der Mitte, die Erde kreist um sie. Das war das **neue Weltbild**. Es setzte sich erst nach und nach durch.
 
+Bild: Das Brustbild einer Frau mit dunklem Haar und ruhigem Blick vor einer weiten Landschaft. Bildunterschrift: Leonardo da Vinci: „Mona Lisa“, 1503 bis 1506. Er beobachtete Gesichter, Licht und Landschaft sehr genau.
+
 - **Weltbild**: Die Vorstellung, wie die Welt und der Himmel aufgebaut sind.
 
 **Merke: Merke**

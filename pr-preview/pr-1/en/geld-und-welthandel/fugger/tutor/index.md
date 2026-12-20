@@ -47,6 +47,8 @@ Explain with the Fuggers how merchants became rich and politically powerful thro
 
 On this page you learn: How did the Fuggers become rich and powerful? You build on the long-distance trade of the Middle Ages.
 
+Picture: A half-length portrait of an older man with a golden cap and a dark fur coat. Caption: Albrecht Dürer: Jakob Fugger, about 1519. The merchant had himself painted as a rich and powerful man.
+
 Interactive: Timeline from 1450 to 1550. Marked: 1519 Charles V becomes emperor, 1521 Fuggerei founded, 1523 Fugger's letter to Charles V.
 
 - 1459: Jakob Fugger is born in Augsburg

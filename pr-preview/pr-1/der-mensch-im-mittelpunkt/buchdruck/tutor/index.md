@@ -45,15 +45,17 @@ Erklären, wie Gutenbergs Buchdruck die Verbreitung von Wissen und Meinungen ver
 
 Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der ersten Seite auf: Menschen wollten wissen und lesen.
 
-Die Bildfolge zeigt fünf Schritte. Schau sie dir an.
+Ammans Holzschnitt zeigt eine Druckerei. Der Druck hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall, setzt sie zu Zeilen zusammen, färbt sie mit Farbe ein, drückt in der Presse ein Blatt Papier darauf und hat dann das bedruckte Blatt.
 
-Bild: Fünf Bilder nebeneinander. Marke 1: Eine Form, in die flüssiges Metall tropft: Lettern gießen. Marke 2: Eine Reihe kleiner Metallstäbe mit Buchstaben: Lettern zu Zeilen setzen. Marke 3: Eine Walze mit Farbe über dem Satz: einfärben. Marke 4: Eine Spindelpresse: pressen. Marke 5: Ein Blatt mit Textzeilen: der fertige Bogen. Bildunterschrift: Zeichnung: So entsteht eine Druckseite mit beweglichen Lettern. Beschriftungen: 1 Lettern aus Metall gießen, 2 Lettern zu Zeilen setzen, 3 Den Satz mit Farbe einfärben, 4 Ein Blatt in der Presse auf den Satz drücken, 5 Der fertige Bogen mit Text
+Bild: Ein Holzschnitt einer Druckerwerkstatt. Links setzt ein Mann Buchstaben in Zeilen, rechts färbt einer den Satz ein, ein anderer bedient die Presse. Bildunterschrift: Holzschnitt von Jost Amman, 1568: Eine Druckerei. Hier arbeiten Setzer, Drucker und Presse zusammen. Das Bild ist eine Darstellung aus späterer Zeit, nicht aus Gutenbergs Werkstatt.
 
 ### Was änderte sich?
 
 Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Die zusammengesetzte Seite heißt **Satz**. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
 
 Danach gab es bald in vielen Städten Druckereien. Bücher und Flugblätter wurden billiger. Mehr Menschen konnten lesen. Wissen und Meinungen verbreiteten sich schneller als je zuvor.
+
+Bild: Eine aufgeschlagene alte Bibel in einer Vitrine, zwei Spalten dichter schwarzer Schrift auf jeder Seite. Bildunterschrift: Die Gutenberg-Bibel, gedruckt um 1455, hier ein Exemplar in New York. Jede Seite hat zwei Spalten.
 
 - **Buchdruck**: Das Herstellen vieler gleicher Seiten mit beweglichen Buchstaben aus Metall, Farbe und einer Presse.
 

@@ -55,6 +55,8 @@ Picture: Drawing of two views of the universe on a dark ground. Marker 1: the Ea
 
 **Science:** In the Middle Ages people believed: The Earth stands in the middle. The scholar Nicolaus Copernicus (1473 to 1543) calculated and wrote: The Sun stands in the middle, the Earth circles round it. This was the **new view of the universe**. It only caught on bit by bit.
 
+Picture: A half-length portrait of a woman with dark hair and a calm gaze in front of a wide landscape. Caption: Leonardo da Vinci: "Mona Lisa", 1503 to 1506. He observed faces, light and landscape very closely.
+
 - **View of the universe**: The idea of how the world and the sky are built.
 
 **Remember: Remember**

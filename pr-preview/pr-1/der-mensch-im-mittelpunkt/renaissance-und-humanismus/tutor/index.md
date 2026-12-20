@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom Menschen veränderte.
 
-### Zwei Bilder, zwei Sichtweisen
+### Ein Bild mit Tiefe
 
 **Leitfrage dieses Kapitels: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?**
 
@@ -50,6 +50,10 @@ Auf dieser Seite lernst du: Was waren Renaissance und Humanismus, und wie verän
 Interaktiv: Zeitstrahl: die Renaissance von 1350 bis 1550. Eingetragen: 1455 Gutenberg druckt die Bibel, 1486 Pico schreibt seine Rede.
 
 - Aufgabe `bild-unterschied` (unten)
+
+**Merke: Merke: Perspektive**
+
+Bei der Perspektive laufen Linien auf einen Punkt zu, den Fluchtpunkt. Dinge werden nach hinten kleiner. Im Mittelalter malte man oft Gold als Hintergrund und machte Wichtiges größer.
 
 ### Was ist neu?
 
@@ -61,7 +65,7 @@ Gelehrte, die **Humanisten**, lasen antike Texte im Original und fragten: Was ka
 
 - **Humanismus**: Eine Denkweise, die den Menschen, seine Würde und seine Bildung in den Mittelpunkt stellt.
 
-Bild: Zeichnung zweier Bilder. Marke 1 links: goldener Hintergrund ohne Raum. Marke 2 links: Heiligenschein. Marke 3 rechts: Fluchtpunkt, auf den die Linien des Bodens zulaufen. Marke 4 rechts: Menschen, die nach hinten kleiner werden. Bildunterschrift: Die Bildzeichnung noch einmal, mit Marken. Links das flache Bild, rechts das Bild mit Perspektive. Beschriftungen: 1 Goldener Hintergrund: kein Raum, 2 Heiligenschein: das Heilige wird gezeigt, 3 Fluchtpunkt: hier treffen sich die Linien, 4 Der Mensch wird nach hinten kleiner, wie im Leben
+- Aufgabe `wo-begann` (unten)
 
 ### Eine Quelle lesen
 
@@ -90,19 +94,29 @@ Quellenkärtchen zu Picos Satz:
 
 - Aufgabe `nur-kunst` (unten)
 
-- Aufgabe `wo-begann` (unten)
-
 ### Aufgabe bild-unterschied
 
-- Aufgabe: Was wollten Maler der Renaissance mit der Perspektive erreichen, wie das zweite Bild (Raum mit Fußboden und Fenster) sie zeigt?
+- Aufgabe: Was wollte der Maler mit dem Gewölbe erreichen, das im Bild wie ein echter Raum wirkt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen und Räume so zeigen, wie das Auge sie wirklich sieht – Die Perspektive lässt Dinge nach hinten kleiner werden. So wirkt das Bild wie ein Blick in die Wirklichkeit.
-  - ✗ Die heiligen Figuren größer machen als alle anderen – Das taten Maler im Mittelalter. Die Größe zeigte, wie wichtig jemand war.
-  - ✗ Den Blick vom Diesseits ablenken und auf den goldenen Himmel richten – Das ist die Wirkung des Goldgrunds im ersten Bild, nicht der Perspektive.
-- Lösung: Menschen und Räume so zeigen, wie das Auge sie wirklich sieht
+  - ✓ Den Raum zeigen, wie das Auge ihn wirklich sieht, mit Linien, die in die Tiefe laufen – Das ist Perspektive: Dinge werden nach hinten kleiner, Linien laufen auf einen Punkt zu.
+  - ✗ Die heiligen Figuren größer machen als alle anderen, wie im Mittelalter – Das taten Maler im Mittelalter. Die Größe zeigte, wie wichtig jemand war.
+  - ✗ Den Blick vom Diesseits ablenken und auf einen goldenen Himmel richten – Gold als Hintergrund war mittelalterlich. Hier ist der Raum gemalt.
+- Lösung: Den Raum zeigen, wie das Auge ihn wirklich sieht, mit Linien, die in die Tiefe laufen
 - Erklärung: Perspektive zeigt die Welt, wie wir sie sehen. Das passt zum neuen Blick auf den Menschen.
 - Link: [../?via=tutor#bild-unterschied](../?via=tutor#bild-unterschied)
+
+### Aufgabe wo-begann
+
+- Aufgabe: Warum begann die Renaissance gerade in Städten wie Florenz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen. – Geld und Handel machten Kunst und Bildung möglich.
+  - ✗ Dort lebten die meisten Bauern, die etwas Neues wollten. – Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
+  - ✗ Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues. – Im Gegenteil: Man bewunderte die Kunst der Antike.
+- Lösung: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
+- Erklärung: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
+- Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)
 
 ### Aufgabe pico-sinn
 
@@ -148,15 +162,3 @@ Quellenkärtchen zu Picos Satz:
 - Lösung: Sie blieben meist gläubig, stellten aber den Menschen und seine Bildung stärker in den Mittelpunkt.
 - Erklärung: Humanisten fragten nach dem Menschen, ohne den Glauben aufzugeben.
 - Link: [../?via=tutor#nur-kunst](../?via=tutor#nur-kunst)
-
-### Aufgabe wo-begann
-
-- Aufgabe: Warum begann die Renaissance gerade in Städten wie Florenz?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen. – Geld und Handel machten Kunst und Bildung möglich.
-  - ✗ Dort lebten die meisten Bauern, die etwas Neues wollten. – Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
-  - ✗ Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues. – Im Gegenteil: Man bewunderte die Kunst der Antike.
-- Lösung: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
-- Erklärung: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
-- Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)

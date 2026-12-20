@@ -61,7 +61,7 @@ Europäer wollten **Gewürze** wie Pfeffer. Dazu wollten sie Seide und Gold aus 
 
 - **Seeweg**: Ein Weg über das Meer von einem Ort zu einem anderen.
 
-Bild: Zeichnung einer mittelalterlichen Radkarte. Ein Kreis, oben Asien, unten links Europa, unten rechts Afrika. Die Meere bilden ein T. Marke 1 Asien, Marke 2 Europa, Marke 3 Afrika, Marke 4 Jerusalem in der Mitte. Bildunterschrift: Zeichnung einer mittelalterlichen Radkarte (T-O-Karte). Das Weltbild: drei Erdteile um Jerusalem. Amerika fehlt. Beschriftungen: 1 Asien, 2 Europa, 3 Afrika, 4 Jerusalem
+Bild: Eine runde mittelalterliche Weltkarte auf Pergament mit vielen kleinen Bildern. Osten liegt oben, Jerusalem etwa in der Mitte. Es gibt nur Europa, Asien und Afrika. Bildunterschrift: Die Hereford-Weltkarte, um 1300. Das Weltbild: drei Erdteile um Jerusalem, Osten oben. Amerika fehlt.
 
 Fahrten über das offene Meer waren nur mit neuer Technik möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das gegen den Wind kreuzen kann. Seekarten und das **Astrolabium** helfen, den Ort auf dem Meer zu bestimmen.
 

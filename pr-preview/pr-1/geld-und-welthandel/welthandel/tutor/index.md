@@ -63,6 +63,10 @@ Der Dreieckshandel war kein Handel wie jeder andere. Menschen wurden als Ware be
 
 ### Eine Stimme der Betroffenen
 
+Die nächste Quelle ist schwer anzusehen. Sie zeigt, wie Menschen auf einem Schiff eingepfercht wurden. Gemacht haben sie Gegner des Sklavenhandels.
+
+Bild: Ein Plakat mit dem Grundriss und Schnitt eines Schiffs. Auf dem Deck und im Schiffsraum sind sehr viele kleine Figuren dicht an dicht eingezeichnet. Bildunterschrift: Plan des Schiffs „Brookes“, 1788. Gegner des Sklavenhandels in Plymouth ließen ihn drucken, um zu zeigen, wie eng die Menschen lagen. Es ist eine Quelle mit einer Absicht.
+
 > „Der Gestank im Schiffsraum war kaum auszuhalten. Ich war so krank, dass ich nichts essen konnte. Ich wünschte mir zu sterben.“
 >
 > – Olaudah Equiano (echt), Die interessante Lebensgeschichte, 1789

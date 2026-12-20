@@ -63,6 +63,10 @@ The triangular trade was not trade like any other. People were treated as goods.
 
 ### A voice of those affected
 
+The next source is hard to look at. It shows how people were packed into a ship. It was made by opponents of the slave trade.
+
+Picture: A poster with the plan and section of a ship. On the deck and in the hold very many small figures are drawn packed close together. Caption: Plan of the ship "Brookes", 1788. Opponents of the slave trade in Plymouth had it printed to show how tightly people were packed. It is a source with a purpose.
+
 > "The stench in the hold was hardly bearable. I was so sick that I could not eat anything. I wished to die."
 >
 > – Olaudah Equiano (real), The Interesting Narrative, 1789

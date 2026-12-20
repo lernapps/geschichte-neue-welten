@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Explain what the Renaissance and humanism were and how the view of humans changed.
 
-### Two pictures, two views
+### A picture with depth
 
 **Key question of this chapter: What was new about thinking around 1500, and why could it spread so fast?**
 
@@ -50,6 +50,10 @@ On this page you learn: What were the Renaissance and humanism, and how did the 
 Interactive: Timeline: the Renaissance from 1350 to 1550. Marked: 1455 Gutenberg prints the Bible, 1486 Pico writes his speech.
 
 - Exercise `bild-unterschied` (below)
+
+**Remember: Remember: perspective**
+
+With perspective, lines run to one point, the vanishing point. Things get smaller towards the back. In the Middle Ages people often painted a gold background and made important things bigger.
 
 ### What is new?
 
@@ -61,7 +65,7 @@ Scholars, the **humanists**, read ancient texts in the original and asked: What 
 
 - **Humanism**: A way of thinking that puts humans, their dignity and their education at the centre.
 
-Picture: Drawing of two pictures. Marker 1 on the left: golden background without space. Marker 2 on the left: halo. Marker 3 on the right: vanishing point to which the lines of the floor run. Marker 4 on the right: people who get smaller towards the back. Caption: The drawing again, with markers. On the left the flat picture, on the right the picture with perspective. Labels: 1 Golden background: no space, 2 Halo: the holy is shown, 3 Vanishing point: the lines meet here, 4 The person gets smaller towards the back, as in life
+- Exercise `wo-begann` (below)
 
 ### Reading a source
 
@@ -90,19 +94,29 @@ Source card for Pico's sentence:
 
 - Exercise `nur-kunst` (below)
 
-- Exercise `wo-begann` (below)
-
 ### Exercise bild-unterschied
 
-- Task: What did Renaissance painters want to achieve with perspective, as the second picture (room with floor and window) shows it?
+- Task: What did the painter want to achieve with the vault that looks like a real space in the picture?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Show people and rooms as the eye really sees them – Perspective makes things smaller towards the back. So the picture looks like a view of reality.
-  - ✗ Make the holy figures bigger than all the others – Painters did this in the Middle Ages. Size showed how important someone was.
-  - ✗ Turn the eye away from this world to the golden heaven – That is the effect of the golden ground in the first picture, not of perspective.
-- Solution: Show people and rooms as the eye really sees them
+  - ✓ Show the space as the eye really sees it, with lines that run into depth – That is perspective: things get smaller towards the back and lines run to one point.
+  - ✗ Make the holy figures bigger than all the others, as in the Middle Ages – Painters did this in the Middle Ages. Size showed how important someone was.
+  - ✗ Turn the eye away from this world to a golden heaven – Gold as a background was medieval. Here the space is painted.
+- Solution: Show the space as the eye really sees it, with lines that run into depth
 - Explanation: Perspective shows the world as we see it. That fits the new view of humans.
 - Link: [../?via=tutor#bild-unterschied](../?via=tutor#bild-unterschied)
+
+### Exercise wo-begann
+
+- Task: Why did the Renaissance begin in cities such as Florence?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ There rich merchants and bankers could pay artists and scholars. – Money and trade made art and education possible.
+  - ✗ Most peasants lived there, and they wanted something new. – The innovators were scholars and artists, paid by merchants.
+  - ✗ There the pope had banned old art, so artists looked for something new. – On the contrary: People admired the art of antiquity.
+- Solution: There rich merchants and bankers could pay artists and scholars.
+- Explanation: Trade made the cities rich, and the money paid for the Renaissance.
+- Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)
 
 ### Exercise pico-sinn
 
@@ -148,15 +162,3 @@ Source card for Pico's sentence:
 - Solution: They mostly stayed believers but put humans and their education more at the centre.
 - Explanation: Humanists asked about humans without giving up faith.
 - Link: [../?via=tutor#nur-kunst](../?via=tutor#nur-kunst)
-
-### Exercise wo-begann
-
-- Task: Why did the Renaissance begin in cities such as Florence?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ There rich merchants and bankers could pay artists and scholars. – Money and trade made art and education possible.
-  - ✗ Most peasants lived there, and they wanted something new. – The innovators were scholars and artists, paid by merchants.
-  - ✗ There the pope had banned old art, so artists looked for something new. – On the contrary: People admired the art of antiquity.
-- Solution: There rich merchants and bankers could pay artists and scholars.
-- Explanation: Trade made the cities rich, and the money paid for the Renaissance.
-- Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)
