@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=hilfen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=warum-seeweg`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/fahrten-ins-unbekannte/entdeckungsfahrten/?via=tutor#hilfen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/fahrten-ins-unbekannte/entdeckungsfahrten/?via=tutor#warum-seeweg`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -71,6 +71,8 @@ Columbus did not want to prove that the Earth is round. Educated people had know
 
 ### Practice
 
+- Exercise `warum-seeweg` (below)
+
 - Exercise `hilfen` (below)
 
 - Exercise `fahrten` (below)
@@ -81,6 +83,18 @@ Columbus did not want to prove that the Earth is round. Educated people had know
 
 - Exercise `schiffe` (below)
 
+### Exercise warum-seeweg
+
+- Task: Why did Portugal and Spain look for a sea route to India?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The land route was expensive because many middlemen took a share. – A sea route of their own cut out the middlemen.
+  - ✗ The land route was closed because the church banned trade with Asia. – The church did not ban the trade. It was just expensive.
+  - ✗ Europe had become too small, and people looked for land for settlers. – It was about trade, faith and power, not land for settlers.
+- Solution: The land route was expensive because many middlemen took a share.
+- Explanation: Spices and silk were expensive on the land route.
+- Link: [../?via=tutor#warum-seeweg](../?via=tutor#warum-seeweg)
+
 ### Exercise hilfen
 
 - Task: What helped sailors to go far out to sea? Choose everything that is right.
@@ -89,7 +103,7 @@ Columbus did not want to prove that the Earth is round. Educated people had know
   - ✓ The compass – It shows north even when you can see neither land nor stars.
   - ✓ The caravel – The ship is fast and can sail against the wind.
   - ✓ The astrolabe – It measures the height of the sun or of stars. That is how you find your position.
-  - ✗ The steam engine – It was used on ships only about 300 years later.
+  - ✗ The telescope – The telescope was invented only around 1608, long after the first voyages.
 - Solution: The compass; The caravel; The astrolabe
 - Explanation: The compass, the caravel and the astrolabe made voyages across the open sea possible.
 - Link: [../?via=tutor#hilfen](../?via=tutor#hilfen)

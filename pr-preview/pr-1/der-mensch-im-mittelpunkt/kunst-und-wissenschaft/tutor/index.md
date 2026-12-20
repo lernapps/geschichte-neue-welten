@@ -84,9 +84,9 @@ Quellenkärtchen zu Kopernikus:
 
 - Aufgabe `merkmale` (unten)
 
-- Aufgabe `kugel-kopernikus` (unten)
+- Aufgabe `weltbilder` (unten)
 
-- Aufgabe `leonardo` (unten)
+- Aufgabe `kopernikus-absicht` (unten)
 
 ### Aufgabe personen
 
@@ -103,7 +103,7 @@ Quellenkärtchen zu Kopernikus:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Sonne steht in der Mitte, die Erde kreist um sie. – So lautete seine neue Ordnung.
   - ✗ Die Erde ist eine Kugel. – Das wussten Gelehrte schon seit der Antike.
-  - ✗ Der Mond kreist um die Sonne. – Der Mond kreist um die Erde.
+  - ✗ Die Sonne dreht sich jeden Tag um die Erde. – Das war das alte Weltbild, gegen das Kopernikus argumentierte.
 - Lösung: Die Sonne steht in der Mitte, die Erde kreist um sie.
 - Erklärung: Neu war die Rolle der Sonne.
 - Link: [../?via=tutor#kopernikus-neu](../?via=tutor#kopernikus-neu)
@@ -116,25 +116,27 @@ Quellenkärtchen zu Kopernikus:
   - ✓ Genau beobachten und zeichnen – Leonardo studierte Körper und Pflanzen.
   - ✓ Nachrechnen, statt nur Altes zu glauben – Kopernikus rechnete nach.
   - ✓ Perspektive in Bildern – Das Bild wirkt wie ein Raum.
-  - ✗ Verbot, Fragen zu stellen – Fragen stellen war gerade der neue Weg.
+  - ✗ Man vertraut nur den Büchern der Kirche und fragt nicht weiter. – Gerade das Weiterfragen war neu.
 - Lösung: Genau beobachten und zeichnen; Nachrechnen, statt nur Altes zu glauben; Perspektive in Bildern
 - Erklärung: Beobachten, Rechnen und Perspektive zeigen das neue Denken.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
-### Aufgabe kugel-kopernikus
+### Aufgabe weltbilder
 
-- Aufgabe: Kopernikus entdeckte, dass die Erde eine Kugel ist.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Kugelgestalt war längst bekannt. Er veränderte die Ordnung: Sonne in der Mitte.
-- Link: [../?via=tutor#kugel-kopernikus](../?via=tutor#kugel-kopernikus)
+- Aufgabe: Ordne zu: Welches Weltbild oder welche Arbeitsweise passt?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Weltbild im Mittelalter – Die Erde steht still in der Mitte.; Weltbild des Kopernikus – Die Sonne steht in der Mitte, die Erde kreist.; Arbeitsweise Leonardos – Genau beobachten und dann zeichnen
+- Erklärung: Kopernikus änderte die Mitte des Weltbilds, Leonardo stand für genaues Beobachten.
+- Link: [../?via=tutor#weltbilder](../?via=tutor#weltbilder)
 
-### Aufgabe leonardo
+### Aufgabe kopernikus-absicht
 
-- Aufgabe: Leonardo da Vinci lebte von 1452 bis 1519. Wie viele Jahre wurde er ungefähr alt?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 67 Jahre (erlaubte Abweichung: 2 Jahre)
-- Erklärung: 1519 minus 1452 sind 67 Jahre. Ein, zwei Jahre Unterschied gelten noch als richtig.
-- Typische Fehler und was die App sagt:
-  - 77: Prüfe die Zehnerstelle: Ziehe 1452 von 1519 ab.
-- Link: [../?via=tutor#leonardo](../?via=tutor#leonardo)
+- Aufgabe: Was verrät das Quellenkärtchen über die Absicht des Kopernikus im Vorwort?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen. – Das Vorwort war für den Papst und Gelehrte bestimmt.
+  - ✗ Er wollte seine Idee geheim halten und niemandem zeigen. – Er ließ das Buch drucken.
+  - ✗ Er wollte den Papst bitten, sein Buch zu verbieten. – Er widmete das Buch dem Papst.
+- Lösung: Er wollte erklären, wie er auf seine neue Idee gekommen war, damit Leser sie ernst nehmen.
+- Erklärung: Ein Vorwort will Leser gewinnen. Das gehört zur Quellenfrage „Warum?“.
+- Link: [../?via=tutor#kopernikus-absicht](../?via=tutor#kopernikus-absicht)

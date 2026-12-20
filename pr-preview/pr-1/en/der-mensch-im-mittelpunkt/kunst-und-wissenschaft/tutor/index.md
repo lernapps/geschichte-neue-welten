@@ -84,9 +84,9 @@ Source card for Copernicus:
 
 - Exercise `merkmale` (below)
 
-- Exercise `kugel-kopernikus` (below)
+- Exercise `weltbilder` (below)
 
-- Exercise `leonardo` (below)
+- Exercise `kopernikus-absicht` (below)
 
 ### Exercise personen
 
@@ -103,7 +103,7 @@ Source card for Copernicus:
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The Sun stands in the middle, the Earth circles it. – That was his new order.
   - ✗ The Earth is a sphere. – Scholars had known that since antiquity.
-  - ✗ The Moon circles the Sun. – The Moon circles the Earth.
+  - ✗ The Sun circles the Earth every day. – That was the old view that Copernicus argued against.
 - Solution: The Sun stands in the middle, the Earth circles it.
 - Explanation: The role of the Sun was new.
 - Link: [../?via=tutor#kopernikus-neu](../?via=tutor#kopernikus-neu)
@@ -116,25 +116,27 @@ Source card for Copernicus:
   - ✓ Observing and drawing exactly – Leonardo studied bodies and plants.
   - ✓ Calculating instead of simply believing the old – Copernicus calculated.
   - ✓ Perspective in pictures – The picture looks like a room.
-  - ✗ A ban on asking questions – Asking questions was exactly the new path.
+  - ✗ People trust only the books of the church and ask no further. – Asking further was exactly what was new.
 - Solution: Observing and drawing exactly; Calculating instead of simply believing the old; Perspective in pictures
 - Explanation: Observing, calculating and perspective show the new thinking.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
-### Exercise kugel-kopernikus
+### Exercise weltbilder
 
-- Task: Copernicus discovered that the Earth is a sphere.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: The round shape was long known. He changed the order: Sun in the middle.
-- Link: [../?via=tutor#kugel-kopernikus](../?via=tutor#kugel-kopernikus)
+- Task: Match: Which view of the universe or way of working fits?
+- Answer format: match each item on the left with one on the right
+- Solution: View of the universe in the Middle Ages – The Earth stands still in the middle.; View of Copernicus – The Sun stands in the middle, the Earth circles.; Leonardo's way of working – Observe closely and then draw
+- Explanation: Copernicus changed the centre of the view, Leonardo stood for close observation.
+- Link: [../?via=tutor#weltbilder](../?via=tutor#weltbilder)
 
-### Exercise leonardo
+### Exercise kopernikus-absicht
 
-- Task: Leonardo da Vinci lived from 1452 to 1519. About how many years did he live?
-- Answer format: type a number (years)
-- Solution: 67 years (allowed difference: 2 years)
-- Explanation: 1519 minus 1452 is 67 years. A difference of one or two years still counts as right.
-- Typical mistakes and what the app says:
-  - 77: Check the tens place: subtract 1452 from 1519.
-- Link: [../?via=tutor#leonardo](../?via=tutor#leonardo)
+- Task: What does the source card tell about Copernicus's intention in the preface?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He wanted to explain how he had come to his new idea so that readers would take it seriously. – The preface was meant for the pope and scholars.
+  - ✗ He wanted to keep his idea secret and show it to nobody. – He had the book printed.
+  - ✗ He wanted to ask the pope to ban his book. – He dedicated the book to the pope.
+- Solution: He wanted to explain how he had come to his new idea so that readers would take it seriously.
+- Explanation: A preface wants to win readers. That belongs to the source question "Why?".
+- Link: [../?via=tutor#kopernikus-absicht](../?via=tutor#kopernikus-absicht)

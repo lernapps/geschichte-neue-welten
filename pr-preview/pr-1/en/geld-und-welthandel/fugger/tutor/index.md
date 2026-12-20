@@ -98,9 +98,9 @@ Source card for Fugger's letter:
 
 - Exercise `aufstieg` (below)
 
-- Exercise `nur-kaufleute` (below)
+- Exercise `sicherheit` (below)
 
-- Exercise `alter` (below)
+- Exercise `begriffe-fugger` (below)
 
 ### Exercise reichtum
 
@@ -121,8 +121,8 @@ Source card for Fugger's letter:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The emperor depended on Fugger's money. – Fugger stresses: Without my help no crown.
-  - ✗ Fugger was a servant without influence. – He confidently demanded his money.
-  - ✗ The emperor had paid everything. – Fugger is asking for repayment.
+  - ✗ Fugger humbly asked the emperor for a gift. – He demanded his money back with interest.
+  - ✗ The emperor had already paid Fugger back. – Then Fugger would not have written.
 - Solution: The emperor depended on Fugger's money.
 - Explanation: The letter shows: Money means power.
 - Link: [../?via=tutor#brief-sinn](../?via=tutor#brief-sinn)
@@ -135,20 +135,22 @@ Source card for Fugger's letter:
 - Explanation: First trade, then mining, then credit, finally the imperial election.
 - Link: [../?via=tutor#aufstieg](../?via=tutor#aufstieg)
 
-### Exercise nur-kaufleute
+### Exercise sicherheit
 
-- Task: The Fuggers lent money only to other merchants.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: They also lent it to kings and emperors.
-- Link: [../?via=tutor#nur-kaufleute](../?via=tutor#nur-kaufleute)
+- Task: Why did Fugger take rights to mines as security for his loans?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ If the ruler could not pay, Fugger got the silver and copper. – Security means: There is something in return if the money does not come.
+  - ✗ The miners were to serve the ruler as soldiers. – The text says nothing of that.
+  - ✗ The emperor wanted to keep mining for himself alone. – On the contrary: He handed rights to Fugger.
+- Solution: If the ruler could not pay, Fugger got the silver and copper.
+- Explanation: Without security a loan to a ruler would be risky.
+- Link: [../?via=tutor#sicherheit](../?via=tutor#sicherheit)
 
-### Exercise alter
+### Exercise begriffe-fugger
 
-- Task: Jakob Fugger lived from 1459 to 1525. About how many years did he live?
-- Answer format: type a number (years)
-- Solution: 66 years (allowed difference: 1 years)
-- Explanation: 1525 minus 1459 is 66 years.
-- Typical mistakes and what the app says:
-  - 76: Subtract 1459 from 1525.
-- Link: [../?via=tutor#alter](../?via=tutor#alter)
+- Task: Match each term with its meaning.
+- Answer format: match each item on the left with one on the right
+- Solution: Credit – Money you borrow and pay back with interest; Mining – Getting ore such as silver and copper out of the earth; Fuggerei – Settlement for poor people in Augsburg; Electors – Powerful princes who chose the emperor
+- Explanation: These four terms explain the rise of the Fuggers.
+- Link: [../?via=tutor#begriffe-fugger](../?via=tutor#begriffe-fugger)

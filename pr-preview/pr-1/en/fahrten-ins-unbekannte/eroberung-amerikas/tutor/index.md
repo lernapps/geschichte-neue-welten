@@ -105,7 +105,7 @@ Source card for the Florentine Codex:
 
 - Exercise `allein` (below)
 
-- Exercise `jahre` (below)
+- Exercise `quellen-vergleich` (below)
 
 ### Back to the key question
 
@@ -129,8 +129,8 @@ Source card for the Florentine Codex:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ He wanted to report and justify his conquest. – The king was to approve of his actions.
-  - ✗ He wanted to help the Aztecs. – He conquered their empire.
-  - ✗ He wrote only for himself. – The letter was meant for the king.
+  - ✗ He wanted to prove to the king that the Aztecs were peaceful. – He conquered their empire and wanted to justify it.
+  - ✗ He wanted to ask for more soldiers from Spain. – The passage is not about that. It describes the city and its wealth.
 - Solution: He wanted to report and justify his conquest.
 - Explanation: Writers often want to achieve something. That belongs to the source question "Why?".
 - Link: [../?via=tutor#cortes-warum](../?via=tutor#cortes-warum)
@@ -164,15 +164,17 @@ Source card for the Florentine Codex:
 - Explanation: Without allies and diseases it would hardly have worked.
 - Link: [../?via=tutor#allein](../?via=tutor#allein)
 
-### Exercise jahre
+### Exercise quellen-vergleich
 
-- Task: Cortés landed in 1519. Pizarro captured the Inca ruler in 1532. How many years lie between?
-- Answer format: type a number (years)
-- Solution: 13 years
-- Explanation: 1532 minus 1519 is 13 years.
-- Typical mistakes and what the app says:
-  - 23: Calculate 1532 minus 1519. Count again.
-- Link: [../?via=tutor#jahre](../?via=tutor#jahre)
+- Task: Both sources speak about the Spaniards in Tenochtitlan. What distinguishes them, as the cards show?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision. – Both sources have limits: purpose and time gap.
+  - ✗ Cortés's letter is an account, the Codex is a source. – Both come from the time and are sources.
+  - ✗ Both were written by Aztecs and show the same view. – Cortés was a Spaniard. The views differ.
+- Solution: Cortés wrote straight away for the king, the Codex was written down decades later under Spanish supervision.
+- Explanation: Comparing sources means: Who wrote when for whom, and what is missing?
+- Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 
 ### Exercise urteil-nutzen
 
@@ -181,7 +183,7 @@ Source card for the Florentine Codex:
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Gold and silver went mostly to Spain. – The rulers in Europe grew richer.
   - ✓ Many people in the Americas died of diseases and forced labour. – They paid the price.
-  - ✗ The Aztecs and Incas became richer. – Their empires were conquered.
+  - ✗ Horses and weapons from Europe helped the Aztecs and Incas. – They helped the Spaniards, not the conquered.
 - Solution: Gold and silver went mostly to Spain.; Many people in the Americas died of diseases and forced labour.
 - Explanation: The gain lay mostly in Europe; the price was paid by the people in the Americas.
 - Link: [../?via=tutor#urteil-nutzen](../?via=tutor#urteil-nutzen)

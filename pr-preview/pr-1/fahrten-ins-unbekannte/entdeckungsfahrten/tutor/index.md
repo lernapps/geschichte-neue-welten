@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=hilfen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=warum-seeweg`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/fahrten-ins-unbekannte/entdeckungsfahrten/?via=tutor#hilfen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/fahrten-ins-unbekannte/entdeckungsfahrten/?via=tutor#warum-seeweg`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -71,6 +71,8 @@ Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Me
 
 ### Übung
 
+- Aufgabe `warum-seeweg` (unten)
+
 - Aufgabe `hilfen` (unten)
 
 - Aufgabe `fahrten` (unten)
@@ -81,6 +83,18 @@ Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Me
 
 - Aufgabe `schiffe` (unten)
 
+### Aufgabe warum-seeweg
+
+- Aufgabe: Warum suchten Portugal und Spanien einen Seeweg nach Indien?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Landweg war teuer, weil viele Zwischenhändler mitverdienten. – Ein eigener Seeweg sparte die Zwischenhändler.
+  - ✗ Der Landweg war gesperrt, weil die Kirche Handel mit Asien verbot. – Die Kirche verbot den Handel nicht. Er war nur teuer.
+  - ✗ Europa war zu klein geworden, und man suchte Land für Siedler. – Es ging um Handel, Glauben und Macht, nicht um Siedlungsland.
+- Lösung: Der Landweg war teuer, weil viele Zwischenhändler mitverdienten.
+- Erklärung: Gewürze und Seide waren auf dem Landweg teuer.
+- Link: [../?via=tutor#warum-seeweg](../?via=tutor#warum-seeweg)
+
 ### Aufgabe hilfen
 
 - Aufgabe: Was half den Seefahrern, weit aufs Meer hinauszufahren? Wähle alles, was stimmt.
@@ -89,7 +103,7 @@ Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Me
   - ✓ Der Kompass – Er zeigt Norden, auch wenn man kein Land und keine Sterne sieht.
   - ✓ Die Karavelle – Das Schiff ist schnell und kann gegen den Wind kreuzen.
   - ✓ Das Astrolabium – Es misst die Höhe der Sonne oder von Sternen. So findet man seinen Ort.
-  - ✗ Die Dampfmaschine – Sie wurde erst rund 300 Jahre später für Schiffe benutzt.
+  - ✗ Das Fernrohr – Das Fernrohr wurde erst um 1608 erfunden, lange nach den ersten Fahrten.
 - Lösung: Der Kompass; Die Karavelle; Das Astrolabium
 - Erklärung: Kompass, Karavelle und Astrolabium machten Fahrten über das offene Meer möglich.
 - Link: [../?via=tutor#hilfen](../?via=tutor#hilfen)

@@ -98,9 +98,9 @@ Quellenkärtchen zu Fuggers Brief:
 
 - Aufgabe `aufstieg` (unten)
 
-- Aufgabe `nur-kaufleute` (unten)
+- Aufgabe `sicherheit` (unten)
 
-- Aufgabe `alter` (unten)
+- Aufgabe `begriffe-fugger` (unten)
 
 ### Aufgabe reichtum
 
@@ -121,8 +121,8 @@ Quellenkärtchen zu Fuggers Brief:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Kaiser war von Fuggers Geld abhängig. – Fugger betont: Ohne meine Hilfe keine Krone.
-  - ✗ Fugger war ein Diener ohne Einfluss. – Er forderte selbstbewusst sein Geld.
-  - ✗ Der Kaiser hatte alles bezahlt. – Fugger bittet ja um Rückzahlung.
+  - ✗ Fugger bat den Kaiser untertänig um ein Geschenk. – Er forderte sein Geld mit Zinsen zurück.
+  - ✗ Der Kaiser hatte Fugger das Geld schon zurückgezahlt. – Dann hätte Fugger nicht geschrieben.
 - Lösung: Der Kaiser war von Fuggers Geld abhängig.
 - Erklärung: Der Brief zeigt: Geld bedeutet Macht.
 - Link: [../?via=tutor#brief-sinn](../?via=tutor#brief-sinn)
@@ -135,20 +135,22 @@ Quellenkärtchen zu Fuggers Brief:
 - Erklärung: Erst Handel, dann Bergbau, dann Kredite, zuletzt die Kaiserwahl.
 - Link: [../?via=tutor#aufstieg](../?via=tutor#aufstieg)
 
-### Aufgabe nur-kaufleute
+### Aufgabe sicherheit
 
-- Aufgabe: Die Fugger verliehen Geld nur an andere Kaufleute.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Sie verliehen es auch an Könige und Kaiser.
-- Link: [../?via=tutor#nur-kaufleute](../?via=tutor#nur-kaufleute)
+- Aufgabe: Warum nahm Fugger Rechte an Bergwerken als Sicherheit für seine Kredite?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Konnte der Herrscher nicht zahlen, bekam Fugger das Silber und Kupfer. – Sicherheit heißt: Es gibt etwas als Ersatz, wenn das Geld ausbleibt.
+  - ✗ Die Bergleute sollten dem Herrscher als Soldaten dienen. – Davon steht nichts im Text.
+  - ✗ Der Kaiser wollte den Bergbau allein für sich behalten. – Im Gegenteil: Er gab Rechte an Fugger ab.
+- Lösung: Konnte der Herrscher nicht zahlen, bekam Fugger das Silber und Kupfer.
+- Erklärung: Ohne Sicherheit wäre ein Kredit an einen Herrscher riskant.
+- Link: [../?via=tutor#sicherheit](../?via=tutor#sicherheit)
 
-### Aufgabe alter
+### Aufgabe begriffe-fugger
 
-- Aufgabe: Jakob Fugger lebte von 1459 bis 1525. Wie viele Jahre wurde er ungefähr alt?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 66 Jahre (erlaubte Abweichung: 1 Jahre)
-- Erklärung: 1525 minus 1459 sind 66 Jahre.
-- Typische Fehler und was die App sagt:
-  - 76: Ziehe 1459 von 1525 ab.
-- Link: [../?via=tutor#alter](../?via=tutor#alter)
+- Aufgabe: Ordne jedem Begriff zu, was er bedeutet.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Kredit – Geld, das man leiht und mit Zinsen zurückzahlt; Bergbau – Erz wie Silber und Kupfer aus der Erde holen; Fuggerei – Siedlung für arme Menschen in Augsburg; Kurfürsten – Mächtige Fürsten, die den Kaiser wählten
+- Erklärung: Diese vier Begriffe erklären den Aufstieg der Fugger.
+- Link: [../?via=tutor#begriffe-fugger](../?via=tutor#begriffe-fugger)

@@ -105,7 +105,7 @@ Quellenkärtchen zum Florentiner Codex:
 
 - Aufgabe `allein` (unten)
 
-- Aufgabe `jahre` (unten)
+- Aufgabe `quellen-vergleich` (unten)
 
 ### Zurück zur Leitfrage
 
@@ -129,8 +129,8 @@ Quellenkärtchen zum Florentiner Codex:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er wollte seine Eroberung berichten und rechtfertigen. – Der König sollte sein Vorgehen gutheißen.
-  - ✗ Er wollte den Azteken helfen. – Er eroberte ihr Reich.
-  - ✗ Er schrieb nur für sich selbst. – Der Brief war für den König bestimmt.
+  - ✗ Er wollte dem König beweisen, dass die Azteken friedlich waren. – Er eroberte ihr Reich und wollte das begründen.
+  - ✗ Er wollte weitere Soldaten aus Spanien anfordern. – Davon handelt der Absatz nicht. Er beschreibt die Stadt und ihren Reichtum.
 - Lösung: Er wollte seine Eroberung berichten und rechtfertigen.
 - Erklärung: Wer schreibt, will oft etwas erreichen. Das gehört zur Quellenfrage „Warum?“.
 - Link: [../?via=tutor#cortes-warum](../?via=tutor#cortes-warum)
@@ -164,15 +164,17 @@ Quellenkärtchen zum Florentiner Codex:
 - Erklärung: Ohne Verbündete und Krankheiten wäre es kaum gelungen.
 - Link: [../?via=tutor#allein](../?via=tutor#allein)
 
-### Aufgabe jahre
+### Aufgabe quellen-vergleich
 
-- Aufgabe: Cortés landete 1519. Pizarro nahm 1532 den Inka-Herrscher gefangen. Wie viele Jahre liegen dazwischen?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 13 Jahre
-- Erklärung: 1532 minus 1519 sind 13 Jahre.
-- Typische Fehler und was die App sagt:
-  - 23: Rechne 1532 minus 1519. Zähle noch einmal nach.
-- Link: [../?via=tutor#jahre](../?via=tutor#jahre)
+- Aufgabe: Beide Quellen sprechen über die Spanier in Tenochtitlan. Was unterscheidet sie, wie die Kärtchen zeigen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben. – Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand.
+  - ✗ Cortés' Brief ist eine Darstellung, der Codex eine Quelle. – Beide stammen aus der Zeit und sind Quellen.
+  - ✗ Beide wurden von Azteken geschrieben und zeigen die gleiche Sicht. – Cortés war Spanier. Die Sichten unterscheiden sich.
+- Lösung: Cortés schrieb gleich für den König, der Codex wurde Jahrzehnte später unter spanischer Aufsicht aufgeschrieben.
+- Erklärung: Quellen vergleichen heißt: Wer schrieb wann für wen, und was fehlt?
+- Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 
 ### Aufgabe urteil-nutzen
 
@@ -181,7 +183,7 @@ Quellenkärtchen zum Florentiner Codex:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gold und Silber gingen vor allem nach Spanien. – Die Herrscher in Europa wurden reicher.
   - ✓ Viele Menschen in Amerika starben an Krankheiten und Zwangsarbeit. – Sie zahlten den Preis.
-  - ✗ Die Azteken und Inka wurden reicher. – Ihre Reiche wurden erobert.
+  - ✗ Pferde und Waffen aus Europa halfen den Azteken und Inka. – Sie halfen den Spaniern, nicht den Eroberten.
 - Lösung: Gold und Silber gingen vor allem nach Spanien.; Viele Menschen in Amerika starben an Krankheiten und Zwangsarbeit.
 - Erklärung: Der Nutzen lag vor allem in Europa, den Preis zahlten die Menschen in Amerika.
 - Link: [../?via=tutor#urteil-nutzen](../?via=tutor#urteil-nutzen)

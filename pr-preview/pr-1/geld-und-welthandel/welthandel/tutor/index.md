@@ -84,7 +84,7 @@ Quellenkärtchen zu Equiano:
 
 - Aufgabe `galeone-sinn` (unten)
 
-- Aufgabe `handel-wie-jeder` (unten)
+- Aufgabe `unrecht` (unten)
 
 - Aufgabe `ueberlebt` (unten)
 
@@ -129,19 +129,23 @@ Viele Dinge auf deinem Tisch haben eine weite Reise hinter sich: Schokolade, Kar
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Man tauschte das Silber gegen Waren aus Asien wie Seide und Porzellan. – In China war Silber sehr gefragt.
-  - ✗ Man wollte dort Kartoffeln anbauen. – Das war nicht der Grund der Fahrt.
-  - ✗ Man wollte die Erde umrunden. – Das war Magellans Fahrt, nicht der Handel.
+  - ✗ Man tauschte das Silber gegen Gold, weil Gold in Asien billig war. – Der Text nennt Seide und Porzellan als Tauschwaren.
+  - ✗ Man brachte das Silber hin, um Soldaten in Manila zu bezahlen. – Es ging um den Handel mit China.
 - Lösung: Man tauschte das Silber gegen Waren aus Asien wie Seide und Porzellan.
 - Erklärung: Silber verband Amerika, Europa und Asien.
 - Link: [../?via=tutor#galeone-sinn](../?via=tutor#galeone-sinn)
 
-### Aufgabe handel-wie-jeder
+### Aufgabe unrecht
 
-- Aufgabe: Der Dreieckshandel war ein Handel wie jeder andere.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Menschen wurden als Ware behandelt. Das war Unrecht.
-- Link: [../?via=tutor#handel-wie-jeder](../?via=tutor#handel-wie-jeder)
+- Aufgabe: Warum gilt der Dreieckshandel als besonders schweres Unrecht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Menschen wurden wie Waren gekauft, verschleppt und zur Arbeit gezwungen. – Das macht ihn zu etwas anderem als gewöhnlichem Handel.
+  - ✗ Europäer zahlten den Afrikanern zu wenig für Zucker und Tabak. – Zucker und Tabak kamen aus Amerika, gehandelt wurden Menschen.
+  - ✗ Die Schiffe waren oft zu klein für so viele Waren. – Das Unrecht lag nicht in der Schiffsgröße.
+- Lösung: Menschen wurden wie Waren gekauft, verschleppt und zur Arbeit gezwungen.
+- Erklärung: Der Kern ist, dass Menschen zur Ware gemacht wurden.
+- Link: [../?via=tutor#unrecht](../?via=tutor#unrecht)
 
 ### Aufgabe ueberlebt
 
@@ -160,7 +164,7 @@ Viele Dinge auf deinem Tisch haben eine weite Reise hinter sich: Schokolade, Kar
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Waren reisen noch immer um die ganze Welt. – Der Welthandel ist heute viel größer.
   - ✓ Wir fragen, wer verdient und wer den Preis zahlt. – Das tut auch die Frage nach fairem Handel.
-  - ✗ Die Welt ist weniger verbunden als damals. – Sie ist stärker verbunden.
+  - ✗ Heute gewinnen alle am Welthandel Beteiligten ähnlich viel. – Auch heute fragt man, wer verdient und wer den Preis zahlt.
 - Lösung: Waren reisen noch immer um die ganze Welt.; Wir fragen, wer verdient und wer den Preis zahlt.
 - Erklärung: Die Verbindung der Welt begann um 1500 und prägt unseren Alltag.
 - Link: [../?via=tutor#heute-bezug](../?via=tutor#heute-bezug)

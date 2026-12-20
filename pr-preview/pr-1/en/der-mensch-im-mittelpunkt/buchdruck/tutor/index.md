@@ -71,7 +71,7 @@ Gutenberg did not invent printing as such. Woodblock printing already existed. N
 
 - Exercise `folgen` (below)
 
-- Exercise `abstand` (below)
+- Exercise `druck-folge-wissen` (below)
 
 - Exercise `gutenberg-neu` (below)
 
@@ -109,34 +109,31 @@ Printing around 1500 and the internet today:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Movable letters made of metal – With them one could set new pages quickly.
-  - ✗ Printing as such – Woodblock printing existed before.
-  - ✗ Paper – Paper was already known.
+  - ✗ Printing with woodblocks – Woodblock printing existed before.
+  - ✗ Writing on paper – Paper was already known.
 - Solution: Movable letters made of metal
 - Explanation: The movable metal letters were the innovation.
 - Link: [../?via=tutor#neu-bei-gutenberg](../?via=tutor#neu-bei-gutenberg)
 
 ### Exercise folgen
 
-- Task: What changed because of printing? Choose everything that is right.
-- Answer format: choose all right answers
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Books became cheaper. – Many copies were made faster.
-  - ✓ Opinions spread faster. – For example on leaflets.
-  - ✓ More people could read and learn. – There was more to read.
-  - ✗ From then on there were no scribes. – This happened only slowly. Manuscripts existed for a long time.
-- Solution: Books became cheaper.; Opinions spread faster.; More people could read and learn.
-- Explanation: Cheaper books and fast spreading changed the world.
+- Task: Match: What belongs to copying by hand and what to printing with type?
+- Answer format: match each item on the left with one on the right
+- Solution: Copying by hand – A book takes months and is expensive.; Printing with type – Many identical pages are made quickly.; Leaflet – An opinion reaches many people quickly.
+- Explanation: Printing made copies cheap and fast, so opinions spread faster.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)
 
-### Exercise abstand
+### Exercise druck-folge-wissen
 
-- Task: Gutenberg's Bible was made around 1455. Columbus landed in America in 1492. How many years lie between?
-- Answer format: type a number (years)
-- Solution: 37 years
-- Explanation: 1492 minus 1455 is 37 years. So the ideas of the Renaissance and printing were already there when the ships set out.
-- Typical mistakes and what the app says:
-  - 47: You slipped at the tens place. Calculate 1492 minus 1455.
-- Link: [../?via=tutor#abstand](../?via=tutor#abstand)
+- Task: Why did new ideas spread faster after 1450 than before?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Printed pages could be made in numbers and cheaply, whereas copying took months. – That is the core: many identical pages are made quickly.
+  - ✗ The church had new ideas read out in all churches so that everyone heard them. – Printing was not the church's business. It also spread opinions that it did not want.
+  - ✗ People could now all read and so no longer needed to buy books. – More people read, but by no means everyone.
+- Solution: Printed pages could be made in numbers and cheaply, whereas copying took months.
+- Explanation: Printing made copies cheap and fast.
+- Link: [../?via=tutor#druck-folge-wissen](../?via=tutor#druck-folge-wissen)
 
 ### Exercise gutenberg-neu
 
@@ -153,7 +150,7 @@ Printing around 1500 and the internet today:
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Both spread knowledge and opinions fast. – That is the core.
   - ✓ With both you have to check whether something is true. – Printed and posted things can be wrong.
-  - ✗ With both you always know for sure whether something is true. – Printed things can be wrong too.
+  - ✗ With both, every piece of content is checked before it is spread. – Printed and posted things can be wrong even though they are spread.
 - Solution: Both spread knowledge and opinions fast.; With both you have to check whether something is true.
 - Explanation: Both spread fast, and both need critical reading.
 - Link: [../?via=tutor#internet-vergleich](../?via=tutor#internet-vergleich)
@@ -166,7 +163,7 @@ Printing around 1500 and the internet today:
   - ✓ Pico: Humans decide for themselves what they make of themselves. – This shows the new view of humans.
   - ✓ Copernicus asked whether the Earth moves. – This shows: People asked and calculated.
   - ✓ Gutenberg's type made books cheaper. – This shows why new things spread fast.
-  - ✗ All people were now free to decide how to live. – That is not true. Many people still had fixed duties.
+  - ✗ The church banned every new book in the 15th century. – That is not true. Books were printed in many towns.
 - Solution: Pico: Humans decide for themselves what they make of themselves.; Copernicus asked whether the Earth moves.; Gutenberg's type made books cheaper.
 - Explanation: A new view of humans, questions and printing belong together.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -176,9 +173,9 @@ Printing around 1500 and the internet today:
 - Task: Which answer to the key question fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ What was new was that people asked and observed for themselves, and printing brought their ideas quickly to many. – This joins thinking and spreading.
-  - ✗ What was new was mostly art; people's thinking stayed as in the Middle Ages. – Copernicus and Pico show new thinking.
-  - ✗ What was new was mostly printing; people did not ask or calculate differently than before. – The view of humans had changed.
-- Solution: What was new was that people asked and observed for themselves, and printing brought their ideas quickly to many.
+  - ✓ People asked and observed for themselves, and printing brought their ideas quickly to many. – This joins thinking and spreading.
+  - ✗ Artists painted more exactly and printing made their pictures known, but thinking stayed the same. – Pico and Copernicus show new thinking.
+  - ✗ Antiquity became the model, and printing only spread old writings further. – New ideas and opinions were printed too.
+- Solution: People asked and observed for themselves, and printing brought their ideas quickly to many.
 - Explanation: A good answer names thinking and spreading.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

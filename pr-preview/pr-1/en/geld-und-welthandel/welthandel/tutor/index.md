@@ -84,7 +84,7 @@ Source card for Equiano:
 
 - Exercise `galeone-sinn` (below)
 
-- Exercise `handel-wie-jeder` (below)
+- Exercise `unrecht` (below)
 
 - Exercise `ueberlebt` (below)
 
@@ -129,19 +129,23 @@ Many things on your table have travelled far: chocolate, potatoes, tomatoes, sug
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The silver was exchanged for goods from Asia such as silk and porcelain. – Silver was in great demand in China.
-  - ✗ People wanted to grow potatoes there. – That was not the reason for the voyage.
-  - ✗ People wanted to sail round the Earth. – That was Magellan's voyage, not trade.
+  - ✗ The silver was exchanged for gold because gold was cheap in Asia. – The text names silk and porcelain as goods in exchange.
+  - ✗ The silver was taken there to pay soldiers in Manila. – It was about trade with China.
 - Solution: The silver was exchanged for goods from Asia such as silk and porcelain.
 - Explanation: Silver linked America, Europe and Asia.
 - Link: [../?via=tutor#galeone-sinn](../?via=tutor#galeone-sinn)
 
-### Exercise handel-wie-jeder
+### Exercise unrecht
 
-- Task: The triangular trade was trade like any other.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: People were treated as goods. That was an injustice.
-- Link: [../?via=tutor#handel-wie-jeder](../?via=tutor#handel-wie-jeder)
+- Task: Why is the triangular trade seen as a particularly grave injustice?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ People were bought like goods, carried away and forced to work. – This makes it different from ordinary trade.
+  - ✗ Europeans paid Africans too little for sugar and tobacco. – Sugar and tobacco came from America; people were what was traded.
+  - ✗ The ships were often too small for so many goods. – The injustice did not lie in the size of the ships.
+- Solution: People were bought like goods, carried away and forced to work.
+- Explanation: The core is that people were made into goods.
+- Link: [../?via=tutor#unrecht](../?via=tutor#unrecht)
 
 ### Exercise ueberlebt
 
@@ -160,7 +164,7 @@ Many things on your table have travelled far: chocolate, potatoes, tomatoes, sug
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Goods still travel around the whole world. – World trade is much bigger today.
   - ✓ We ask who earns and who pays the price. – So does the question of fair trade.
-  - ✗ The world is less connected than back then. – It is more connected.
+  - ✗ Today all involved in world trade gain about the same. – Today too people ask who earns and who pays the price.
 - Solution: Goods still travel around the whole world.; We ask who earns and who pays the price.
 - Explanation: The linking of the world began around 1500 and shapes our daily life.
 - Link: [../?via=tutor#heute-bezug](../?via=tutor#heute-bezug)

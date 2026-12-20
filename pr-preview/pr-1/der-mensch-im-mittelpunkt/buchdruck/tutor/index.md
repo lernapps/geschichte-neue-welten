@@ -71,7 +71,7 @@ Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. In Europa neu 
 
 - Aufgabe `folgen` (unten)
 
-- Aufgabe `abstand` (unten)
+- Aufgabe `druck-folge-wissen` (unten)
 
 - Aufgabe `gutenberg-neu` (unten)
 
@@ -109,34 +109,31 @@ Buchdruck um 1500 und Internet heute:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Bewegliche Buchstaben aus Metall – Damit konnte man schnell neue Seiten setzen.
-  - ✗ Das Drucken überhaupt – Holzdruck gab es schon vorher.
-  - ✗ Das Papier – Papier kannte man schon.
+  - ✗ Das Drucken mit Holztafeln – Holzdruck gab es schon vorher.
+  - ✗ Das Schreiben auf Papier – Papier kannte man schon.
 - Lösung: Bewegliche Buchstaben aus Metall
 - Erklärung: Die beweglichen Metall-Lettern waren die Neuerung.
 - Link: [../?via=tutor#neu-bei-gutenberg](../?via=tutor#neu-bei-gutenberg)
 
 ### Aufgabe folgen
 
-- Aufgabe: Was änderte sich durch den Buchdruck? Wähle alles, was stimmt.
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bücher wurden billiger. – Viele Kopien entstanden schneller.
-  - ✓ Meinungen verbreiteten sich schneller. – Zum Beispiel auf Flugblättern.
-  - ✓ Mehr Menschen konnten lesen und lernen. – Es gab mehr Lesestoff.
-  - ✗ Es gab ab sofort keine Schreiber mehr. – Das ging nur langsam. Handschriften gab es noch lange.
-- Lösung: Bücher wurden billiger.; Meinungen verbreiteten sich schneller.; Mehr Menschen konnten lesen und lernen.
-- Erklärung: Billigere Bücher und schnelle Verbreitung veränderten die Welt.
+- Aufgabe: Ordne zu: Was gehört zu Abschreiben von Hand, was zum Druck mit Lettern?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Abschreiben von Hand – Ein Buch dauert Monate und ist teuer.; Druck mit Lettern – Viele gleiche Seiten entstehen schnell.; Flugblatt – Eine Meinung erreicht schnell viele Menschen.
+- Erklärung: Der Druck machte Kopien billig und schnell, deshalb verbreiteten sich Meinungen rascher.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)
 
-### Aufgabe abstand
+### Aufgabe druck-folge-wissen
 
-- Aufgabe: Gutenbergs Bibel entstand um 1455. Kolumbus landete 1492 in Amerika. Wie viele Jahre liegen dazwischen?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 37 Jahre
-- Erklärung: 1492 minus 1455 sind 37 Jahre. Die Ideen der Renaissance und der Buchdruck waren also schon da, als die Schiffe aufbrachen.
-- Typische Fehler und was die App sagt:
-  - 47: Du hast dich bei der Zehnerstelle verrechnet. Rechne 1492 minus 1455.
-- Link: [../?via=tutor#abstand](../?via=tutor#abstand)
+- Aufgabe: Warum verbreiteten sich neue Ideen nach 1450 schneller als vorher?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate. – Das ist der Kern: Viele gleiche Seiten entstehen schnell.
+  - ✗ Die Kirche ließ neue Ideen in allen Kirchen verlesen, damit alle sie hörten. – Der Buchdruck war nicht Sache der Kirche. Er verbreitete auch Meinungen, die sie nicht wollte.
+  - ✗ Die Menschen konnten nun alle lesen und brauchten deshalb keine Bücher mehr zu kaufen. – Mehr Menschen lasen, aber längst nicht alle.
+- Lösung: Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate.
+- Erklärung: Der Buchdruck machte Kopien billig und schnell.
+- Link: [../?via=tutor#druck-folge-wissen](../?via=tutor#druck-folge-wissen)
 
 ### Aufgabe gutenberg-neu
 
@@ -153,7 +150,7 @@ Buchdruck um 1500 und Internet heute:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Beide verbreiten Wissen und Meinungen schnell. – Das ist der Kern.
   - ✓ Bei beiden muss man prüfen, ob etwas stimmt. – Gedrucktes und Gepostetes kann falsch sein.
-  - ✗ Bei beiden weiß man immer sicher, ob etwas stimmt. – Auch Gedrucktes kann falsch sein.
+  - ✗ Bei beiden wird jeder Inhalt geprüft, bevor er verbreitet wird. – Gedrucktes und Gepostetes kann falsch sein, auch wenn es verbreitet wird.
 - Lösung: Beide verbreiten Wissen und Meinungen schnell.; Bei beiden muss man prüfen, ob etwas stimmt.
 - Erklärung: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
 - Link: [../?via=tutor#internet-vergleich](../?via=tutor#internet-vergleich)
@@ -166,7 +163,7 @@ Buchdruck um 1500 und Internet heute:
   - ✓ Pico: Der Mensch bestimmt selbst, was er aus sich macht. – Das zeigt das neue Bild vom Menschen.
   - ✓ Kopernikus fragte, ob sich die Erde bewegt. – Das zeigt: Man fragte und rechnete nach.
   - ✓ Gutenbergs Lettern machten Bücher billiger. – Das zeigt, warum sich Neues schnell verbreitete.
-  - ✗ Alle Menschen durften nun frei bestimmen, wie sie leben. – Das stimmt nicht. Viele Menschen hatten weiter feste Pflichten.
+  - ✗ Die Kirche verbot im 15. Jahrhundert jedes neue Buch. – Das stimmt nicht. Bücher wurden in vielen Städten gedruckt.
 - Lösung: Pico: Der Mensch bestimmt selbst, was er aus sich macht.; Kopernikus fragte, ob sich die Erde bewegt.; Gutenbergs Lettern machten Bücher billiger.
 - Erklärung: Neues Menschenbild, Fragen und Druck gehören zusammen.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
@@ -176,9 +173,9 @@ Buchdruck um 1500 und Internet heute:
 - Aufgabe: Welche Antwort auf die Leitfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Neu war, dass Menschen selbst fragten und beobachteten, und der Buchdruck brachte ihre Ideen schnell zu vielen. – Das verbindet Denken und Verbreitung.
-  - ✗ Neu war vor allem die Kunst, das Denken der Menschen blieb wie im Mittelalter. – Kopernikus und Pico zeigen neues Denken.
-  - ✗ Neu war vor allem der Buchdruck, die Menschen fragten und rechneten nicht anders als zuvor. – Das Menschenbild hatte sich gewandelt.
-- Lösung: Neu war, dass Menschen selbst fragten und beobachteten, und der Buchdruck brachte ihre Ideen schnell zu vielen.
+  - ✓ Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen. – Das verbindet Denken und Verbreitung.
+  - ✗ Künstler malten genauer, und der Buchdruck machte ihre Bilder bekannt, doch das Denken blieb gleich. – Pico und Kopernikus zeigen neues Denken.
+  - ✗ Die Antike wurde zum Vorbild, und der Buchdruck verbreitete nur alte Schriften weiter. – Gedruckt wurden auch neue Ideen und Meinungen.
+- Lösung: Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen.
 - Erklärung: Eine gute Antwort nennt Denken und Verbreitung.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

@@ -94,26 +94,26 @@ Source card for Pico's sentence:
 
 ### Exercise bild-unterschied
 
-- Task: What makes the second picture (room with floor and window) look more three-dimensional than the first (golden background)?
+- Task: What did Renaissance painters want to achieve with perspective, as the second picture (room with floor and window) shows it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Lines run to one point, and things get smaller towards the back. – This is called perspective. It lets the eye see depth.
-  - ✗ It has more gold. – Gold is only in the first picture. It makes the background flat.
-  - ✗ All figures are the same size. – The first picture shows equally big figures without space.
-- Solution: Lines run to one point, and things get smaller towards the back.
-- Explanation: Renaissance painters drew rooms with perspective. That makes people and things look as in reality.
+  - ✓ Show people and rooms as the eye really sees them – Perspective makes things smaller towards the back. So the picture looks like a view of reality.
+  - ✗ Make the holy figures bigger than all the others – Painters did this in the Middle Ages. Size showed how important someone was.
+  - ✗ Turn the eye away from this world to the golden heaven – That is the effect of the golden ground in the first picture, not of perspective.
+- Solution: Show people and rooms as the eye really sees them
+- Explanation: Perspective shows the world as we see it. That fits the new view of humans.
 - Link: [../?via=tutor#bild-unterschied](../?via=tutor#bild-unterschied)
 
 ### Exercise pico-sinn
 
-- Task: What does Pico say about humans?
+- Task: What does Pico say about humans in this sentence?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Humans can decide for themselves what they make of themselves. – That is what the sentence says: Humans have no fixed place and choose for themselves.
-  - ✗ Every human has a fixed place in the world from birth. – Pico says exactly the opposite: no fixed place.
-  - ✗ Only scholars may decide for themselves. – The sentence says nothing of that. It speaks of humans in general.
-- Solution: Humans can decide for themselves what they make of themselves.
-- Explanation: The sentence shows the new view of humans: they are free and can develop.
+  - ✓ Humans are free and can decide for themselves what they make of themselves. – The sentence takes away any fixed place from humans. They choose for themselves.
+  - ✗ Humans must take the place that God assigns to them from birth. – That is how people thought in the Middle Ages. Pico says: no fixed place.
+  - ✗ Humans may choose for themselves, but only as scholars or as priests. – The sentence says nothing of that. It speaks of humans in general.
+- Solution: Humans are free and can decide for themselves what they make of themselves.
+- Explanation: The sentence shows the new view of humans: free and able to develop.
 - Link: [../?via=tutor#pico-sinn](../?via=tutor#pico-sinn)
 
 ### Exercise begriffe
@@ -132,27 +132,31 @@ Source card for Pico's sentence:
   - ✓ Ancient writings are read and admired. – That is the core: rediscovering antiquity.
   - ✓ Painters show depth with perspective. – This was a new technique.
   - ✓ Rich merchants pay artists. – For example the Medici in Florence.
-  - ✗ Everybody should simply take over the priest's belief. – Humanists wanted to read and think for themselves.
+  - ✗ Painters show saints on a golden ground without space. – That is the painting of the Middle Ages.
 - Solution: Ancient writings are read and admired.; Painters show depth with perspective.; Rich merchants pay artists.
 - Explanation: Antiquity, perspective and merchants' money belong together.
 - Link: [../?via=tutor#renaissance-merkmale](../?via=tutor#renaissance-merkmale)
 
 ### Exercise nur-kunst
 
-- Task: In the Renaissance faith no longer played a role.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Most humanists stayed believers. But they asked more about humans.
+- Task: What is true of the humanists?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ They mostly stayed believers but put humans and their education more at the centre. – Humanism does not mean turning away from faith.
+  - ✗ They turned away from faith and rejected the church altogether. – Most humanists stayed Christians.
+  - ✗ They dealt only with art and not with knowledge and languages. – They read ancient texts and promoted education.
+- Solution: They mostly stayed believers but put humans and their education more at the centre.
+- Explanation: Humanists asked about humans without giving up faith.
 - Link: [../?via=tutor#nur-kunst](../?via=tutor#nur-kunst)
 
 ### Exercise wo-begann
 
-- Task: Where did the Renaissance begin?
+- Task: Why did the Renaissance begin in cities such as Florence?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In Italy – For example in Florence.
-  - ✗ In England – England followed later.
-  - ✗ In America – Seen from Europe, America was still unknown around 1350.
-- Solution: In Italy
-- Explanation: The rich cities of Italy were the start.
+  - ✓ There rich merchants and bankers could pay artists and scholars. – Money and trade made art and education possible.
+  - ✗ Most peasants lived there, and they wanted something new. – The innovators were scholars and artists, paid by merchants.
+  - ✗ There the pope had banned old art, so artists looked for something new. – On the contrary: People admired the art of antiquity.
+- Solution: There rich merchants and bankers could pay artists and scholars.
+- Explanation: Trade made the cities rich, and the money paid for the Renaissance.
 - Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)

@@ -94,26 +94,26 @@ Quellenkärtchen zu Picos Satz:
 
 ### Aufgabe bild-unterschied
 
-- Aufgabe: Wodurch wirkt das zweite Bild (Raum mit Fußboden und Fenster) räumlicher als das erste (goldener Hintergrund)?
+- Aufgabe: Was wollten Maler der Renaissance mit der Perspektive erreichen, wie das zweite Bild (Raum mit Fußboden und Fenster) sie zeigt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Linien laufen auf einen Punkt zu, und Dinge werden nach hinten kleiner. – Das nennt man Perspektive. Sie lässt das Auge Tiefe sehen.
-  - ✗ Es hat mehr Gold. – Gold gibt es nur im ersten Bild. Es macht den Hintergrund flach.
-  - ✗ Alle Figuren sind gleich groß. – Gleich große Figuren ohne Raum zeigt das erste Bild.
-- Lösung: Linien laufen auf einen Punkt zu, und Dinge werden nach hinten kleiner.
-- Erklärung: Die Maler der Renaissance zeichneten Räume mit Perspektive. So wirken Menschen und Dinge wie in der Wirklichkeit.
+  - ✓ Menschen und Räume so zeigen, wie das Auge sie wirklich sieht – Die Perspektive lässt Dinge nach hinten kleiner werden. So wirkt das Bild wie ein Blick in die Wirklichkeit.
+  - ✗ Die heiligen Figuren größer machen als alle anderen – Das taten Maler im Mittelalter. Die Größe zeigte, wie wichtig jemand war.
+  - ✗ Den Blick vom Diesseits ablenken und auf den goldenen Himmel richten – Das ist die Wirkung des Goldgrunds im ersten Bild, nicht der Perspektive.
+- Lösung: Menschen und Räume so zeigen, wie das Auge sie wirklich sieht
+- Erklärung: Perspektive zeigt die Welt, wie wir sie sehen. Das passt zum neuen Blick auf den Menschen.
 - Link: [../?via=tutor#bild-unterschied](../?via=tutor#bild-unterschied)
 
 ### Aufgabe pico-sinn
 
-- Aufgabe: Was sagt Pico über den Menschen?
+- Aufgabe: Was sagt Pico in dem Satz über den Menschen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Mensch kann selbst bestimmen, was er aus sich macht. – So steht es im Satz: Der Mensch hat keinen festen Platz und wählt selbst.
-  - ✗ Jeder Mensch hat seinen festen Platz in der Welt von Geburt an. – Das sagt Pico gerade nicht. Er sagt: kein fester Platz.
-  - ✗ Nur Gelehrte dürfen selbst bestimmen. – Davon steht nichts im Satz. Er spricht vom Menschen allgemein.
-- Lösung: Der Mensch kann selbst bestimmen, was er aus sich macht.
-- Erklärung: Der Satz zeigt das neue Bild vom Menschen: Er ist frei und kann sich entwickeln.
+  - ✓ Der Mensch ist frei und kann selbst bestimmen, was er aus sich macht. – Der Satz nimmt dem Menschen jeden festen Platz. Er wählt selbst.
+  - ✗ Der Mensch muss den Platz einnehmen, den Gott ihm von Geburt an zuweist. – So dachte man im Mittelalter. Pico sagt: kein fester Platz.
+  - ✗ Der Mensch darf selbst wählen, aber nur als Gelehrter oder als Priester. – Davon steht nichts im Satz. Er spricht vom Menschen allgemein.
+- Lösung: Der Mensch ist frei und kann selbst bestimmen, was er aus sich macht.
+- Erklärung: Der Satz zeigt das neue Bild vom Menschen: frei und entwicklungsfähig.
 - Link: [../?via=tutor#pico-sinn](../?via=tutor#pico-sinn)
 
 ### Aufgabe begriffe
@@ -132,27 +132,31 @@ Quellenkärtchen zu Picos Satz:
   - ✓ Man liest und bewundert antike Schriften. – Das ist der Kern: die Antike neu entdecken.
   - ✓ Maler zeigen Tiefe mit Perspektive. – Das war eine neue Technik.
   - ✓ Reiche Kaufleute bezahlen Künstler. – Zum Beispiel die Medici in Florenz.
-  - ✗ Alle Menschen sollen nur den Glauben des Pfarrers übernehmen. – Humanisten wollten selbst lesen und denken.
+  - ✗ Maler zeigen Heilige auf Goldgrund ohne Raum. – Das ist die Malerei des Mittelalters.
 - Lösung: Man liest und bewundert antike Schriften.; Maler zeigen Tiefe mit Perspektive.; Reiche Kaufleute bezahlen Künstler.
 - Erklärung: Antike, Perspektive und Geld der Kaufleute gehören zusammen.
 - Link: [../?via=tutor#renaissance-merkmale](../?via=tutor#renaissance-merkmale)
 
 ### Aufgabe nur-kunst
 
-- Aufgabe: In der Renaissance spielte der Glaube keine Rolle mehr.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die meisten Humanisten blieben gläubig. Sie fragten aber mehr nach dem Menschen.
+- Aufgabe: Was stimmt über die Humanisten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie blieben meist gläubig, stellten aber den Menschen und seine Bildung stärker in den Mittelpunkt. – Humanismus heißt nicht Abkehr vom Glauben.
+  - ✗ Sie wandten sich vom Glauben ab und lehnten die Kirche grundsätzlich ab. – Die meisten Humanisten blieben Christen.
+  - ✗ Sie beschäftigten sich nur mit Kunst und nicht mit Wissen und Sprachen. – Sie lasen antike Texte und förderten Bildung.
+- Lösung: Sie blieben meist gläubig, stellten aber den Menschen und seine Bildung stärker in den Mittelpunkt.
+- Erklärung: Humanisten fragten nach dem Menschen, ohne den Glauben aufzugeben.
 - Link: [../?via=tutor#nur-kunst](../?via=tutor#nur-kunst)
 
 ### Aufgabe wo-begann
 
-- Aufgabe: Wo begann die Renaissance?
+- Aufgabe: Warum begann die Renaissance gerade in Städten wie Florenz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In Italien – Zum Beispiel in Florenz.
-  - ✗ In England – England kam später dazu.
-  - ✗ In Amerika – Von Europa aus gesehen war Amerika um 1350 noch unbekannt.
-- Lösung: In Italien
-- Erklärung: Die reichen Städte Italiens waren der Anfang.
+  - ✓ Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen. – Geld und Handel machten Kunst und Bildung möglich.
+  - ✗ Dort lebten die meisten Bauern, die etwas Neues wollten. – Die Neuerer waren Gelehrte und Künstler, bezahlt von Kaufleuten.
+  - ✗ Dort hatte der Papst die alte Kunst verboten, daher suchten Künstler Neues. – Im Gegenteil: Man bewunderte die Kunst der Antike.
+- Lösung: Dort konnten reiche Kaufleute und Bankiers Künstler und Gelehrte bezahlen.
+- Erklärung: Handel machte die Städte reich, und das Geld bezahlte die Renaissance.
 - Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)
