@@ -19,11 +19,11 @@ blocks:
           de: |
             Nach den Fahrten über die Ozeane und der Eroberung Amerikas entstand ein Handel rund um die Welt.
 
-            Die Karte beantwortet die Frage: Auf welchen Wegen kamen Waren nach Europa, und wohin wurden Menschen verschleppt, also mit Gewalt weggebracht? Wähle einen Zeitpunkt.
+            Die Karte beantwortet die Frage: Auf welchen Wegen kamen Waren nach Europa, und wohin wurden Menschen verschleppt, also mit Gewalt weggebracht? Wähle die Zeitpunkte nacheinander: Welche Wege kommen neu dazu?
           en: |
             After the voyages across the oceans and the conquest of the Americas, trade around the world arose.
 
-            The map answers the question: By which routes did goods come to Europe, and where were people carried off to, that is, taken away by force? Choose a point in time.
+            The map answers the question: By which routes did goods come to Europe, and where were people carried off to, that is, taken away by force? Choose the points in time one after another: Which routes are added?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -57,9 +57,7 @@ blocks:
                 - galeone
               orte:
                 - lissabon
-                - sevilla
                 - potosi
-                - acapulco
                 - manila
               satz:
                 de: "Um 1600: Gewürze kommen auf dem Seeweg um Afrika. Silber aus Amerika fährt nach Spanien und über Manila nach Asien."
@@ -72,17 +70,13 @@ blocks:
                 - waren
                 - versklavte
                 - zuckerweg
-              orte:
-                - liverpool
-                - guinea
-                - karibik
               satz:
                 de: "Vom 16. bis zum 19. Jahrhundert, am meisten im 18.: Schiffe bringen Waren nach Westafrika, verschleppen versklavte Menschen nach Amerika und bringen Zucker und Tabak nach Europa."
                 en: "From the 16th to the 19th century, most in the 18th: Ships carry goods to West Africa, transport enslaved people to the Americas and bring sugar and tobacco to Europe."
           texte:
             staende:
-              de: Stand der Karte
-              en: Stage of the map
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
             gebiete:
               de: "Auf der Karte:"
               en: "On the map:"
@@ -93,8 +87,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
@@ -155,10 +149,14 @@ blocks:
             Zwei Quellen zeigen, was die verschleppten Menschen erleben mussten. Die erste ist schwer anzusehen: Sie zeigt, wie Menschen in ein Schiff eingepfercht wurden. Sie stammt von Menschen, die den Sklavenhandel beenden wollten.
 
             Die zweite stammt von Olaudah Equiano. Er hatte die Überfahrt selbst erlebt und schrieb später darüber.
+
+            Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
           en: |
             Two sources show what the abducted people had to live through. The first is hard to look at: it shows how people were packed into a ship. It comes from people who wanted to end the slave trade.
 
             The second comes from Olaudah Equiano. He had lived through the crossing himself and later wrote about it.
+
+            The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
       - type: figure
         image: images/brookes-1788.jpg
         alt:
@@ -203,8 +201,8 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption:
-          de: Wer berichtet hier, wann, für wen und warum?
-          en: Who is reporting here, when, for whom and why?
+          de: Quellenkärtchen zu Equianos Bericht
+          en: Source card for Equiano's report
         header:
           - de: Frage
             en: Question
@@ -232,8 +230,8 @@ blocks:
               en: Why?
             - de: Er wollte zeigen, was Sklaverei bedeutet, und sie beenden helfen.
               en: He wanted to show what slavery means and to help end it.
-          - - de: "Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?"
-              en: "Remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?"
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
             - de: "Tradition: Die Lebensgeschichte sollte berichten, was er erlebt hatte, auch Späteren."
               en: "Tradition: The life story was meant to tell what he had lived through, also to later people."
   - type: section

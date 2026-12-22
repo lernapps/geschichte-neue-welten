@@ -22,6 +22,16 @@ Kapitel 3 `geld-und-welthandel`: `fugger` (fugger), `welthandel` (welthandel). R
 
 Abschnitts-ids: `einstieg` (Ziel in Kinderworten, bei der ersten Seite eines Kapitels die Leitfrage und die `ZeitstrahlAnzeige`, Karte oder Bild), `erklaerung` (kurzer Text, Definitionen), `quelle` (Zitat mit Quellenkärtchen als `table`, `rowHeaders`, Zeilen Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?), `uebung` (Pflichtübungen), `heute` (Gegenwartsbezug), `urteil` (am Kapitelende: Belege als `multiple-choice`, Urteil als `single-choice`, dieselbe Leitfrage wie am Anfang). Seiten um 400 Wörter Text; deutlich längere kürzen oder klarer teilen. `ordering` ohne Zahl in den Optionen.
 
+## Components
+
+Jede Komponente sieht überall gleich aus. Erklärt wird sie nur auf der Seite der Einführung; spätere Seiten nennen nur die Aufgabe.
+
+- `ZeitstrahlAnzeige`: eingeführt in renaissance-und-humanismus; Bedienung: keine (nur lesen); Begriffe: „Zeitstrahl“, „Ausschnitt“, „Eingetragen:“, ≈ = verkürzt; Beschriftungen: `texte` wie auf den anderen Seiten; Ereignisse nur, wenn die Seite sie erklärt.
+- `KarteAnzeige`: eingeführt in entdeckungsfahrten; Bedienung: Knopf für den „Zeitpunkt“ wählen (nicht „Stand“), Satz, Legende und Orte lesen; Begriffe: „Karte“, „Zeitpunkt“, „Legende“, „neu“ (dicker Rand = gegenüber dem Zeitpunkt davor neu); Beschriftungen: `neuLegende` = neu/new; Orte nur, wenn Text oder Satz sie nennt.
+- Schaubild `labelled-figure` (`weltbild.svg`): eingeführt in kunst-und-wissenschaft; Bedienung: keine; Begriffe: „Schaubild“, Bahnen, Sonne gelb, Erde blau; Beschriftungen: Marken 1 und 2 unter dem Bild.
+- Lebenslauf-Liste (`timeline`-Block): eingeführt in fugger (einzige Seite); Bedienung: keine; Begriffe: „Übersicht“; Beschriftungen: Jahr und ein Satz.
+- Quellenkärtchen (`table`): eingeführt in renaissance-und-humanismus; Bedienung: keine; Zeilen: Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?; Titel „Quellenkärtchen zu …“; jede Seite erklärt „Überrest“ und „Tradition“ in einem Satz davor.
+
 ## Terminology
 
 Begriffe einmal im Glossar (`definition`), beim ersten Vorkommen pro Seite kurz erklärt: Renaissance, Humanismus, Weltbild, Buchdruck, Flugblatt, Gewürze, Seeweg, Kredit, Bergbau, Dreieckshandel. Jahreszahlen „1492“, „um 1450“; Jahrhunderte „16. Jahrhundert“. Figuren tragen die Marke „erfunden“ oder „echt“; echte Menschen sprechen nur mit Worten aus Quellen (eigene Übersetzung, gekennzeichnet).
@@ -43,6 +53,8 @@ Eigene Übersetzungen oder Nacherzählungen, sinngemäß und gekennzeichnet: Pic
 1. Kompetenz in der Lernlandkarte wählen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, Seiten und, falls nötig, einer `wiederholung` (recap). 3. Kapitel in `src/app.yaml` eintragen. 4. Abschnitte wie oben, Quelle mit Kärtchen, Übungen aus den Mustern, Deutsch und Englisch. 5. Karten: Gebiete und Orte in `src/data/welt-*.yaml` ergänzen. 6. `npx vp check --fix`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
+
+- Eine Übung zielt nur auf Fehler, die die Seite (oder eine frühere) vorher erklärt hat; Merkkästen stehen vor der Übung.
 
 - Wege auf dem Meer brauchen `meer: true`, sonst beschneidet die Karte sie auf das Land.
 - Mehr als vier Textblöcke hintereinander (auch Definitionen) meldet `explainer-text-load`; eine Karte, ein Bild oder eine Übung dazwischen setzen.

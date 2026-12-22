@@ -230,30 +230,30 @@ blocks:
         header:
           - de: Frage
             en: Question
-          - de: Buchdruck um 1500
+          - de: Druck um 1500
             en: Printing around 1500
           - de: Internet heute
             en: Internet today
         rowHeaders: true
         rows:
-          - - de: Wie schnell kommt etwas an?
-              en: How fast does it arrive?
-            - de: Tage und Wochen
+          - - de: Wie schnell?
+              en: How fast?
+            - de: Tage, Wochen
               en: Days and weeks
             - de: Sekunden
               en: Seconds
-          - - de: Wer kann veröffentlichen?
-              en: Who can publish?
-            - de: Wer eine Druckerei hat oder bezahlt
-              en: Those who own or pay a print shop
-            - de: Fast jeder mit einem Gerät
-              en: Almost anyone with a device
-          - - de: Erfährt man, woher es kommt?
-              en: Can you tell where it comes from?
-            - de: "Meist ja: Die Drucker nannten sich oft."
-              en: "Mostly yes: printers often named themselves."
-            - de: Oft nicht. Man muss nachprüfen.
-              en: Often not. You have to check.
+          - - de: Wer sendet?
+              en: Who sends?
+            - de: Wer Druck bezahlen kann
+              en: Who can pay for print
+            - de: Fast alle mit Gerät
+              en: Almost all with a device
+          - - de: Von wem?
+              en: From whom?
+            - de: Oft genannt
+              en: Often named
+            - de: Oft unklar. Prüfen!
+              en: Often unclear. Check!
       - type: multiple-choice
         id: internet-vergleich
         text:

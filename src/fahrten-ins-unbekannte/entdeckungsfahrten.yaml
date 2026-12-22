@@ -105,11 +105,11 @@ blocks:
           de: |
             Welche Teile der Welt lernten die Europäer durch drei große Fahrten kennen? Das zeigt die Karte.
 
-            Wähle einen Zeitpunkt. Was neu dazukommt, hat einen dicken Rand. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
+            So nutzt du die Karte: Wähle mit den Knöpfen darüber einen Zeitpunkt. Darunter stehen ein Satz dazu, die Legende, also die Erklärung der Farben und Muster, und die Orte. Was neu dazukommt, hat einen dicken Rand und den Zusatz „neu“. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
           en: |
             Which parts of the world did Europeans get to know through three great voyages? The map shows it.
 
-            Choose a point in time. What is new has a thick border. The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
+            This is how you use the map: choose a point in time with the buttons above it. Below it are a sentence about it, the legend, which explains the colours and patterns, and the places. What is added has a thick border and the word "new". The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -128,8 +128,6 @@ blocks:
               gebiete:
                 - alte-welt
                 - amerika-unbekannt
-              orte:
-                - lissabon
               satz:
                 de: "Vor 1492: Die Europäer kennen Europa, Afrika und Asien. Amerika ist ihnen unbekannt."
                 en: "Before 1492: Europeans know Europe, Africa and Asia. The Americas are unknown to them."
@@ -142,11 +140,10 @@ blocks:
                 - amerika-neu
                 - kolumbus
               orte:
-                - palos
                 - guanahani
               satz:
-                de: "1492: Kolumbus segelt nach Westen und landet auf einer Insel der Bahamas. Für Europäer ist Amerika nun bekannt."
-                en: "1492: Columbus sails west and lands on an island of the Bahamas. For Europeans the Americas are now known."
+                de: "1492: Kolumbus segelt nach Westen und landet auf der Insel Guanahani in den Bahamas. Für Europäer ist Amerika nun bekannt."
+                en: "1492: Columbus sails west and lands on the island of Guanahani in the Bahamas. For Europeans the Americas are now known."
             - id: da-gama
               name:
                 de: "1497–1499: da Gama"
@@ -161,8 +158,8 @@ blocks:
                 - kap
                 - calicut
               satz:
-                de: "1497 bis 1499: Vasco da Gama segelt um Afrika herum nach Indien."
-                en: "1497 to 1499: Vasco da Gama sails round Africa to India."
+                de: "1497 bis 1499: Vasco da Gama segelt von Lissabon um das Kap der Guten Hoffnung nach Calicut in Indien."
+                en: "1497 to 1499: Vasco da Gama sails from Lisbon round the Cape of Good Hope to Calicut in India."
             - id: magellan
               name:
                 de: "1519–1522: Magellan"
@@ -173,16 +170,13 @@ blocks:
                 - kolumbus
                 - da-gama
                 - magellan
-              orte:
-                - magellanstrasse
-                - cebu
               satz:
                 de: "1519 bis 1522: Die Flotte Magellans umrundet als erste die Erde. Magellan selbst stirbt unterwegs. Nur eines der fünf Schiffe kehrt zurück."
                 en: "1519 to 1522: Magellan's fleet is the first to sail round the Earth. Magellan himself dies on the way. Only one of the five ships comes back."
           texte:
             staende:
-              de: Stand der Karte
-              en: Stage of the map
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
             gebiete:
               de: "Auf der Karte:"
               en: "On the map:"
@@ -193,8 +187,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
@@ -280,9 +274,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen.
+            **Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen. Ein Fernrohr gab es damals noch nicht.
           en: |
-            **The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea.
+            **The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea. There was no telescope yet.
       - type: note
         title:
           de: Ein häufiger Irrtum
@@ -436,8 +430,8 @@ blocks:
         mistakes:
           - answer: 4
             message:
-              de: Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Stand „Magellan“ und lies den Satz dazu.
-              en: Then almost the whole fleet would have come home. Choose the stage “Magellan” on the map and read the sentence there.
+              de: "Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Zeitpunkt „1519–1522: Magellan“ und lies den Satz dazu."
+              en: "Then almost the whole fleet would have come home. Choose the point in time “1519–1522: Magellan” on the map and read the sentence there."
           - answer: 5
             message:
               de: Dann hätte kein Schiff gefehlt. Bedenke, wie gefährlich die Fahrt war.

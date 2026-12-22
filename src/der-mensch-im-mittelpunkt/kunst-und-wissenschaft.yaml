@@ -22,11 +22,11 @@ blocks:
           de: |
             Auf dieser Seite lernst du: Wie gingen Kunst und Wissenschaft in der Renaissance neue Wege? Du baust auf der Seite „Renaissance und Humanismus“ auf: Der Mensch rückte in den Mittelpunkt. Deshalb wollte er auch selbst beobachten und nachfragen.
 
-            Zuerst ein Rätsel. Die Zeichnung beantwortet die Frage: Wie kann der Himmel geordnet sein? Was steht jeweils in der Mitte?
+            Zuerst ein Rätsel. Das Schaubild beantwortet die Frage: Wie kann der Himmel geordnet sein? Links und rechts siehst du je ein Schaubild. Die Kreise sind Bahnen. Gelb ist die Sonne, Blau die Erde, die anderen Punkte sind weitere Planeten. Die Nummern 1 und 2 sind unter dem Bild erklärt. Du musst nichts bedienen. Was steht jeweils in der Mitte?
           en: |
             On this page you learn: How did art and science take new paths in the Renaissance? You build on the page 'Renaissance and humanism': Humans moved to the centre. So they also wanted to observe and ask questions themselves.
 
-            First a puzzle. The drawing answers the question: How can the sky be ordered? What is in the middle each time?
+            First a puzzle. The diagram answers the question: How can the sky be ordered? On the left and on the right you see one diagram each. The circles are orbits. Yellow is the Sun, blue the Earth, the other dots are further planets. The numbers 1 and 2 are explained below the picture. There is nothing to operate. What is in the middle each time?
       - type: labelled-figure
         image: images/weltbild.svg
         alt:
@@ -319,8 +319,8 @@ blocks:
         distractors:
           - de: "Er übernahm alles aus alten Büchern, ohne selbst zu prüfen."
             en: "He took everything from old books without checking it himself."
-          - de: "Er fuhr mit dem Schiff um die Erde und sah, dass sie rund ist."
-            en: "He sailed round the Earth and saw that it is round."
+          - de: "Er schuf aus Stein die Statue „David“."
+            en: 'He made the statue "David" out of stone.'
       - type: single-choice
         id: kopernikus-absicht
         text:

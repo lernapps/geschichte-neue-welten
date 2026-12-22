@@ -22,11 +22,11 @@ blocks:
           de: |
             Nach Kolumbus kamen Eroberer. Du liest hier auch von Gewalt und Tod.
 
-            Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle einen Zeitpunkt.
+            Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle die Zeitpunkte nacheinander: Was kommt neu dazu?
           en: |
             After Columbus came conquerors. So on this page you will also read about violence and death.
 
-            Where were the empires of the Aztecs and Incas, and what changed by 1550? The map shows it. Choose a point in time.
+            Where were the empires of the Aztecs and Incas, and what changed by 1550? The map shows it. Choose the points in time one after another: What is added?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -47,7 +47,6 @@ blocks:
                 - inka
               orte:
                 - tenochtitlan
-                - cajamarca
               satz:
                 de: "Um 1500: Das Reich der Azteken liegt in Mexiko, das Reich der Inka in den Anden."
                 en: "About 1500: The Aztec Empire lies in Mexico, the Inca Empire in the Andes."
@@ -81,16 +80,14 @@ blocks:
               gebiete:
                 - neuspanien
                 - peru
-              orte:
-                - tenochtitlan
               satz:
                 de: "Um 1550: Die Spanier haben Neuspanien (Mexiko) und das Vizekönigreich Peru gegründet: Dort regiert ein Vizekönig als Vertreter des Königs. Ihre Herrschaft reicht vor allem in Städte und Bergbaugebiete."
                 en: "About 1550: The Spaniards have founded New Spain (Mexico) and the Viceroyalty of Peru, where a viceroy rules for the king. Their rule reaches mainly into towns and mining areas."
               ausschnitt: *id001
           texte:
             staende:
-              de: Stand der Karte
-              en: Stage of the map
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
             gebiete:
               de: "Auf der Karte:"
               en: "On the map:"
@@ -101,8 +98,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
@@ -129,7 +126,7 @@ blocks:
 
             **Die Verbündeten.** Die Spanier kehrten mit vielen Verbündeten zurück. Die Tlaxcalteken führten schon lange Krieg gegen die Azteken. Andere wollten keinen Tribut mehr liefern. Sie hofften, die Herrschaft der Azteken loszuwerden.
 
-            **Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
+            **Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. 1520 breiteten sich die Pocken in Tenochtitlan aus. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
 
             **Das Reich der Inka.** In den Anden suchten Spanier ebenfalls nach Gold. 1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Danach eroberten die Spanier das Inkareich.
           en: |
@@ -141,7 +138,7 @@ blocks:
 
             **The allies.** The Spaniards returned with many allies. The Tlaxcalans had long been at war with the Aztecs. Others did not want to deliver tribute any more. They hoped to get rid of Aztec rule.
 
-            **Smallpox.** The Spaniards brought diseases, above all smallpox. It is a catching disease with fever and blisters on the skin. It had not existed in the Americas before. So people's bodies had no defence against it, and very many died. Horses and firearms helped the Spaniards too. In 1521 Tenochtitlan fell.
+            **Smallpox.** The Spaniards brought diseases, above all smallpox. It is a catching disease with fever and blisters on the skin. It had not existed in the Americas before. So people's bodies had no defence against it, and very many died. In 1520 smallpox spread in Tenochtitlan. Horses and firearms helped the Spaniards too. In 1521 Tenochtitlan fell.
 
             **The Inca Empire.** In the Andes, Spaniards were looking for gold too. In 1532 **Francisco Pizarro** captured the ruler of the Incas, Atahualpa. After that the Spaniards conquered the Inca Empire.
       - type: note
@@ -170,9 +167,13 @@ blocks:
           de: |
             Wie erlebten beide Seiten die Begegnung?
 
+            Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+
             **Citlali** (Marktfrau in Tenochtitlan, erfunden): „Fremde mit Pferden sind in der Stadt. Unser Herrscher hat sie empfangen. Niemand weiß, was sie wollen.“
           en: |
             How did both sides experience the meeting?
+
+            The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
 
             **Citlali** (a market woman in Tenochtitlan, invented): "Strangers with horses are in the city. Our ruler has received them. Nobody knows what they want."
       - type: quote
@@ -193,8 +194,8 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption:
-          de: "Wer berichtet hier warum? Cortés"
-          en: "Who reports here, and why? Cortés"
+          de: Quellenkärtchen zu Cortés’ Brief
+          en: Source card for Cortés's letter
         header:
           - de: Frage
             en: Question
@@ -222,8 +223,8 @@ blocks:
               en: Why?
             - de: Er wollte sein Vorgehen rechtfertigen.
               en: He wanted to justify his actions.
-          - - de: "Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)?"
-              en: "Remnant (for people of that time, like a letter) or tradition (to tell later people, like a chronicle)?"
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
             - de: "Überrest: ein Brief an den König"
               en: "Remnant: a letter to the king"
       - type: text
@@ -238,8 +239,8 @@ blocks:
             When the Spaniards were given the gold, they were very glad. They grabbed it as if they were hungry for gold.
       - type: table
         caption:
-          de: "Wer berichtet hier warum? Florentiner Codex"
-          en: "Who reports here, and why? Florentine Codex"
+          de: Quellenkärtchen zum Florentiner Codex
+          en: Source card for the Florentine Codex
         header:
           - de: Frage
             en: Question
@@ -267,8 +268,8 @@ blocks:
               en: Why?
             - de: Sahagún wollte die Kultur verstehen, um zu bekehren, also Menschen zu Christen zu machen.
               en: Sahagún wanted to understand the culture in order to convert people, that is, make them Christians.
-          - - de: "Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)?"
-              en: "Remnant (for people of that time, like a letter) or tradition (to tell later people, like a chronicle)?"
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
             - de: "Tradition: Er sollte Späteren berichten."
               en: "Tradition: It was meant to tell later people."
   - type: section
@@ -403,8 +404,8 @@ blocks:
       - type: single-choice
         id: quellen-vergleich
         text:
-          de: Beide Quellen stammen aus der Zeit der Eroberung. Was unterscheidet sie?
-          en: Both sources come from the time of the conquest. What distinguishes them?
+          de: Beide Quellen berichten über die Eroberung. Was unterscheidet sie?
+          en: Both sources report on the conquest. What distinguishes them?
         options:
           - text:
               de: "Cortés schrieb sofort an den König, der Codex entstand Jahrzehnte später."

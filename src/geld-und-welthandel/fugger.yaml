@@ -217,10 +217,14 @@ blocks:
             **Lena** (Schreiberin im Büro der Fugger, erfunden): „Jeden Tag schreibe ich Briefe. Wer schuldet uns Geld? Wo liegt Silber bereit? Ohne uns kann der Kaiser seine Soldaten nicht bezahlen.“
 
             Karl V. kennst du aus dem Kapitel über die Eroberung Amerikas: Er war König von Spanien. 1519 wurde er auch Kaiser. 1523 wartete Fugger noch immer auf sein Geld. Deshalb schrieb er Karl einen Brief. Die „römische Krone“ darin ist die Krone des Kaisers, denn der Kaiser sah sich als Nachfolger der Herrscher im alten Rom. Das Zitat ist in heutiges Deutsch übertragen.
+
+            Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
           en: |
             **Lena** (a clerk in the Fuggers' office, invented): "Every day I write letters. Who owes us money? Where is silver ready? Without us the emperor cannot pay his soldiers."
 
             You know Charles V from the chapter about the conquest of the Americas: he was King of Spain. In 1519 he also became emperor. In 1523 Fugger was still waiting for his money. That is why he wrote Charles a letter. The "Roman crown" in it is the emperor's crown, because the emperor saw himself as the successor of the rulers of ancient Rome. The quotation is rendered in today's language.
+
+            The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
       - type: quote
         text:
           de: „Es ist bekannt und liegt klar vor Augen, dass Eure Majestät die römische Krone ohne meine Hilfe nicht hätte erlangen können. Ich bitte Euch, mir mein Geld mit Zinsen zurückzugeben.“
@@ -239,8 +243,8 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption:
-          de: Wer schrieb den Brief, wann, an wen und warum?
-          en: Who wrote the letter, when, to whom and why?
+          de: Quellenkärtchen zu Fuggers Brief
+          en: Source card for Fugger's letter
         header:
           - de: Frage
             en: Question
@@ -268,8 +272,8 @@ blocks:
               en: Why?
             - de: Fugger wollte sein Geld zurück, und zwar mit Zinsen.
               en: Fugger wanted his money back, with interest.
-          - - de: "Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?"
-              en: "Remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?"
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
             - de: "Überrest: Der Brief entstand für einen Menschen von damals, den Kaiser."
               en: "Remnant: The letter was made for a person of that time, the emperor."
   - type: section
