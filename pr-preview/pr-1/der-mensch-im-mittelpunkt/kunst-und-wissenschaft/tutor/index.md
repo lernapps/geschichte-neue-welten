@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neue Welten: R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,33 +45,39 @@ An Beispielen wie Leonardo da Vinci oder Kopernikus zeigen, wie Kunst und Wissen
 
 ### Zwei Weltbilder
 
-Auf dieser Seite lernst du: Wie gingen Kunst und Wissenschaft in der Renaissance neue Wege? Du baust auf der letzten Seite auf: Der Mensch fragt und beobachtet selbst.
+Auf dieser Seite lernst du: Wie gingen Kunst und Wissenschaft in der Renaissance neue Wege? Du baust auf der Seite „Renaissance und Humanismus“ auf: Der Mensch rückte in den Mittelpunkt. Deshalb wollte er auch selbst beobachten und nachfragen.
 
-Zuerst ein Rätsel. Die Zeichnung zeigt zwei Ordnungen des Himmels. Was ist in der Mitte?
+Zuerst ein Rätsel. Die Zeichnung beantwortet die Frage: Wie kann der Himmel geordnet sein? Was steht jeweils in der Mitte?
 
 Bild: Zeichnung zweier Weltbilder auf dunklem Grund. Marke 1: die Erde in der Mitte links, die Sonne kreist um sie. Marke 2: die Sonne in der Mitte rechts, die Erde kreist um sie. Bildunterschrift: Links das alte Weltbild (Erde in der Mitte), rechts das Weltbild des Kopernikus (Sonne in der Mitte). Beschriftungen: 1 Alt: Die Erde steht still in der Mitte., 2 Kopernikus: Die Sonne steht in der Mitte, die Erde kreist.
 
 ### Genau hinsehen und nachrechnen
 
-**Kunst:** Leonardo da Vinci (1452 bis 1519) malte die „Mona Lisa“ und zeichnete Körper, Pflanzen und Flugmaschinen. Er beobachtete genau, bevor er zeichnete. Michelangelo schuf die Statue „David“ (1504). Künstler zeigten Körper und Räume nun, wie sie wirklich aussehen.
+**Kunst:** Die Künstler wollten Körper und Räume nun so zeigen, wie sie wirklich aussehen. Deshalb beobachteten sie genau. Leonardo da Vinci (1452 bis 1519) malte die „Mona Lisa“ und zeichnete Körper, Pflanzen und Flugmaschinen. Michelangelo schuf die Statue „David“ (1504). Auch für diesen Körper aus Stein musste er Menschen genau beobachten.
 
-**Wissenschaft:** Im Mittelalter galt: Die Erde steht in der Mitte. Der Gelehrte Nikolaus Kopernikus (1473 bis 1543) rechnete nach und schrieb: Die Sonne steht in der Mitte, die Erde kreist um sie. Das war das **neue Weltbild**. Es setzte sich erst nach und nach durch.
+Bild: Das Brustbild einer Frau mit dunklem Haar und ruhigem Blick vor einer weiten Landschaft. Bildunterschrift: Leonardo da Vinci: „Mona Lisa“, 1503 bis 1506. Damit das Bild lebendig wirkt, beobachtete er Gesichter, Licht und Landschaft sehr genau.
 
-Bild: Das Brustbild einer Frau mit dunklem Haar und ruhigem Blick vor einer weiten Landschaft. Bildunterschrift: Leonardo da Vinci: „Mona Lisa“, 1503 bis 1506. Er beobachtete Gesichter, Licht und Landschaft sehr genau.
+**Wissenschaft:** Im Mittelalter glaubte man: Die Erde steht in der Mitte. Der Gelehrte Nikolaus Kopernikus (1473 bis 1543) wollte die Bewegungen am Himmel besser erklären. Deshalb rechnete er nach und schrieb: Die Sonne steht in der Mitte, die Erde kreist um sie.
+
+**Das neue Weltbild** setzte sich trotzdem erst nach und nach durch. Viele vertrauten dem alten, denn jeden Tag sieht es so aus, als wandere die Sonne um die Erde.
 
 - **Weltbild**: Die Vorstellung, wie die Welt und der Himmel aufgebaut sind.
 
-Bild: Ein großer Kreis mit strahlender Sonne in der Mitte, um die die Planetenbahnen laufen. Außen stehen die Tierkreiszeichen, in den Ecken kleinere Kreisdiagramme. Bildunterschrift: Das Weltsystem des Kopernikus, Kupferstich von 1732. Das ist eine Darstellung aus späterer Zeit, kein Blatt aus dem Buch des Kopernikus von 1543.
+Bild: Ein großer Kreis mit strahlender Sonne in der Mitte, um die die Planetenbahnen laufen. Außen stehen die Tierkreiszeichen, in den Ecken kleinere Kreisdiagramme. Bildunterschrift: Das Weltbild des Kopernikus, Kupferstich von 1732. Das Bild entstand später und ist kein Blatt aus dem Buch des Kopernikus von 1543.
 
 **Merke: Merke**
 
-Kopernikus hat nicht entdeckt, dass die Erde rund ist. Das wussten gebildete Menschen schon lange. Neu in Europa war, dass er die Bewegung der Erde um die Sonne genau durchrechnete. Gedacht hatte schon in der Antike Aristarch daran.
+Kopernikus hat nicht entdeckt, dass die Erde rund ist, denn das wussten gebildete Menschen schon lange. Schon in der Antike hatte Aristarch daran gedacht, dass die Erde um die Sonne kreist. Neu in Europa war, dass Kopernikus diese Bewegung genau durchrechnete.
 
 ### Eine Quelle lesen
+
+Wie kam Kopernikus auf seine Idee? Das erzählt er im Vorwort seines Buches. Er ahnte, dass viele ihn für verrückt halten würden. Deshalb wollte er seine Gedanken erklären.
 
 > „Ich begann zu überlegen, ob die Erde sich vielleicht bewegt.“
 >
 > – Nikolaus Kopernikus, Vorwort zu „Über die Umläufe der Himmelskörper“, 1543
+
+Wer schrieb den Satz, für wen und warum? Diese Fragen beantwortet das Quellenkärtchen. Überrest: entstand für Menschen von damals (Brief, Rechnung). Tradition: sollte Späteren berichten (Chronik, Lebensgeschichte).
 
 Quellenkärtchen zu Kopernikus:
 - Frage | Antwort
@@ -77,8 +85,8 @@ Quellenkärtchen zu Kopernikus:
 - Wer? | Nikolaus Kopernikus, Gelehrter und Kirchenmann aus Polen
 - Wann? | 1543, im Jahr seines Todes gedruckt
 - Für wen? | Für den Papst und andere Gelehrte
-- Warum? | Er erklärte, wie er auf seine neue Idee gekommen war.
-- Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)? | Tradition: Er schrieb es für Leser.
+- Warum? | Er wollte erklären, wie er auf seine neue Idee gekommen war, damit man sie ernst nimmt.
+- Überrest oder Tradition? | Überrest: Das Vorwort war für den Papst und Gelehrte von damals gedacht.
 
 ### Übung
 
@@ -94,53 +102,53 @@ Quellenkärtchen zu Kopernikus:
 
 ### Aufgabe personen
 
-- Aufgabe: Ordne jeder Person zu, wofür sie bekannt ist.
+- Aufgabe: Ordne jeder Person zu, was zu ihrer Arbeit passt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Leonardo da Vinci – Mona Lisa und genaue Zeichnungen von Körpern und Maschinen; Michelangelo – Statue „David“; Kopernikus – Die Sonne steht in der Mitte.
-- Erklärung: Leonardo zeichnete genau, Michelangelo war Bildhauer, Kopernikus Astronom.
+- Lösung: Leonardo da Vinci – Er sah sich Körper und Pflanzen genau an und zeichnete sie.; Michelangelo – Er zeigte den menschlichen Körper als Figur aus Stein.; Kopernikus – Er rechnete durch, wie die Erde um die Sonne kreist.
+- Erklärung: Leonardo malte und zeichnete, Michelangelo schuf als Bildhauer den „David“, und Kopernikus erforschte den Himmel.
 - Link: [../?via=tutor#personen](../?via=tutor#personen)
 
 ### Aufgabe kopernikus-neu
 
-- Aufgabe: Was war am Weltbild des Kopernikus neu?
+- Aufgabe: Was war am Weltbild des Kopernikus neu in Europa?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Sonne steht in der Mitte, die Erde kreist um sie. – So lautete seine neue Ordnung.
-  - ✗ Die Erde ist eine Kugel. – Das wussten Gelehrte schon seit der Antike.
-  - ✗ Die Sonne dreht sich jeden Tag um die Erde. – Das war das alte Weltbild, gegen das Kopernikus argumentierte.
-- Lösung: Die Sonne steht in der Mitte, die Erde kreist um sie.
-- Erklärung: Neu war die Rolle der Sonne.
+  - ✗ Er zeigte als Erster, dass die Erde rund wie eine Kugel ist und keine flache Scheibe. – Dass die Erde rund ist, wussten Gelehrte schon seit der Antike.
+  - ✗ Er hatte als erster Mensch überhaupt die Idee, dass die Erde um die Sonne kreist. – Schon Aristarch hatte in der Antike daran gedacht.
+  - ✓ Er rechnete genau durch, wie sich die Erde um die Sonne in der Mitte bewegt. – Die Idee war älter. Neu in Europa war die genaue Rechnung.
+- Lösung: Er rechnete genau durch, wie sich die Erde um die Sonne in der Mitte bewegt.
+- Erklärung: Kopernikus setzte die Sonne in die Mitte und rechnete das genau durch.
 - Link: [../?via=tutor#kopernikus-neu](../?via=tutor#kopernikus-neu)
 
 ### Aufgabe merkmale
 
-- Aufgabe: Was ist typisch für Kunst und Wissenschaft der Renaissance? Wähle alles, was stimmt.
+- Aufgabe: Was hatte die Arbeit von Leonardo und Kopernikus gemeinsam? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Genau beobachten und zeichnen – Leonardo studierte Körper und Pflanzen.
-  - ✓ Nachrechnen, statt nur Altes zu glauben – Kopernikus rechnete nach.
-  - ✓ Perspektive in Bildern – Das Bild wirkt wie ein Raum.
-  - ✗ Man vertraut nur den Büchern der Kirche und fragt nicht weiter. – Gerade das Weiterfragen war neu.
-- Lösung: Genau beobachten und zeichnen; Nachrechnen, statt nur Altes zu glauben; Perspektive in Bildern
-- Erklärung: Beobachten, Rechnen und Perspektive zeigen das neue Denken.
+  - ✗ Beide hielten alles Wissen aus der Antike für falsch und überholt. – Die Renaissance wollte das Wissen der Antike gerade neu beleben.
+  - ✓ Beide verließen sich nicht einfach auf das, was schon immer galt. – Neu war gerade, dass man weiterfragte und selbst prüfte.
+  - ✗ Beide wollten vor allem zeigen, dass die Kirche überall unrecht hat. – Darum ging es ihnen nicht. Sie wollten genau verstehen, wie etwas ist.
+  - ✓ Beide prüften selbst nach, durch Beobachten oder durch Rechnen. – Leonardo beobachtete genau, Kopernikus rechnete nach.
+- Lösung: Beide verließen sich nicht einfach auf das, was schon immer galt.; Beide prüften selbst nach, durch Beobachten oder durch Rechnen.
+- Erklärung: Beide trauten ihren eigenen Augen und ihrem eigenen Verstand. Das war das neue Denken.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
 ### Aufgabe weltbilder
 
-- Aufgabe: Ordne zu: Welches Weltbild oder welche Arbeitsweise passt?
+- Aufgabe: Ordne zu: Welche Erklärung passt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Weltbild im Mittelalter – Die Erde steht still in der Mitte.; Weltbild des Kopernikus – Die Sonne steht in der Mitte, die Erde kreist.; Arbeitsweise Leonardos – Genau beobachten und dann zeichnen
-- Erklärung: Kopernikus änderte die Mitte des Weltbilds, Leonardo stand für genaues Beobachten.
+- Lösung: Warum viele am alten Weltbild festhielten – Jeden Tag sieht es so aus, als wandere die Sonne um uns.; Wie Kopernikus zu seinem Weltbild kam – Er wollte den Himmel besser erklären und rechnete nach.; Wie Leonardo arbeitete – Er sah sich Dinge genau an und zeichnete sie dann.
+- Erklärung: Das alte Weltbild passte zu dem, was man jeden Tag sah. Kopernikus und Leonardo prüften genauer.
 - Link: [../?via=tutor#weltbilder](../?via=tutor#weltbilder)
 
 ### Aufgabe kopernikus-absicht
 
-- Aufgabe: Was verrät das Quellenkärtchen über die Absicht des Kopernikus im Vorwort?
+- Aufgabe: Warum erklärt Kopernikus im Vorwort, wie er auf seine Idee kam?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er erklärt, wie er auf seine Idee kam, damit Leser sie ernst nehmen. – Das Vorwort war für den Papst und Gelehrte bestimmt.
-  - ✗ Er hält seine Idee geheim, damit der Papst sie nicht erfährt. – Er ließ das Buch drucken und widmete es dem Papst.
-  - ✗ Er bittet den Papst, das Buch zu verbieten, weil es zu gefährlich ist. – Er widmete das Buch dem Papst.
-- Lösung: Er erklärt, wie er auf seine Idee kam, damit Leser sie ernst nehmen.
-- Erklärung: Ein Vorwort will Leser gewinnen. Das gehört zur Quellenfrage „Warum?“.
+  - ✓ Der Papst und die Gelehrten sollten seine ungewohnte Idee ernst nehmen. – Das Vorwort richtete sich an den Papst und an Gelehrte. Sie wollte er überzeugen.
+  - ✗ Spätere Menschen sollten erfahren, wie man damals über den Himmel dachte. – Er schrieb für Leser seiner Zeit, vor allem für den Papst und Gelehrte.
+  - ✗ Die Gelehrten sollten sehen, dass schon die Antike seine Idee bewiesen hatte. – In der Antike hatte Aristarch daran gedacht. Das Vorwort erklärt aber den Weg des Kopernikus.
+- Lösung: Der Papst und die Gelehrten sollten seine ungewohnte Idee ernst nehmen.
+- Erklärung: Ein Vorwort soll die Leser für das Buch gewinnen. Danach fragt im Quellenkärtchen die Zeile „Warum?“.
 - Link: [../?via=tutor#kopernikus-absicht](../?via=tutor#kopernikus-absicht)

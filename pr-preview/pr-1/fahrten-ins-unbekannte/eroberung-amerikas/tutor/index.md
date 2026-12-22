@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neue Welten: R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,27 +45,35 @@ Beschreiben, wie die Spanier die Reiche der Azteken und Inka eroberten und was d
 
 ### Zwei Reiche, ein Treffen
 
-Auf dieser Seite lernst du: Wie eroberten die Spanier die Reiche der Azteken und Inka, und was bedeutete das für die Menschen dort? Du baust auf den Entdeckungsfahrten auf: Nach Kolumbus kamen Eroberer.
+Nach Kolumbus kamen Eroberer. Du liest hier auch von Gewalt und Tod.
 
-Die Karte zeigt die beiden Reiche und was sich bis 1550 änderte. Wähle einen Zeitpunkt.
+Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle einen Zeitpunkt.
 
 Interaktiv: Karte von Mittel- und Südamerika mit drei Ständen. Um 1500 das Aztekenreich in Mexiko und das Inkareich in den Anden. 1519 bis 1533 die Wege von Cortés nach Tenochtitlan und von Pizarro nach Cajamarca. Um 1550 Neuspanien und das Vizekönigreich Peru.
 
 ### Wie konnten sie siegen?
 
-1519 landete **Hernán Cortés** mit rund 500 Soldaten bei Veracruz. Er zog nach **Tenochtitlan**, in die Hauptstadt der Azteken. Herrscher **Moctezuma** empfing ihn. Gegen die Azteken kämpften viele Völker als Verbündete der Spanier, die unter ihrer Herrschaft litten, zum Beispiel die Tlaxcalteken. Dazu kamen Pferde und Feuerwaffen der Spanier. Vor allem aber brachten die Spanier Krankheiten mit. Ab 1520 breiteten sich die Pocken aus und töteten viele Menschen. 1521 fiel Tenochtitlan.
+**Die Menschen in Amerika.** Lange vor den Europäern lebten in Amerika viele Völker. Azteken und Inka hatten große Reiche. **Tenochtitlan**, die Hauptstadt der Azteken, hatte einen riesigen Markt. Unterworfene Völker mussten den Azteken **Tribut** liefern, also Abgaben wie Lebensmittel und Stoffe.
 
-1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Auch das Inkareich wurde erobert.
+**Was die Spanier wollten.** Die Eroberer hofften auf Gold, Land und Ansehen. Der König wollte neue Länder und brauchte Gold für seine Kriege. Die Kirche wollte, dass die Menschen Christen werden. Diese Ziele erklären das Handeln der Spanier, aber sie entschuldigen es nicht.
+
+**Vom Empfang zum Krieg.** 1519 kam **Hernán Cortés** mit rund 500 Soldaten. Der Aztekenherrscher **Moctezuma** empfing ihn friedlich. Bald aber nahmen die Spanier ihn gefangen, weil sie über ihn das Reich beherrschen wollten. 1520 töteten sie bei einem Fest viele vornehme Azteken. Deshalb erhoben sich die Menschen in der Stadt und vertrieben die Spanier. Sie wollten ihr Leben, ihre Stadt und ihre Herrschaft verteidigen.
+
+**Die Verbündeten.** Die Spanier kehrten mit vielen Verbündeten zurück. Die Tlaxcalteken führten schon lange Krieg gegen die Azteken. Andere wollten keinen Tribut mehr liefern. Sie hofften, die Herrschaft der Azteken loszuwerden.
+
+**Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
+
+**Das Reich der Inka.** In den Anden suchten Spanier ebenfalls nach Gold. 1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Danach eroberten die Spanier das Inkareich.
 
 **Merke: Folgen für die Menschen in Amerika**
 
-Für die Menschen in Amerika hieß das: Viele starben an Krankheiten, Gewalt und Zwangsarbeit. Tempel wurden zerstört, die Spanier wollten, dass alle Christen werden. Gold und Silber gingen nach Europa. Der Mönch Bartolomé de las Casas kritisierte die Spanier schon 1542 scharf.
+Die Menschen in Amerika zahlten einen hohen Preis. Viele starben an Krankheiten, Gewalt und Zwangsarbeit, also an Arbeit, zu der man sie zwang. Die Spanier zerstörten Tempel, weil alle Christen werden sollten. Gold und Silber brachten sie nach Europa.
+
+Nicht alle Spanier fanden das richtig. Der Mönch Bartolomé de las Casas hatte die Gewalt selbst gesehen. Er wollte die Menschen schützen und kritisierte die Spanier deshalb schon 1542 scharf.
 
 ### Zwei Sichten
 
-Hier berichten zwei Seiten. Lies beide und vergleiche. Die zwei echten Zitate danach sind sinngemäß in eigenen Worten übertragen.
-
-**Inés** (Händlerstochter in Sevilla, erfunden): „Mein Onkel zog mit Cortés. Er schreibt von einer Stadt voller Gold. Ich möchte sie sehen.“
+Wie erlebten beide Seiten die Begegnung?
 
 **Citlali** (Marktfrau in Tenochtitlan, erfunden): „Fremde mit Pferden sind in der Stadt. Unser Herrscher hat sie empfangen. Niemand weiß, was sie wollen.“
 
@@ -71,27 +81,27 @@ Hier berichten zwei Seiten. Lies beide und vergleiche. Die zwei echten Zitate da
 >
 > – Hernán Cortés (echt), Zweiter Brief an Karl V., 1520
 
-Quellenkärtchen zu Cortés:
+Wer berichtet hier warum? Cortés:
 - Frage | Antwort
-- Was? | Ein Absatz aus einem Brief über die Stadt Tenochtitlan und ihren Markt
+- Was? | Brief über Tenochtitlan und ihren Markt
 - Wer? | Hernán Cortés, spanischer Eroberer
 - Wann? | 1520
 - Für wen? | Für Kaiser Karl V., den König von Spanien
-- Warum? | Er wollte dem König berichten und sein Vorgehen rechtfertigen.
-- Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)? | Tradition: Er schrieb es, damit der König es liest.
+- Warum? | Er wollte sein Vorgehen rechtfertigen.
+- Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)? | Überrest: ein Brief an den König
 
-> „Als die Spanier das Gold bekamen, freuten sie sich sehr. Sie griffen danach, als hätten sie Hunger auf Gold.“
->
-> – Nahuatl-sprachige Zeugen (echt), aufgeschrieben von Bernardino de Sahagún, Florentiner Codex, Buch 12, nach 1555
+**Nacherzählung nach dem Florentiner Codex, Buch 12.** Ein Codex ist ein altes, von Hand geschriebenes Buch. Dieser heißt so, weil er in Florenz in Italien liegt. Azteken erzählten darin auf Nahuatl, ihrer Sprache. Eine Stelle in unseren Worten:
 
-Quellenkärtchen zum Florentiner Codex:
+Als die Spanier das Gold bekamen, freuten sie sich sehr. Sie griffen danach, als hätten sie Hunger auf Gold.
+
+Wer berichtet hier warum? Florentiner Codex:
 - Frage | Antwort
-- Was? | Ein Bericht darüber, wie die Spanier Gold bekamen
-- Wer? | Azteken, die die Ereignisse erlebt hatten, und der spanische Mönch Bernardino de Sahagún, der sie aufschrieb
-- Wann? | Zwischen etwa 1555 und 1577, rund 35 Jahre nach den Ereignissen
-- Für wen? | Für die Spanier, die mehr über die Azteken wissen wollten
-- Warum? | Sahagún wollte die Kultur kennenlernen, um die Menschen zum christlichen Glauben zu führen.
-- Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)? | Tradition: erzählt und später aufgeschrieben
+- Was? | Bericht, wie die Spanier Gold bekamen
+- Wer? | Aztekische Zeugen und der spanische Mönch Sahagún
+- Wann? | Etwa 1555 bis 1577, Jahrzehnte später
+- Für wen? | Für Spanier
+- Warum? | Sahagún wollte die Kultur verstehen, um zu bekehren, also Menschen zu Christen zu machen.
+- Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)? | Tradition: Er sollte Späteren berichten.
 
 ### Übung
 
@@ -103,24 +113,26 @@ Quellenkärtchen zum Florentiner Codex:
 
 - Aufgabe `verlauf` (unten)
 
-- Aufgabe `allein` (unten)
-
 - Aufgabe `quellen-vergleich` (unten)
 
 ### Zurück zur Leitfrage
 
 **Leitfrage: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
 
+Jetzt urteilst du selbst. Suche zuerst Belege und wähle dann eine Antwort.
+
 - Aufgabe `urteil-nutzen` (unten)
 
 - Aufgabe `urteil-art2` (unten)
 
+- Aufgabe `lage-eroberung` (unten)
+
 ### Aufgabe stimmen
 
-- Aufgabe: Wer sagt oder schreibt das? Ordne zu.
+- Aufgabe: Von wem stammen diese Sätze? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Der Marktplatz ist doppelt so groß wie der von Salamanca.“ – Cortés (Spanier); „Die Fremden griffen nach dem Gold wie Hungrige.“ – Azteken im Florentiner Codex; „Niemand weiß, was die Fremden wollen.“ – Citlali (erfundene Marktfrau)
-- Erklärung: Cortés schrieb für den König, die Azteken erzählten ihre Sicht, Citlali ist erfunden und stützt sich auf solche Quellen.
+- Lösung: „Der Marktplatz ist doppelt so groß wie der von Salamanca.“ – Cortés in seinem Brief; Sie griffen danach, als hätten sie Hunger auf Gold. – Nacherzählung nach dem Codex; „Niemand weiß, was sie wollen.“ – Citlali, eine erfundene Frau
+- Erklärung: Cortés schrieb an den König, der Codex gibt die Sicht von Azteken wieder, Citlali ist erfunden.
 - Link: [../?via=tutor#stimmen](../?via=tutor#stimmen)
 
 ### Aufgabe cortes-warum
@@ -128,11 +140,11 @@ Quellenkärtchen zum Florentiner Codex:
 - Aufgabe: Warum schrieb Cortés so ausführlich an den König?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er wollte seine Eroberung berichten und rechtfertigen. – Der König sollte sein Vorgehen gutheißen.
-  - ✗ Er wollte dem König beweisen, dass die Azteken friedlich waren. – Er eroberte ihr Reich und wollte das begründen.
-  - ✗ Er wollte weitere Soldaten aus Spanien anfordern. – Davon handelt der Absatz nicht. Er beschreibt die Stadt und ihren Reichtum.
-- Lösung: Er wollte seine Eroberung berichten und rechtfertigen.
-- Erklärung: Wer schreibt, will oft etwas erreichen. Das gehört zur Quellenfrage „Warum?“.
+  - ✗ Er wollte den König warnen, damit Spanien die Stadt künftig in Ruhe lässt. – Cortés wollte die Stadt erobern, nicht schützen.
+  - ✗ Er wollte späteren Lesern in einer Chronik von seinem Leben erzählen. – Es ist ein Brief an den König, keine Chronik für Spätere.
+  - ✓ Er wollte über seine Eroberung berichten und sein Vorgehen rechtfertigen. – Der König sollte sein Vorgehen gutheißen.
+- Lösung: Er wollte über seine Eroberung berichten und sein Vorgehen rechtfertigen.
+- Erklärung: Wer schreibt, will oft etwas erreichen. Deshalb fragt man bei jeder Quelle „Warum?“.
 - Link: [../?via=tutor#cortes-warum](../?via=tutor#cortes-warum)
 
 ### Aufgabe siegursachen
@@ -140,11 +152,12 @@ Quellenkärtchen zum Florentiner Codex:
 - Aufgabe: Warum konnten rund 500 Spanier das Aztekenreich erobern? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Andere Völker kämpften gegen die Azteken mit. – Zum Beispiel die Tlaxcalteken.
-  - ✓ Krankheiten wie die Pocken töteten viele Menschen. – Die Menschen in Amerika waren gegen sie nicht geschützt.
-  - ✓ Pferde und Feuerwaffen halfen. – Aber allein hätten 500 Soldaten es nicht geschafft.
-  - ✗ Die Spanier hatten viel mehr Soldaten. – Sie waren nur rund 500.
-- Lösung: Andere Völker kämpften gegen die Azteken mit.; Krankheiten wie die Pocken töteten viele Menschen.; Pferde und Feuerwaffen halfen.
+  - ✓ Andere Völker kämpften gemeinsam mit den Spaniern. – Zum Beispiel die Tlaxcalteken.
+  - ✗ Die Azteken gaben ihre Stadt ohne Gegenwehr auf. – Sie wehrten sich und vertrieben die Spanier sogar einmal.
+  - ✓ Eine für sie neue Krankheit tötete sehr viele Menschen. – Gegen die Pocken hatten sie keine Abwehr.
+  - ✗ Der König schickte ein riesiges Heer aus Spanien nach. – Es waren nur wenige Spanier. Die meisten Kämpfer waren Verbündete.
+  - ✓ Die Spanier setzten Pferde und Feuerwaffen im Kampf ein. – Allein hätte das aber nicht gereicht.
+- Lösung: Andere Völker kämpften gemeinsam mit den Spaniern.; Eine für sie neue Krankheit tötete sehr viele Menschen.; Die Spanier setzten Pferde und Feuerwaffen im Kampf ein.
 - Erklärung: Verbündete, Krankheiten und Waffen zusammen erklären den Sieg.
 - Link: [../?via=tutor#siegursachen](../?via=tutor#siegursachen)
 
@@ -156,35 +169,28 @@ Quellenkärtchen zum Florentiner Codex:
 - Erklärung: Cortés landete 1519, die Pocken kamen 1520, Tenochtitlan fiel 1521, Pizarro handelte 1532.
 - Link: [../?via=tutor#verlauf](../?via=tutor#verlauf)
 
-### Aufgabe allein
-
-- Aufgabe: Die Spanier eroberten das Aztekenreich ganz allein.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Ohne Verbündete und Krankheiten wäre es kaum gelungen.
-- Link: [../?via=tutor#allein](../?via=tutor#allein)
-
 ### Aufgabe quellen-vergleich
 
-- Aufgabe: Beide Quellen sprechen über die Spanier in Tenochtitlan. Was unterscheidet sie, wie die Kärtchen zeigen?
+- Aufgabe: Beide Quellen stammen aus der Zeit der Eroberung. Was unterscheidet sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Cortés schrieb sofort für den König, der Codex entstand Jahrzehnte später. – Beide Quellen haben ihre Grenzen: Absicht und zeitlicher Abstand.
-  - ✗ Cortés' Brief ist eine spätere Darstellung, der Codex eine Quelle aus der Zeit. – Beide stammen aus der Zeit und sind Quellen.
-  - ✗ Beide stammen von Azteken und zeigen darum dieselbe Sicht der Dinge. – Cortés war Spanier. Die Sichten unterscheiden sich.
-- Lösung: Cortés schrieb sofort für den König, der Codex entstand Jahrzehnte später.
+  - ✓ Cortés schrieb sofort an den König, der Codex entstand Jahrzehnte später. – Beide haben Grenzen: Absicht und zeitlicher Abstand.
+  - ✗ Cortés schrieb erst Jahrzehnte später, die Azteken berichteten sofort. – Es ist umgekehrt: Der Brief stammt von 1520.
+  - ✗ Cortés berichtet nur Wahres, der Codex enthält vor allem Erfundenes. – Jede Quelle hat eine Sicht. Man muss beide prüfen.
+- Lösung: Cortés schrieb sofort an den König, der Codex entstand Jahrzehnte später.
 - Erklärung: Quellen vergleichen heißt: Wer schrieb wann für wen, und was fehlt?
 - Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 
 ### Aufgabe urteil-nutzen
 
-- Aufgabe: Was belegt, wer Nutzen hatte? Wähle alles, was stimmt.
+- Aufgabe: Was belegt, wer Nutzen hatte und wer den Preis zahlte? Wähle alles, was passt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gold und Silber gingen vor allem nach Spanien. – Die Herrscher in Europa wurden reicher.
-  - ✓ Viele Menschen in Amerika starben an Krankheiten und Zwangsarbeit. – Sie zahlten den Preis.
-  - ✗ Pferde und Waffen aus Europa halfen den Azteken und Inka. – Sie halfen den Spaniern, nicht den Eroberten.
-- Lösung: Gold und Silber gingen vor allem nach Spanien.; Viele Menschen in Amerika starben an Krankheiten und Zwangsarbeit.
+  - ✓ Gold und Silber aus Amerika gingen nach Europa. – Daran verdienten die Herrscher in Europa.
+  - ✗ Die Verbündeten erhielten am Ende das Reich der Azteken. – Die Spanier übernahmen die Herrschaft.
+  - ✓ Viele Menschen in Amerika starben durch Zwangsarbeit. – Sie zahlten den Preis.
+  - ✗ Cortés beschreibt den riesigen Markt von Tenochtitlan. – Das zeigt den Reichtum der Stadt, aber nicht, wer Nutzen hatte.
+- Lösung: Gold und Silber aus Amerika gingen nach Europa.; Viele Menschen in Amerika starben durch Zwangsarbeit.
 - Erklärung: Der Nutzen lag vor allem in Europa, den Preis zahlten die Menschen in Amerika.
 - Link: [../?via=tutor#urteil-nutzen](../?via=tutor#urteil-nutzen)
 
@@ -193,9 +199,22 @@ Quellenkärtchen zum Florentiner Codex:
 - Aufgabe: Welche Antwort auf die Leitfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vor allem Herrscher und Kaufleute in Europa gewannen, und Menschen in Amerika zahlten den Preis. – Das stützt sich auf Quellen beider Seiten.
-  - ✗ Alle Beteiligten gewannen ähnlich viel, auch die Azteken und Inka. – Die Quellen zeigen, dass die Eroberten litten.
-  - ✗ Nutzen hatten vor allem die Menschen in Amerika, weil Europäer ihnen neue Tiere brachten. – Europäische Herrscher gewannen Reichtum, die Menschen in Amerika verloren viel.
-- Lösung: Vor allem Herrscher und Kaufleute in Europa gewannen, und Menschen in Amerika zahlten den Preis.
+  - ✗ Vor allem die verbündeten Völker gewannen, und die Spanier zahlten den Preis. – Am Ende herrschten die Spanier, auch über die Verbündeten.
+  - ✓ Vor allem Herrscher in Europa gewannen, und Menschen in Amerika zahlten den Preis. – Gold und Silber gingen nach Europa, viele Menschen in Amerika starben.
+  - ✗ Beide Seiten gewannen durch neue Waren, und den Preis zahlte am Ende niemand. – Tod und Zwangsarbeit zeigen, dass Menschen in Amerika den Preis zahlten.
+- Lösung: Vor allem Herrscher in Europa gewannen, und Menschen in Amerika zahlten den Preis.
 - Erklärung: Eine gute Antwort vergleicht die Sichten.
 - Link: [../?via=tutor#urteil-art2](../?via=tutor#urteil-art2)
+
+### Aufgabe lage-eroberung
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage war, als die Spanier ins Aztekenreich kamen, und was die Spanier und ihre Verbündeten dazu brachte, gegen die Azteken zu kämpfen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich beschreibe die Lage, also das große Reich der Azteken, den Tribut und die Feinde der Azteken. Quelle: [/fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung](../../../fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung)
+  - P2 (Inhalt) Ich nenne, was die Spanier wollten, zum Beispiel Gold, Land, Ansehen oder neue Christen. Quelle: [/fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung](../../../fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung)
+  - P3 (Inhalt) Ich erkläre, warum Völker wie die Tlaxcalteken mit den Spaniern kämpften. Quelle: [/fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung](../../../fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung)
+  - P4 (Form) Ich verbinde meine Sätze mit Wörtern wie „weil“ oder „deshalb“.
+- Musterantwort: Die Azteken beherrschten ein großes Reich. Unterworfene Völker mussten ihnen Tribut liefern. Die Tlaxcalteken führten schon lange Krieg gegen sie. Die Spanier wollten Gold, Land und Ansehen. Ihr König wollte neue Länder und Gold, und die Kirche wollte neue Christen. Deshalb kämpften die Spanier gegen die Azteken. Ihre Verbündeten kämpften mit, weil sie die Herrschaft der Azteken loswerden wollten.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-eroberung](../?via=tutor#lage-eroberung)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “New worlds: Renaissan
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,7 +47,9 @@ Explain what the Renaissance and humanism were and how the view of humans change
 
 **Key question of this chapter: What was new about thinking around 1500, and why could it spread so fast?**
 
-On this page you learn: What were the Renaissance and humanism, and how did the view of humans change? You build on what you know about antiquity and about faith in the Middle Ages.
+On this page you learn: What were the Renaissance and humanism, and how did the view of humans change with them? For this you need what you know about antiquity and about faith in the Middle Ages.
+
+When was the Renaissance? The timeline shows it.
 
 Interactive: Timeline: the Renaissance from 1350 to 1550. Marked: 1455 Gutenberg prints the Bible, 1486 Pico writes his speech.
 
@@ -53,13 +57,17 @@ Interactive: Timeline: the Renaissance from 1350 to 1550. Marked: 1455 Gutenberg
 
 **Remember: Remember: perspective**
 
-With perspective, lines run to one point, the vanishing point. Things get smaller towards the back. In the Middle Ages people often painted a gold background and made important things bigger.
+With perspective, lines run to one point, the vanishing point. Things that are further back are painted smaller. So a flat picture looks like a room. In the Middle Ages people often painted differently: with a gold background and important things big.
 
 ### What is new?
 
-Around 1350 the **Renaissance** begins in Italy. The word means "rebirth": People wanted to bring the art and knowledge of antiquity back to life. Rich merchants and bankers in cities such as Florence, for example the Medici family, paid artists and scholars.
+**The Renaissance** begins in Italy around 1350. The word means "rebirth" because people wanted to bring the art and knowledge of antiquity back to life.
 
-Scholars, the **humanists**, read ancient texts in the original and asked: What can humans do? They wanted education for many and believed in human dignity. This is called **humanism**. Most humanists stayed believers. But humans stood more at the centre than in the Middle Ages.
+**The money** for this came from cities such as Florence, which had become rich through trade. Rich merchants and bankers, for example the Medici family, paid artists and scholars. In this way they could also show everyone how rich and educated they were. The artists and scholars needed this money to be able to work.
+
+**The humanists** were scholars who read ancient texts in the original language. There they looked for role models and asked: What can humans do? They believed in human dignity: every human is valuable and deserves respect. So they wanted many people to get an education. This way of thinking is called **humanism**.
+
+**Faith** still mattered to most humanists. But humans now stood more at the centre than in the Middle Ages.
 
 - **Renaissance**: The time from about 1350 when people in Italy brought the art and knowledge of antiquity back to life. The word means "rebirth".
 
@@ -69,7 +77,7 @@ Scholars, the **humanists**, read ancient texts in the original and asked: What 
 
 ### Reading a source
 
-A humanist wrote a famous speech in 1486. In it God speaks to the first human. The quotation is one sentence from the speech.
+How did a humanist see humans? A famous speech from 1486 shows it. In it God speaks to the first human. The quotation comes from this speech.
 
 Picture: A woodcut in profile: a young man with a cap and long curly hair holds a book. His name is written above in Latin. Caption: Giovanni Pico della Mirandola (1463 to 1494), woodcut by Tobias Stimmer, 1589. The picture was made nearly a hundred years after Pico's death.
 
@@ -77,14 +85,16 @@ Picture: A woodcut in profile: a young man with a cap and long curly hair holds 
 >
 > – Giovanni Pico della Mirandola, Oration on the Dignity of Man, 1486
 
-Source card for Pico's sentence:
+Who spoke here, for whom and why? The source card answers these questions. Remnant: made for people of that time (letter, bill). Tradition: meant to tell later people (chronicle, life story).
+
+Source card for Pico's quotation:
 - Question | Answer
-- What? | A sentence from a speech in which God speaks to the first human
+- What? | A passage from a speech in which God speaks to the first human
 - Who? | Giovanni Pico della Mirandola, Italian scholar and humanist
 - When? | 1486
 - For whom? | For learned men who were meant to debate it
 - Why? | He wanted to show that humans have dignity and can choose freely.
-- Remnant (not made for later) or tradition (made for later readers)? | Tradition: He wrote the text so that others would read it.
+- Remnant or tradition? | Remnant: The speech was meant for scholars of that time.
 
 - Exercise `pico-sinn` (below)
 
@@ -98,14 +108,14 @@ Source card for Pico's sentence:
 
 ### Exercise bild-unterschied
 
-- Task: Compare picture A (gold as a background) with picture B (vault like a real space). What did the painter of picture B want to achieve with the vault?
+- Task: In picture B the painter painted a vault, that is, a curved ceiling. What did he want to achieve with it? Compare with picture A.
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Show the space as the eye really sees it, with lines that run into depth – That is perspective: things get smaller towards the back and lines run to one point.
-  - ✗ Make the holy figures bigger than all the others, as in the Middle Ages – Painters did this in the Middle Ages. Size showed how important someone was.
-  - ✗ Turn the eye away from this world to a golden heaven – Gold as a background was medieval. Here the space is painted.
-- Solution: Show the space as the eye really sees it, with lines that run into depth
-- Explanation: Perspective shows the world as we see it. That fits the new view of humans.
+  - ✗ He wanted the vault to show that the holy figures are more important than all other people. – In the Middle Ages importance was shown by size. The vault, however, creates a space.
+  - ✓ He wanted to show the space the way a person would see it with their own eyes. – That is perspective: lines run to one point. So the picture looks deep like a room.
+  - ✗ He wanted to copy a building from antiquity exactly so that it would not be forgotten. – The Renaissance admired antiquity. But here the painter is concerned with depth in the picture.
+- Solution: He wanted to show the space the way a person would see it with their own eyes.
+- Explanation: In the Renaissance humans stood more at the centre. So artists painted space the way a human sees it.
 - Link: [../?via=tutor#bild-unterschied](../?via=tutor#bild-unterschied)
 
 ### Exercise wo-begann
@@ -113,54 +123,55 @@ Source card for Pico's sentence:
 - Task: Why did the Renaissance begin in cities such as Florence?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ There rich merchants and bankers could pay artists and scholars. – Money and trade made art and education possible.
-  - ✗ Most peasants lived there, and they wanted something new. – The innovators were scholars and artists, paid by merchants.
-  - ✗ There the pope had banned old art, so artists looked for something new. – On the contrary: People admired the art of antiquity.
-- Solution: There rich merchants and bankers could pay artists and scholars.
-- Explanation: Trade made the cities rich, and the money paid for the Renaissance.
+  - ✗ The bishops of the church had given all artists there new rules for their pictures. – The new ideas came from scholars and artists, not from bishops' rules.
+  - ✗ The humanists there were so rich themselves that they needed no money for their work. – Artists and scholars needed money. They got it from rich merchants.
+  - ✓ Rich merchants and bankers there could pay artists and scholars for their work. – Artists and scholars needed money to work. Merchants gave it to them.
+- Solution: Rich merchants and bankers there could pay artists and scholars for their work.
+- Explanation: Trade made cities such as Florence rich. This money paid artists and scholars.
 - Link: [../?via=tutor#wo-begann](../?via=tutor#wo-begann)
 
 ### Exercise pico-sinn
 
-- Task: What does Pico say about humans in this sentence?
+- Task: What follows from Pico's quotation for a person's life?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Humans are free and can decide for themselves what they make of themselves. – The sentence takes away any fixed place from humans. They choose for themselves.
-  - ✗ Humans must take the place that God assigns to them from birth. – That is how people thought in the Middle Ages. Pico says: no fixed place.
-  - ✗ Humans may choose for themselves, but only as scholars or as priests. – The sentence says nothing of that. It speaks of humans in general.
-- Solution: Humans are free and can decide for themselves what they make of themselves.
-- Explanation: The sentence shows the new view of humans: free and able to develop.
+  - ✓ People can decide for themselves what to learn and what kind of person to become. – In the quotation humans have no fixed place. So they choose for themselves.
+  - ✗ People received dignity from God and should therefore stay in their fixed place. – That is how people thought in the Middle Ages. Pico says instead: Humans have no fixed place.
+  - ✗ People should live exactly like those of antiquity because they are the best model. – Antiquity was a model for many. But the quotation says: You shall decide for yourself.
+- Solution: People can decide for themselves what to learn and what kind of person to become.
+- Explanation: The quotation shows the new view of humans: They are free and can make something of themselves.
 - Link: [../?via=tutor#pico-sinn](../?via=tutor#pico-sinn)
 
 ### Exercise begriffe
 
-- Task: Match each term with its meaning.
+- Task: Match each term with the fitting statement.
 - Answer format: match each item on the left with one on the right
-- Solution: Renaissance – Reviving of the art and knowledge of antiquity; Humanism – Humans and their education stand at the centre.; Medici – Rich family in Florence that paid artists; Perspective – A way to show depth in a picture
-- Explanation: The Renaissance is the time, humanism the way of thinking. The Medici gave money, perspective is a tool of painters.
+- Solution: Renaissance – What was thought and made in antiquity should live again.; Humanism – Because every human has dignity, they should be able to get an education.; Medici – Money from trade makes the work of artists possible.; Perspective – Lines run to one point, and so depth appears.
+- Explanation: The Renaissance is a time, humanism a way of thinking in this time. The Medici gave money for art. With perspective painters showed depth.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Exercise renaissance-merkmale
 
-- Task: How do you recognise the Renaissance? Choose everything that is right.
+- Task: What was new in the Renaissance? Choose everything that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Ancient writings are read and admired. – That is the core: rediscovering antiquity.
-  - ✓ Painters show depth with perspective. – This was a new technique.
-  - ✓ Rich merchants pay artists. – For example the Medici in Florence.
-  - ✗ Painters show saints on a golden ground without space. – That is the painting of the Middle Ages.
-- Solution: Ancient writings are read and admired.; Painters show depth with perspective.; Rich merchants pay artists.
-- Explanation: Antiquity, perspective and merchants' money belong together.
+  - ✗ Scholars give up their faith and read nothing but ancient texts. – Most humanists stayed Christians even though they asked new questions.
+  - ✓ Scholars look in ancient texts for models for their own time. – That is the most important thing about the Renaissance: People rediscover antiquity.
+  - ✓ Painters show spaces the way a human eye sees them. – For this they used perspective.
+  - ✗ Painters paint important people bigger to show their dignity. – This is how people often painted in the Middle Ages.
+  - ✓ Merchants pay for art and so also show their wealth. – The Medici in Florence did this, for example.
+- Solution: Scholars look in ancient texts for models for their own time.; Painters show spaces the way a human eye sees them.; Merchants pay for art and so also show their wealth.
+- Explanation: New were the view of antiquity and of humans. Merchants paid the artists who showed this view in pictures.
 - Link: [../?via=tutor#renaissance-merkmale](../?via=tutor#renaissance-merkmale)
 
 ### Exercise nur-kunst
 
-- Task: What is true of the humanists?
+- Task: Why was education so important to the humanists?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They mostly stayed believers but put humans and their education more at the centre. – Humanism does not mean turning away from faith.
-  - ✗ They turned away from faith and rejected the church altogether. – Most humanists stayed Christians.
-  - ✗ They dealt only with art and not with knowledge and languages. – They read ancient texts and promoted education.
-- Solution: They mostly stayed believers but put humans and their education more at the centre.
-- Explanation: Humanists asked about humans without giving up faith.
+  - ✗ They wanted people to give up their faith in God bit by bit through education. – Most humanists remained believers. They did not want to abolish faith.
+  - ✓ They believed that every human has dignity and can make something of themselves by learning. – Because they believed humans capable of much, humans should educate themselves.
+  - ✗ They wanted mainly priests to read the ancient texts and explain them to everyone else. – The humanists wanted education for many, not just for priests.
+- Solution: They believed that every human has dignity and can make something of themselves by learning.
+- Explanation: The humanists asked new questions about humans. Still, most did not give up their faith.
 - Link: [../?via=tutor#nur-kunst](../?via=tutor#nur-kunst)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “New worlds: Renaissan
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,31 +47,45 @@ Why Europeans such as Columbus set out on voyages and what helped them.
 
 **Key question of this chapter: Who gained from the voyages into the unknown, and who paid the price?**
 
-On this page you learn: Why did Europeans sail across the oceans around 1500, and what helped them? The idea of humans at the centre from the first chapter is part of it: People wanted to explore the world and make use of it.
+Here you learn why Europeans sailed across the oceans around 1500 and what helped them.
+
+When did the great voyages take place? The timeline shows it.
 
 Interactive: Timeline: the voyages of discovery from 1480 to 1540. Marked: 1492 Columbus reaches America, 1498 da Gama reaches India, 1519 Magellan's fleet sets out.
 
-The map shows what Europeans knew of the world before 1492 and how that changed with three voyages. Choose a point in time. What is new has a thick border. The routes are narrow bands, drawn only roughly.
+Which parts of the world did Europeans get to know through three great voyages? The map shows it.
+
+Choose a point in time. What is new has a thick border. The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
 
 Interactive: World map with four stages. Before 1492 Europeans know Europe, Africa and Asia. In 1492 Columbus sails west from Spain and lands in the Bahamas. From 1497 to 1499 da Gama sails from Lisbon round the Cape of Good Hope to Calicut in India. From 1519 to 1522 Magellan's fleet sails round the Earth.
 
 ### Why did they set out?
 
-Europeans wanted **spices** such as pepper. They also wanted silk and gold from Asia. Goods were expensive on the land route, because many middlemen took a share. Portugal and Spain therefore looked for a **sea route** to India. There were also curiosity, the wish to spread the Christian faith and the power of kings.
+**The merchants: goods from Asia.** Europeans wanted **spices** such as pepper, and also silk and gold from Asia. On the land route the goods were expensive because many middlemen took a share: traders who buy goods and sell them on at a higher price. Whoever fetched them directly could therefore earn a lot of money.
+
+**The kings: money and power.** The kings of Portugal and Spain wanted to become richer and more powerful. So they had people look for a **sea route** to Asia.
+
+  **Who paid?** Queen Isabella and King Ferdinand of Spain helped Columbus because they wanted a short route to Asia. Portugal's king sent da Gama in order to trade in spices himself. Magellan sailed for the king of Spain. He was to find a way west to the Spice Islands, because Portugal controlled the route round Africa.
+
+  **The church: new Christians.** Faith drove the Europeans too. The church and the kings wanted to spread Christianity because they were convinced that only Christians come to God after death.
+
+**The sailors: fame and curiosity.** Sailors such as Columbus wanted to find new things. They also hoped for fame and riches. But a fleet was expensive, so they asked kings for money.
 
 - **Spices**: Dried parts of plants such as pepper or cinnamon that flavour food and were very expensive in medieval Europe.
 
 - **Sea route**: A way over the sea from one place to another.
 
+How did Europeans picture the world, and how did this change after 1492? The two world maps show it.
+
 Picture: A round medieval map of the world on parchment with many small pictures. East is at the top, Jerusalem about in the middle. There are only Europe, Asia and Africa. Caption: The Hereford map of the world, about 1300. The view of the world: three continents around Jerusalem, east at the top. The Americas are missing.
 
-Picture: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America. Caption: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the view of the world grew after 1492.
+Picture: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America. Caption: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the map of the world grew after 1492.
 
-Voyages across the open sea were only possible with new technology. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can sail against the wind. Sea charts and the **astrolabe** help to find a position at sea.
+**The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea.
 
-**Remember: Remember**
+**Remember: A common mistake**
 
-Columbus did not want to prove that the Earth is round. Educated people had known that for a long time. He wanted to reach India by sailing west. He thought the Earth was smaller than it is and came upon the Americas, where people already lived. Until his death he believed he had been in India.
+Columbus did not want to prove that the Earth is round, because educated people had long known that. He wanted to sail west and reach India that way. Because he thought the Earth was smaller than it is, he took the new land for India. In fact he was in the Americas, where people had been living for a long time. Until his death he believed he had been in India.
 
 ### Practice
 
@@ -90,11 +106,11 @@ Columbus did not want to prove that the Earth is round. Educated people had know
 - Task: Why did Portugal and Spain look for a sea route to India?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The land route was expensive because many middlemen took a share. – A sea route of their own cut out the middlemen.
-  - ✗ The land route was closed because the church banned trade with Asia. – The church did not ban the trade. It was just expensive.
-  - ✗ Europe had become too small, and people looked for land for settlers. – It was about trade, faith and power, not land for settlers.
-- Solution: The land route was expensive because many middlemen took a share.
-- Explanation: Spices and silk were expensive on the land route.
+  - ✗ The goods went bad on the land route because the journey took far too long. – Spices were dried. The problem was the high price.
+  - ✓ The land route was expensive because many middlemen took a share of the goods. – A sea route of their own cut out the middlemen.
+  - ✗ Europe had become too crowded, and the kings sought land for settlers in India. – It was about trade, faith and power, not land for settlers.
+- Solution: The land route was expensive because many middlemen took a share of the goods.
+- Explanation: Spices and silk were expensive on the land route, so people looked for their own way over the sea.
 - Link: [../?via=tutor#warum-seeweg](../?via=tutor#warum-seeweg)
 
 ### Exercise hilfen
@@ -103,7 +119,7 @@ Columbus did not want to prove that the Earth is round. Educated people had know
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The compass – It shows north even when you can see neither land nor stars.
-  - ✓ The caravel – The ship is fast and can sail against the wind.
+  - ✓ The caravel – The ship is fast and can zigzag forward even against the wind.
   - ✓ The astrolabe – It measures the height of the sun or of stars. That is how you find your position.
   - ✗ The telescope – The telescope was invented only around 1608, long after the first voyages.
 - Solution: The compass; The caravel; The astrolabe
@@ -141,6 +157,6 @@ Columbus did not want to prove that the Earth is round. Educated people had know
 - Solution: 1
 - Explanation: Only one ship, the Victoria, came back. The voyage was very dangerous.
 - Typical mistakes and what the app says:
-  - 4: Then almost the whole fleet would have come home. Read the sentence under the map again.
+  - 4: Then almost the whole fleet would have come home. Choose the stage “Magellan” on the map and read the sentence there.
   - 5: Then no ship would have been lost. Think how dangerous the voyage was.
 - Link: [../?via=tutor#schiffe](../?via=tutor#schiffe)

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neue Welten: R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,17 +45,19 @@ Erklären, wie Gutenbergs Buchdruck die Verbreitung von Wissen und Meinungen ver
 
 ### Wie entsteht eine Druckseite?
 
-Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der ersten Seite auf: Menschen wollten wissen und lesen.
+Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der Seite „Renaissance und Humanismus“ auf: Die Humanisten wollten, dass viele Menschen sich bilden. Dafür brauchte man Bücher.
 
-Ammans Holzschnitt zeigt eine Druckerei. Der Druck hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall, setzt sie zu Zeilen zusammen, färbt sie mit Farbe ein, drückt in der Presse ein Blatt Papier darauf und hat dann das bedruckte Blatt.
+Wie entsteht eine gedruckte Seite? Ammans Holzschnitt zeigt eine Druckerei. Das Drucken hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall. Man setzt sie zu Zeilen zusammen. Man streicht Farbe darauf. Man drückt in der Presse ein Blatt Papier darauf. Dann ist das Blatt bedruckt.
 
-Bild: Ein Holzschnitt einer Druckerwerkstatt. Links setzt ein Mann Buchstaben in Zeilen, rechts färbt einer den Satz ein, ein anderer bedient die Presse. Bildunterschrift: Holzschnitt von Jost Amman, 1568: Eine Druckerei. Hier arbeiten Setzer, Drucker und Presse zusammen. Das Bild ist eine Darstellung aus späterer Zeit, nicht aus Gutenbergs Werkstatt.
+Bild: Ein Holzschnitt einer Druckerwerkstatt. Links setzt ein Mann Buchstaben in Zeilen, rechts färbt einer den Satz ein, ein anderer bedient die Presse. Bildunterschrift: Holzschnitt von Jost Amman, 1568: Eine Druckerei. Der Setzer setzt die Buchstaben, andere färben sie ein und bedienen die Presse. Das Bild entstand später und zeigt nicht Gutenbergs Werkstatt.
 
 ### Was änderte sich?
 
-Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Die zusammengesetzte Seite heißt **Satz**. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
+**Vor 1450** schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate. Deshalb waren Bücher teuer, und nur wenige Menschen besaßen welche.
 
-Danach gab es bald in vielen Städten Druckereien. Bücher und Flugblätter wurden billiger. Mehr Menschen konnten lesen. Wissen und Meinungen verbreiteten sich schneller als je zuvor.
+**Um 1450** entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Er wollte viele Bücher schneller herstellen und verkaufen. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Man setzte die Lettern zu einer Seite zusammen, dem **Satz**. Danach konnte man sie für neue Seiten wieder verwenden. Gutenbergs berühmte Bibel entstand um 1455.
+
+**Danach** entstanden bald in vielen Städten Druckereien, weil man mit Büchern und Flugblättern Geld verdienen konnte. Gedrucktes war billiger als Abgeschriebenes. Deshalb konnten sich mehr Menschen etwas zu lesen leisten, und mehr Menschen lernten lesen. So verbreiteten sich Wissen und Meinungen schneller als je zuvor.
 
 Bild: Eine aufgeschlagene alte Bibel in einer Vitrine, zwei Spalten dichter schwarzer Schrift auf jeder Seite. Bildunterschrift: Die Gutenberg-Bibel, gedruckt um 1455, hier ein Exemplar in New York. Jede Seite hat zwei Spalten.
 
@@ -63,7 +67,7 @@ Bild: Eine aufgeschlagene alte Bibel in einer Vitrine, zwei Spalten dichter schw
 
 **Merke: Merke**
 
-Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. In Europa neu waren die beweglichen Metall-Lettern. In Korea druckte man schon früher damit. Mit den Lettern konnte man schnell viele verschiedene Seiten setzen.
+Gutenberg hat das Drucken nicht erfunden, denn den Holzdruck, das Drucken mit geschnitzten Holzplatten, gab es schon. In Europa neu waren seine beweglichen Lettern aus Metall. In Korea druckte man schon früher damit. Mit solchen Lettern konnte man schnell viele verschiedene Seiten setzen.
 
 ### Übung
 
@@ -75,23 +79,21 @@ Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. In Europa neu 
 
 - Aufgabe `druck-folge-wissen` (unten)
 
-- Aufgabe `gutenberg-neu` (unten)
-
 ### Und heute? Buchdruck und Internet
 
-Der Buchdruck verbreitete Wissen schnell. Heute tut das Internet. Vergleiche beide.
+Der Buchdruck verbreitete Wissen schnell, und heute tut das auch das Internet. Worin unterscheiden sich die beiden? Darauf antwortet die Tabelle.
 
 Buchdruck um 1500 und Internet heute:
 - Frage | Buchdruck um 1500 | Internet heute
 - Wie schnell kommt etwas an? | Tage und Wochen | Sekunden
 - Wer kann veröffentlichen? | Wer eine Druckerei hat oder bezahlt | Fast jeder mit einem Gerät
-- Wissen wir, wer es schrieb? | Meist ja, die Drucker nannten sich oft. | Oft nicht. Man muss prüfen.
+- Erfährt man, woher es kommt? | Meist ja: Die Drucker nannten sich oft. | Oft nicht. Man muss nachprüfen.
 
 - Aufgabe `internet-vergleich` (unten)
 
 ### Zurück zur Leitfrage
 
-**Leitfrage: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?** Du hast jetzt Belege.
+**Leitfrage: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?** Du hast auf drei Seiten Belege dafür gesammelt.
 
 - Aufgabe `urteil-belege` (unten)
 
@@ -99,30 +101,30 @@ Buchdruck um 1500 und Internet heute:
 
 ### Aufgabe druckschritte
 
-- Aufgabe: Bringe die Schritte des Buchdrucks in die richtige Reihenfolge, den ersten zuerst.
+- Aufgabe: Wie führte Gutenbergs Technik dazu, dass mehr Menschen lasen? Bringe die Kette in die richtige Reihenfolge, die Ursache zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Man gießt Buchstaben aus Metall., 2. Man setzt die Buchstaben zu Zeilen zusammen., 3. Man färbt die Buchstaben mit Farbe ein., 4. Man drückt ein Blatt Papier in der Presse auf die Buchstaben.
-- Erklärung: Erst braucht man die Lettern, dann den Satz, dann Farbe und Presse. Zuletzt entsteht das bedruckte Blatt.
+- Lösung: 1. Seiten werden aus Lettern gesetzt, die man wieder verwenden kann., 2. Viele gleiche Seiten lassen sich rasch hintereinander drucken., 3. Ein gedrucktes Buch kostet weniger als ein abgeschriebenes., 4. Mehr Menschen können sich etwas zu lesen leisten.
+- Erklärung: Weil die Lettern wieder verwendbar sind, druckt man schnell. Deshalb wird Gedrucktes billiger, und mehr Menschen können es kaufen.
 - Link: [../?via=tutor#druckschritte](../?via=tutor#druckschritte)
 
 ### Aufgabe neu-bei-gutenberg
 
-- Aufgabe: Was war bei Gutenberg wirklich neu?
+- Aufgabe: Was ging mit Gutenbergs Lettern, was mit dem Holzdruck so nicht ging?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bewegliche Buchstaben aus Metall – Damit konnte man schnell neue Seiten setzen.
-  - ✗ Das Drucken mit Holztafeln – Holzdruck gab es schon vorher.
-  - ✗ Das Schreiben auf Papier – Papier kannte man schon.
-- Lösung: Bewegliche Buchstaben aus Metall
-- Erklärung: Die beweglichen Metall-Lettern waren die Neuerung.
+  - ✗ Man konnte von ein und derselben Seite viele gleiche Blätter herstellen. – Das ging auch mit dem Holzdruck.
+  - ✓ Man konnte dieselben Buchstaben für immer neue Seiten zusammensetzen. – Die Lettern ließen sich neu zusammensetzen. So entstanden schnell neue Seiten.
+  - ✗ Man konnte mit Farbe einen Text von einer Vorlage auf Papier bringen. – Auch beim Holzdruck brachte man Farbe auf Papier.
+- Lösung: Man konnte dieselben Buchstaben für immer neue Seiten zusammensetzen.
+- Erklärung: Neu in Europa waren die beweglichen Lettern aus Metall.
 - Link: [../?via=tutor#neu-bei-gutenberg](../?via=tutor#neu-bei-gutenberg)
 
 ### Aufgabe folgen
 
-- Aufgabe: Ordne zu: Was gehört zu Abschreiben von Hand, was zum Druck mit Lettern?
+- Aufgabe: Ordne jeder Ursache ihre Folge zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Abschreiben von Hand – Ein Buch dauert Monate und ist teuer.; Druck mit Lettern – Viele gleiche Seiten entstehen schnell.; Flugblatt – Eine Meinung erreicht schnell viele Menschen.
-- Erklärung: Der Druck machte Kopien billig und schnell, deshalb verbreiteten sich Meinungen rascher.
+- Lösung: Bücher werden monatelang von Hand abgeschrieben. – Nur wenige Menschen besitzen Bücher.; Lettern lassen sich wieder verwenden. – Neue Seiten sind schnell gesetzt.; Mit Büchern lässt sich Geld verdienen. – In vielen Städten entstehen Druckereien.
+- Erklärung: Jede Folge hat ihren Grund: Abschreiben macht Bücher teuer, Lettern sparen Zeit, und der Gewinn lockt Drucker.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)
 
 ### Aufgabe druck-folge-wissen
@@ -130,44 +132,38 @@ Buchdruck um 1500 und Internet heute:
 - Aufgabe: Warum verbreiteten sich neue Ideen nach 1450 schneller als vorher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate. – Das ist der Kern: Viele gleiche Seiten entstehen schnell.
-  - ✗ Die Kirche ließ neue Ideen in allen Kirchen verlesen, damit alle sie hörten. – Der Buchdruck war nicht Sache der Kirche. Er verbreitete auch Meinungen, die sie nicht wollte.
-  - ✗ Die Menschen konnten nun alle lesen und brauchten deshalb keine Bücher mehr zu kaufen. – Mehr Menschen lasen, aber längst nicht alle.
-- Lösung: Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate.
-- Erklärung: Der Buchdruck machte Kopien billig und schnell.
+  - ✗ Johannes Gutenberg druckte um 1455 in Mainz eine berühmte Bibel mit zwei Spalten. – Das stimmt, erklärt aber nicht, warum sich neue Ideen schneller verbreiteten.
+  - ✗ In Korea hatte man schon vor Gutenberg mit beweglichen Lettern aus Metall gedruckt. – Das stimmt, erklärt aber nicht, warum es in Europa nun schneller ging.
+  - ✓ Viele Seiten ließen sich nun rasch drucken, und Gedrucktes war billiger als Abschriften. – Das ist der Grund: Viele gleiche Seiten entstehen schnell und günstig.
+- Lösung: Viele Seiten ließen sich nun rasch drucken, und Gedrucktes war billiger als Abschriften.
+- Erklärung: Weil der Buchdruck schnell und billig war, erreichten neue Ideen viele Menschen.
 - Link: [../?via=tutor#druck-folge-wissen](../?via=tutor#druck-folge-wissen)
-
-### Aufgabe gutenberg-neu
-
-- Aufgabe: Ordne zu: Was gab es schon, was war neu, und was entstand um 1455?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Holzdruck – gab es schon vor Gutenberg; Bewegliche Metall-Lettern – Neuerung von Gutenberg; Gutenberg-Bibel – entstand in Mainz um 1455
-- Erklärung: Neu waren die beweglichen Metall-Lettern, nicht das Drucken selbst.
-- Link: [../?via=tutor#gutenberg-neu](../?via=tutor#gutenberg-neu)
 
 ### Aufgabe internet-vergleich
 
-- Aufgabe: Was haben Buchdruck und Internet gemeinsam? Wähle alles, was stimmt.
+- Aufgabe: Buchdruck und Internet verbreiten Neues schnell. Was folgt daraus für beide? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beide verbreiten Wissen und Meinungen schnell. – Das ist der Kern.
-  - ✓ Bei beiden muss man prüfen, ob etwas stimmt. – Gedrucktes und Gepostetes kann falsch sein.
-  - ✗ Bei beiden wird jeder Inhalt geprüft, bevor er verbreitet wird. – Gedrucktes und Gepostetes kann falsch sein, auch wenn es verbreitet wird.
-- Lösung: Beide verbreiten Wissen und Meinungen schnell.; Bei beiden muss man prüfen, ob etwas stimmt.
-- Erklärung: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
+  - ✗ Was viele Menschen lesen, hat vorher jemand auf Richtigkeit geprüft. – Nein. Vieles wird verbreitet, ohne dass es jemand vorher geprüft hat.
+  - ✓ Eine Meinung kann in kurzer Zeit sehr viele Menschen erreichen. – Das war schon beim Flugblatt so.
+  - ✓ Auch Falsches kann rasch viele erreichen, deshalb muss man prüfen. – Gedrucktes und Gepostetes kann falsch sein.
+  - ✗ Jede Person kann etwas veröffentlichen, ohne Geld oder Geräte zu brauchen. – Man braucht eine Druckerei, die man besitzt oder bezahlt, oder ein Gerät.
+- Lösung: Eine Meinung kann in kurzer Zeit sehr viele Menschen erreichen.; Auch Falsches kann rasch viele erreichen, deshalb muss man prüfen.
+- Erklärung: Beide verbreiten Neues schnell. Gerade deshalb muss man bei beiden kritisch lesen.
 - Link: [../?via=tutor#internet-vergleich](../?via=tutor#internet-vergleich)
 
 ### Aufgabe urteil-belege
 
-- Aufgabe: Was belegt die Antwort auf die Leitfrage? Wähle alles, was hilft.
+- Aufgabe: Was belegt, was um 1500 neu am Denken war oder warum es sich schnell verbreitete? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Pico: Der Mensch bestimmt selbst, was er aus sich macht. – Das zeigt das neue Bild vom Menschen.
-  - ✓ Kopernikus fragte, ob sich die Erde bewegt. – Das zeigt: Man fragte und rechnete nach.
-  - ✓ Gutenbergs Lettern machten Bücher billiger. – Das zeigt, warum sich Neues schnell verbreitete.
-  - ✗ Die Kirche verbot im 15. Jahrhundert jedes neue Buch. – Das stimmt nicht. Bücher wurden in vielen Städten gedruckt.
-- Lösung: Pico: Der Mensch bestimmt selbst, was er aus sich macht.; Kopernikus fragte, ob sich die Erde bewegt.; Gutenbergs Lettern machten Bücher billiger.
-- Erklärung: Neues Menschenbild, Fragen und Druck gehören zusammen.
+  - ✓ Pico: Der Mensch bestimmt selbst, was er aus sich macht. – Das zeigt, was neu am Denken war: das Bild vom freien Menschen.
+  - ✗ Mönche und Schreiber schrieben Bücher mit der Hand ab. – Das stimmt, beschreibt aber die Zeit vor dem Neuen.
+  - ✓ Kopernikus überlegte, ob sich die Erde vielleicht bewegt. – Das zeigt, was neu am Denken war: Man fragte nach und rechnete selbst.
+  - ✓ Mit Gutenbergs Lettern wurden Bücher schneller und billiger. – Das zeigt, warum sich Neues schnell verbreiten konnte.
+  - ✗ Viele Maler malten Heilige vor einem goldenen Hintergrund. – Das stimmt, gehört aber zur Malerei des Mittelalters.
+- Lösung: Pico: Der Mensch bestimmt selbst, was er aus sich macht.; Kopernikus überlegte, ob sich die Erde vielleicht bewegt.; Mit Gutenbergs Lettern wurden Bücher schneller und billiger.
+- Erklärung: Neu waren das Bild vom Menschen und das eigene Nachfragen. Schnell verbreiten konnte sich beides durch den Buchdruck.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-art
@@ -175,9 +171,9 @@ Buchdruck um 1500 und Internet heute:
 - Aufgabe: Welche Antwort auf die Leitfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen. – Das verbindet Denken und Verbreitung.
-  - ✗ Künstler malten genauer, und der Buchdruck machte ihre Bilder bekannt, doch das Denken blieb gleich. – Pico und Kopernikus zeigen neues Denken.
-  - ✗ Die Antike wurde zum Vorbild, und der Buchdruck verbreitete nur alte Schriften weiter. – Gedruckt wurden auch neue Ideen und Meinungen.
-- Lösung: Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen.
-- Erklärung: Eine gute Antwort nennt Denken und Verbreitung.
+  - ✓ Menschen fragten und beobachteten nun selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen. – Diese Antwort sagt beides: was neu war und warum es sich schnell verbreitete.
+  - ✗ Menschen gaben ihren Glauben auf, um selbst zu forschen, und der Buchdruck verbreitete das schnell. – Die meisten Humanisten blieben gläubig. Neu war, dass man selbst nachfragte.
+  - ✗ Maler zeigten nun Räume mit Perspektive, und Kaufleute wie die Medici bezahlten sie dafür gut. – Beides stimmt. Die Leitfrage fragt aber nach dem Denken und danach, warum es sich schnell verbreitete.
+- Lösung: Menschen fragten und beobachteten nun selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen.
+- Erklärung: Die Leitfrage hat zwei Teile. Eine gute Antwort erklärt deshalb das neue Denken und seine Verbreitung.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

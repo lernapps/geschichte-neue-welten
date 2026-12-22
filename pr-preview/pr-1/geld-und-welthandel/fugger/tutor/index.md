@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Neue Welten: R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,11 +47,15 @@ Am Beispiel der Fugger erklären, wie Kaufleute mit Handel, Bergbau und Bankgesc
 
 **Leitfrage dieses Kapitels: Wie machte Geld Kaufleute mächtig, und wer zahlte den Preis des Welthandels?**
 
-Auf dieser Seite lernst du: Wie wurden die Fugger reich und mächtig? Du baust auf dem Fernhandel des Mittelalters auf.
+Du kennst schon den Fernhandel des Mittelalters: Kaufleute brachten Waren über weite Wege. Auch die Familie Fugger aus Augsburg begann mit Handel. Auf dieser Seite lernst du, wie die Fugger reich und mächtig wurden.
 
-Bild: Das Brustbild eines älteren Mannes mit einer goldenen Haube und einem dunklen Pelzmantel. Bildunterschrift: Albrecht Dürer: Jakob Fugger, um 1519. Der Kaufmann ließ sich als reicher und mächtiger Mann malen.
+Bild: Das Brustbild eines älteren Mannes mit einer goldenen Haube und einem dunklen Pelzmantel. Bildunterschrift: Albrecht Dürer: Jakob Fugger, um 1519. Fugger ließ sich malen, denn er wollte als reicher und mächtiger Mann erscheinen.
+
+Wann wurden die Fugger mächtig? Der Zeitstrahl zeigt es im Vergleich zu den großen Zeiten der Geschichte.
 
 Interaktiv: Zeitstrahl von 1450 bis 1550. Eingetragen: 1519 Karl V. wird Kaiser, 1521 Fuggerei gegründet, 1523 Fuggers Brief an Karl V.
+
+Die nächste Übersicht beantwortet die Frage: Was geschah wann im Leben von Jakob Fugger?
 
 - 1459: Jakob Fugger wird in Augsburg geboren
 - 1519: Fugger leiht Geld für die Wahl Karls V. zum Kaiser
@@ -58,39 +64,45 @@ Interaktiv: Zeitstrahl von 1450 bis 1550. Eingetragen: 1519 Karl V. wird Kaiser,
 
 ### Wie wurde man so reich?
 
-Die Familie **Fugger** aus Augsburg begann als Tuchhändler. **Jakob Fugger** (1459 bis 1525) machte sie reich. Er kaufte Anteile an Silber- und Kupferbergwerken. Er verlieh auch Geld an Herrscher, das nennt man **Kredit**. Dafür bekam er Zinsen und Rechte an Bergwerken als Sicherheit.
+**Zuerst Handel.** Die Familie **Fugger** handelte zuerst mit Tuch. **Jakob Fugger** (1459 bis 1525) machte die Familie dann sehr reich.
 
-1519 wurde Karl V. Kaiser. Die sieben Kurfürsten wählten den Kaiser und nahmen dafür Geld. Fugger lieh Karl den größten Teil des Geldes. Wer dem Kaiser Geld leiht, hat Einfluss. 1521 gründete Jakob Fugger die **Fuggerei**, eine Siedlung für arme Augsburger. Die Jahresmiete bleibt bis heute ein rheinischer Gulden, das sind weniger als ein Euro.
+**Dann Bergbau.** Jakob wollte mehr verdienen. Deshalb kaufte er Anteile an Silber- und Kupferbergwerken. Ein **Anteil** ist ein Stück Besitz: Wer ihn hat, bekommt einen Teil des Gewinns. Silber und Kupfer waren begehrt, weil man daraus zum Beispiel Münzen machte.
+
+**Dann Kredite.** Fugger verlieh auch Geld an Herrscher. Das nennt man **Kredit**. Herrscher brauchten viel Geld, zum Beispiel für Soldaten. Fugger verlangte dafür Zinsen, also mehr Geld zurück, als er verliehen hatte. Außerdem bekam er Rechte an Bergwerken als **Sicherheit**, also als Ersatz, falls der Herrscher nicht zahlte.
+
+**Die Kaiserwahl.** 1519 wollte Karl Kaiser werden. Den Kaiser wählten sieben mächtige Fürsten, die **Kurfürsten**. Sie ließen sich ihre Stimmen bezahlen, weil jeder von ihnen Vorteile für sich wollte. Karl brauchte dafür sehr viel Geld. Fugger lieh ihm den größten Teil, denn er hoffte auf Gewinn und Einfluss. So wurde Karl der Kaiser Karl V.
+
+**Die Fuggerei.** 1521 gründete Jakob Fugger die **Fuggerei**, eine Siedlung für arme Menschen aus Augsburg. Er war gläubig und wollte etwas Gutes tun. Die Bewohner sollten dafür für ihn und seine Familie beten. Die Jahresmiete ist bis heute ein rheinischer Gulden, eine alte Münze. Das ist weniger als ein Euro.
 
 - **Kredit**: Geld, das man leiht und später mit Zinsen zurückzahlen muss.
 
 - **Bergbau**: Das Graben von Erz, zum Beispiel Silber und Kupfer, aus der Erde.
 
-Wie das Geld der Fugger wuchs:
+Wie wurde aus dem Handel der Fugger Schritt für Schritt Macht?:
 - Schritt | Was geschah?
-- Handel | Tuch und andere Waren bringen Gewinn.
-- Bergbau | Anteile an Silber- und Kupferbergwerken bringen noch mehr Gewinn.
-- Kredit | Das Geld wird an Herrscher verliehen.
-- Macht | Die Herrscher sind auf Fugger angewiesen.
+- Handel | Mit Tuch und anderen Waren verdient die Familie Geld.
+- Bergbau | Jakob steckt Geld in Bergwerke und verdient dadurch noch mehr.
+- Kredit | Jakob verleiht das Geld an Herrscher und verlangt Zinsen.
+- Macht | Die Herrscher brauchen Fuggers Geld. Deshalb hat er Einfluss.
 
 ### Der Brief an den Kaiser
 
 **Lena** (Schreiberin im Büro der Fugger, erfunden): „Jeden Tag schreibe ich Briefe. Wer schuldet uns Geld? Wo liegt Silber bereit? Ohne uns kann der Kaiser seine Soldaten nicht bezahlen.“
 
-Jakob Fugger selbst schrieb 1523 an den Kaiser. Das Zitat ist in heutiges Deutsch übertragen.
+Karl V. kennst du aus dem Kapitel über die Eroberung Amerikas: Er war König von Spanien. 1519 wurde er auch Kaiser. 1523 wartete Fugger noch immer auf sein Geld. Deshalb schrieb er Karl einen Brief. Die „römische Krone“ darin ist die Krone des Kaisers, denn der Kaiser sah sich als Nachfolger der Herrscher im alten Rom. Das Zitat ist in heutiges Deutsch übertragen.
 
 > „Es ist bekannt und liegt klar vor Augen, dass Eure Majestät die römische Krone ohne meine Hilfe nicht hätte erlangen können. Ich bitte Euch, mir mein Geld mit Zinsen zurückzugeben.“
 >
 > – Jakob Fugger (echt), Brief an Karl V., 1523
 
-Quellenkärtchen zu Fuggers Brief:
+Wer schrieb den Brief, wann, an wen und warum?:
 - Frage | Antwort
 - Was? | Ein Brief mit einer Forderung an den Kaiser
 - Wer? | Jakob Fugger, Kaufmann und Bankier aus Augsburg
 - Wann? | 1523
 - Für wen? | Für Kaiser Karl V.
-- Warum? | Fugger wollte sein verliehenes Geld mit Zinsen zurück.
-- Überrest (nicht für später gemacht) oder Tradition (für spätere Leser)? | Überrest: Ein Brief im Alltag, nicht für spätere Leser geschrieben.
+- Warum? | Fugger wollte sein Geld zurück, und zwar mit Zinsen.
+- Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)? | Überrest: Der Brief entstand für einen Menschen von damals, den Kaiser.
 
 ### Übung
 
@@ -106,14 +118,15 @@ Quellenkärtchen zu Fuggers Brief:
 
 ### Aufgabe reichtum
 
-- Aufgabe: Womit wurden die Fugger reich? Wähle alles, was stimmt.
+- Aufgabe: Womit verdiente Jakob Fugger Geld? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit dem Handel von Tuch und anderen Waren – Hier begann die Familie.
-  - ✓ Mit Bergwerken für Silber und Kupfer – Das brachte großen Gewinn.
-  - ✓ Mit Krediten an Herrscher – Dafür gab es Zinsen und Rechte.
-  - ✗ Mit der Eroberung fremder Länder – Das taten vor allem Herrscher wie die Spanier. Die Fugger verdienten mit Handel, Bergbau und Krediten.
-- Lösung: Mit dem Handel von Tuch und anderen Waren; Mit Bergwerken für Silber und Kupfer; Mit Krediten an Herrscher
+  - ✓ Mit Anteilen an Bergwerken für Silber und Kupfer – Jakob bekam einen Teil des Gewinns aus den Bergwerken.
+  - ✗ Mit Steuern, die er bei Bürgern für den Kaiser einzog – Fugger war Kaufmann. Er lieh dem Kaiser Geld, zog aber keine Steuern ein.
+  - ✓ Mit Zinsen für das Geld, das er an Herrscher verlieh – Herrscher mussten mehr zurückzahlen, als sie geliehen hatten.
+  - ✗ Mit Mieten, die arme Familien in der Fuggerei zahlten – Die Miete war nur ein Gulden im Jahr. Die Fuggerei sollte Armen helfen.
+  - ✓ Mit dem Handel von Tuch und von vielen anderen Waren – Mit diesem Handel begann die Familie.
+- Lösung: Mit Anteilen an Bergwerken für Silber und Kupfer; Mit Zinsen für das Geld, das er an Herrscher verlieh; Mit dem Handel von Tuch und von vielen anderen Waren
 - Erklärung: Handel, Bergbau und Kredite zusammen machten die Fugger reich.
 - Link: [../?via=tutor#reichtum](../?via=tutor#reichtum)
 
@@ -122,37 +135,37 @@ Quellenkärtchen zu Fuggers Brief:
 - Aufgabe: Was zeigt Fuggers Brief über sein Verhältnis zum Kaiser?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Kaiser war von Fuggers Geld abhängig. – Fugger betont: Ohne meine Hilfe keine Krone.
-  - ✗ Fugger bat den Kaiser untertänig um ein Geschenk. – Er forderte sein Geld mit Zinsen zurück.
-  - ✗ Der Kaiser hatte Fugger das Geld schon zurückgezahlt. – Dann hätte Fugger nicht geschrieben.
-- Lösung: Der Kaiser war von Fuggers Geld abhängig.
-- Erklärung: Der Brief zeigt: Geld bedeutet Macht.
+  - ✗ Fugger stand über dem Kaiser und durfte ihm Befehle für das Reich geben. – Fugger bittet um sein Geld. Er regierte das Reich nicht.
+  - ✓ Der Kaiser brauchte Fuggers Geld, deshalb wagte Fugger eine klare Forderung. – Fugger schreibt, dass Karl ohne seine Hilfe nicht Kaiser geworden wäre.
+  - ✗ Der Kaiser hatte Fugger gewählt, deshalb schuldete Fugger ihm dieses Geld. – Es ist umgekehrt: Der Kaiser schuldete Fugger Geld.
+- Lösung: Der Kaiser brauchte Fuggers Geld, deshalb wagte Fugger eine klare Forderung.
+- Erklärung: Weil der Kaiser Fuggers Geld brauchte, konnte Fugger ihm so deutlich schreiben. Geld gab ihm Macht.
 - Link: [../?via=tutor#brief-sinn](../?via=tutor#brief-sinn)
 
 ### Aufgabe aufstieg
 
-- Aufgabe: Bringe den Aufstieg in die richtige Reihenfolge, den Anfang zuerst.
+- Aufgabe: Was geschah zuerst, was danach? Bringe die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Familie handelt mit Tuch., 2. Jakob kauft Anteile an Silber- und Kupferbergwerken., 3. Er leiht Herrschern Geld., 4. Er finanziert die Wahl Karls V. zum Kaiser.
-- Erklärung: Erst Handel, dann Bergbau, dann Kredite, zuletzt die Kaiserwahl.
+- Lösung: 1. Jakob Fugger kauft Anteile an Bergwerken., 2. Karl wird mit Fuggers Geld zum Kaiser gewählt., 3. Jakob Fugger gründet eine Siedlung für Arme., 4. Jakob Fugger fordert vom Kaiser sein Geld zurück.
+- Erklärung: Die Bergwerke machten Fugger reich genug für große Kredite, auch für die Kaiserwahl. Danach gründete er die Fuggerei. Weil der Kaiser noch nicht gezahlt hatte, schrieb Fugger ihm später den Brief.
 - Link: [../?via=tutor#aufstieg](../?via=tutor#aufstieg)
 
 ### Aufgabe sicherheit
 
-- Aufgabe: Warum nahm Fugger Rechte an Bergwerken als Sicherheit für seine Kredite?
+- Aufgabe: Was nützte Fugger eine Sicherheit, wenn er einem Herrscher Geld lieh?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Konnte der Herrscher nicht zahlen, bekam Fugger das Silber und Kupfer. – Sicherheit heißt: Es gibt etwas als Ersatz, wenn das Geld ausbleibt.
-  - ✗ Die Bergleute sollten dem Herrscher als Soldaten dienen. – Davon steht nichts im Text.
-  - ✗ Der Kaiser wollte den Bergbau allein für sich behalten. – Im Gegenteil: Er gab Rechte an Fugger ab.
-- Lösung: Konnte der Herrscher nicht zahlen, bekam Fugger das Silber und Kupfer.
-- Erklärung: Ohne Sicherheit wäre ein Kredit an einen Herrscher riskant.
+  - ✗ Ihm gehörten die Bergwerke sofort, auch wenn der Herrscher alles zurückzahlte. – Eine Sicherheit ist nur ein Ersatz für den Fall, dass niemand zahlt.
+  - ✗ Er musste kein eigenes Geld mehr verleihen, sondern nur noch Bergwerke verwalten. – Fugger verlieh sein Geld trotzdem. Die Sicherheit kam dazu.
+  - ✓ Er bekam auch dann etwas zurück, wenn der Herrscher nicht zahlen konnte. – Dann durfte Fugger das Silber und Kupfer aus den Bergwerken nutzen.
+- Lösung: Er bekam auch dann etwas zurück, wenn der Herrscher nicht zahlen konnte.
+- Erklärung: Ein Kredit an einen Herrscher war riskant, weil man ihn schwer zum Zahlen zwingen konnte. Deshalb verlangte Fugger eine Sicherheit.
 - Link: [../?via=tutor#sicherheit](../?via=tutor#sicherheit)
 
 ### Aufgabe begriffe-fugger
 
 - Aufgabe: Ordne jedem Begriff zu, was er bedeutet.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kredit – Geld, das man leiht und mit Zinsen zurückzahlt; Bergbau – Erz wie Silber und Kupfer aus der Erde holen; Fuggerei – Siedlung für arme Menschen in Augsburg; Kurfürsten – Mächtige Fürsten, die den Kaiser wählten
-- Erklärung: Diese vier Begriffe erklären den Aufstieg der Fugger.
+- Lösung: Kredit – Geld, das man leiht und später zurückgeben muss; Zinsen – Geld, das man zusätzlich zum Geliehenen zahlt; Sicherheit – Ersatz für den Geldgeber, falls niemand zahlt; Anteil – Stück Besitz, das einen Teil des Gewinns bringt; Kurfürsten – Sieben Fürsten, die den Kaiser wählen durften
+- Erklärung: Fugger gab Herrschern Kredit und verlangte dafür Zinsen und eine Sicherheit. Mit Anteilen an Bergwerken verdiente er am Silber und Kupfer mit. Die Kurfürsten ließen sich die Wahl bezahlen, deshalb brauchte Karl Fuggers Geld.
 - Link: [../?via=tutor#begriffe-fugger](../?via=tutor#begriffe-fugger)

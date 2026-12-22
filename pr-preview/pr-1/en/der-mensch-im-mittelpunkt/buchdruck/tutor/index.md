@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “New worlds: Renaissan
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,17 +45,19 @@ Explain how Gutenberg's printing press changed the spread of knowledge and opini
 
 ### How does a printed page come about?
 
-On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the first page: People wanted to know and to read.
+On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the page 'Renaissance and humanism': The humanists wanted many people to get an education. For that, books were needed.
 
-Amman's woodcut shows a print shop. Printing has five steps: Letters (type) are cast from metal, set together in lines, inked, a sheet of paper is pressed onto them in the press, and then you have the printed sheet.
+How is a printed page made? Amman's woodcut shows a print shop. Printing has five steps: Letters (type) are cast from metal. They are set together in lines. Ink is spread on them. A sheet of paper is pressed onto them in the press. Then the sheet is printed.
 
-Picture: A woodcut of a print shop. On the left a man sets letters in lines, on the right one inks the type and another works the press. Caption: Woodcut by Jost Amman, 1568: A print shop. Typesetter, printer and press work together. The picture shows a later time, not Gutenberg's workshop.
+Picture: A woodcut of a print shop. On the left a man sets letters in lines, on the right one inks the type and another works the press. Caption: Woodcut by Jost Amman, 1568: A print shop. The typesetter sets the letters, others ink them and work the press. The picture was made later and does not show Gutenberg's workshop.
 
 ### What changed?
 
-Before 1450 monks and scribes copied books by hand. That took months and cost a lot. Around 1450 **Johannes Gutenberg** developed **printing with movable type** in Mainz. Each letter, a **type**, was a small piece of metal. The assembled page is called the **set page**. The letters could be put together again and again. His famous Bible was made around 1455.
+**Before 1450** monks and scribes copied books by hand. That took months. So books were expensive and only few people owned any.
 
-Soon there were print shops in many towns. Books and leaflets became cheaper. More people could read. Knowledge and opinions spread faster than ever.
+**Around 1450** **Johannes Gutenberg** developed **printing with movable type** in Mainz. He wanted to make many books faster and sell them. Each letter, a **type**, was a small piece of metal. The type was put together to make a page, the **set page**. Afterwards it could be used again for new pages. Gutenberg's famous Bible was made around 1455.
+
+**After that** there were soon print shops in many towns, because money could be earned with books and leaflets. Printed things were cheaper than copied ones. So more people could afford something to read, and more people learned to read. In this way knowledge and opinions spread faster than ever before.
 
 Picture: An old Bible open in a display case, two columns of dense black script on each page. Caption: The Gutenberg Bible, printed around 1455, here a copy in New York. Each page has two columns.
 
@@ -63,7 +67,7 @@ Picture: An old Bible open in a display case, two columns of dense black script 
 
 **Remember: Remember**
 
-Gutenberg did not invent printing as such. Woodblock printing already existed. New in Europe were the movable metal letters. In Korea people had printed with them earlier. With type one could set many different pages quickly.
+Gutenberg did not invent printing as such, because woodblock printing, printing with carved wooden blocks, already existed. New in Europe were his movable letters made of metal. In Korea people had printed with such type earlier. With it, many different pages could be set quickly.
 
 ### Practice
 
@@ -75,23 +79,21 @@ Gutenberg did not invent printing as such. Woodblock printing already existed. N
 
 - Exercise `druck-folge-wissen` (below)
 
-- Exercise `gutenberg-neu` (below)
-
 ### And today? Printing and the internet
 
-Printing spread knowledge fast. Today the internet does. Compare the two.
+Printing spread knowledge fast, and today the internet does so too. How do the two differ? The table answers this.
 
 Printing around 1500 and the internet today:
 - Question | Printing around 1500 | Internet today
 - How fast does it arrive? | Days and weeks | Seconds
 - Who can publish? | Those who own or pay a print shop | Almost anyone with a device
-- Do we know who wrote it? | Mostly yes, printers often named themselves. | Often not. You have to check.
+- Can you tell where it comes from? | Mostly yes: printers often named themselves. | Often not. You have to check.
 
 - Exercise `internet-vergleich` (below)
 
 ### Back to the key question
 
-**Key question: What was new about thinking around 1500, and why could it spread so fast?** Now you have evidence.
+**Key question: What was new about thinking around 1500, and why could it spread so fast?** You have collected evidence for it on three pages.
 
 - Exercise `urteil-belege` (below)
 
@@ -99,30 +101,30 @@ Printing around 1500 and the internet today:
 
 ### Exercise druckschritte
 
-- Task: Put the steps of printing in the right order, the first first.
+- Task: How did Gutenberg's technique lead to more people reading? Put the chain in the right order, the cause first.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Letters are cast from metal., 2. The letters are set together in lines., 3. The letters are inked., 4. A sheet of paper is pressed onto the letters in the press.
-- Explanation: First you need the type, then the set page, then ink and press. Last comes the printed sheet.
+- Solution: 1. Pages are set from type that can be used again., 2. Many identical pages can be printed quickly one after another., 3. A printed book costs less than a copied one., 4. More people can afford something to read.
+- Explanation: Because type can be used again, printing is fast. So printed things become cheaper and more people can buy them.
 - Link: [../?via=tutor#druckschritte](../?via=tutor#druckschritte)
 
 ### Exercise neu-bei-gutenberg
 
-- Task: What was really new with Gutenberg?
+- Task: What could be done with Gutenberg's type that could not be done in this way with woodblock printing?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Movable letters made of metal – With them one could set new pages quickly.
-  - ✗ Printing with woodblocks – Woodblock printing existed before.
-  - ✗ Writing on paper – Paper was already known.
-- Solution: Movable letters made of metal
-- Explanation: The movable metal letters were the innovation.
+  - ✗ Many identical sheets could be made from one and the same page. – That was possible with woodblock printing too.
+  - ✓ The same letters could be put together again and again for new pages. – The type could be rearranged. So new pages were made quickly.
+  - ✗ A text could be transferred from a template to paper with ink. – In woodblock printing, too, ink was put on paper.
+- Solution: The same letters could be put together again and again for new pages.
+- Explanation: What was new in Europe were the movable letters made of metal.
 - Link: [../?via=tutor#neu-bei-gutenberg](../?via=tutor#neu-bei-gutenberg)
 
 ### Exercise folgen
 
-- Task: Match: What belongs to copying by hand and what to printing with type?
+- Task: Match each cause with its effect.
 - Answer format: match each item on the left with one on the right
-- Solution: Copying by hand – A book takes months and is expensive.; Printing with type – Many identical pages are made quickly.; Leaflet – An opinion reaches many people quickly.
-- Explanation: Printing made copies cheap and fast, so opinions spread faster.
+- Solution: Books are copied by hand for months. – Only few people own books.; Type can be used again. – New pages are set quickly.; Money can be earned with books. – Print shops open in many towns.
+- Explanation: Every effect has its reason: copying makes books expensive, type saves time, and profit attracts printers.
 - Link: [../?via=tutor#folgen](../?via=tutor#folgen)
 
 ### Exercise druck-folge-wissen
@@ -130,44 +132,38 @@ Printing around 1500 and the internet today:
 - Task: Why did new ideas spread faster after 1450 than before?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Printed pages could be made in numbers and cheaply, whereas copying took months. – That is the core: many identical pages are made quickly.
-  - ✗ The church had new ideas read out in all churches so that everyone heard them. – Printing was not the church's business. It also spread opinions that it did not want.
-  - ✗ People could now all read and so no longer needed to buy books. – More people read, but by no means everyone.
-- Solution: Printed pages could be made in numbers and cheaply, whereas copying took months.
-- Explanation: Printing made copies cheap and fast.
+  - ✗ Around 1455 Johannes Gutenberg printed a famous Bible with two columns in Mainz. – That is true but does not explain why new ideas spread faster.
+  - ✗ In Korea people had printed with movable metal type before Gutenberg. – That is true but does not explain why it now went faster in Europe.
+  - ✓ Many pages could now be printed quickly, and printed things were cheaper than copies. – That is the reason: many identical pages are made quickly and cheaply.
+- Solution: Many pages could now be printed quickly, and printed things were cheaper than copies.
+- Explanation: Because printing was fast and cheap, new ideas reached many people.
 - Link: [../?via=tutor#druck-folge-wissen](../?via=tutor#druck-folge-wissen)
-
-### Exercise gutenberg-neu
-
-- Task: Match: What already existed, what was new, and what was made around 1455?
-- Answer format: match each item on the left with one on the right
-- Solution: Woodblock printing – existed before Gutenberg; Movable metal type – Gutenberg's innovation; Gutenberg Bible – made in Mainz around 1455
-- Explanation: What was new were the movable metal letters, not printing itself.
-- Link: [../?via=tutor#gutenberg-neu](../?via=tutor#gutenberg-neu)
 
 ### Exercise internet-vergleich
 
-- Task: What do printing and the internet have in common? Choose everything that is right.
+- Task: Printing and the internet spread new things fast. What follows from this for both? Choose everything that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Both spread knowledge and opinions fast. – That is the core.
-  - ✓ With both you have to check whether something is true. – Printed and posted things can be wrong.
-  - ✗ With both, every piece of content is checked before it is spread. – Printed and posted things can be wrong even though they are spread.
-- Solution: Both spread knowledge and opinions fast.; With both you have to check whether something is true.
-- Explanation: Both spread fast, and both need critical reading.
+  - ✗ What many people read has been checked for accuracy by someone beforehand. – No. Many things are spread without anyone checking them first.
+  - ✓ An opinion can reach a great many people in a short time. – That was already true of the leaflet.
+  - ✓ False things can also reach many quickly, so you have to check. – Printed and posted things can be wrong.
+  - ✗ Anyone can publish something without needing money or devices. – You need a print shop that you own or pay, or a device.
+- Solution: An opinion can reach a great many people in a short time.; False things can also reach many quickly, so you have to check.
+- Explanation: Both spread new things fast. That is exactly why you have to read both critically.
 - Link: [../?via=tutor#internet-vergleich](../?via=tutor#internet-vergleich)
 
 ### Exercise urteil-belege
 
-- Task: What supports the answer to the key question? Choose everything that helps.
+- Task: What is evidence of what was new about thinking around 1500, or why it spread fast? Choose everything that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Pico: Humans decide for themselves what they make of themselves. – This shows the new view of humans.
-  - ✓ Copernicus asked whether the Earth moves. – This shows: People asked and calculated.
-  - ✓ Gutenberg's type made books cheaper. – This shows why new things spread fast.
-  - ✗ The church banned every new book in the 15th century. – That is not true. Books were printed in many towns.
-- Solution: Pico: Humans decide for themselves what they make of themselves.; Copernicus asked whether the Earth moves.; Gutenberg's type made books cheaper.
-- Explanation: A new view of humans, questions and printing belong together.
+  - ✓ Pico: Humans decide for themselves what they make of themselves. – This shows what was new about thinking: the view of humans as free.
+  - ✗ Monks and scribes copied books by hand. – That is true but describes the time before the new things.
+  - ✓ Copernicus wondered whether the Earth might move. – This shows what was new about thinking: people asked questions and calculated for themselves.
+  - ✓ With Gutenberg's type, books became faster to make and cheaper. – This shows why new things could spread fast.
+  - ✗ Many painters painted saints against a golden background. – That is true but belongs to the painting of the Middle Ages.
+- Solution: Pico: Humans decide for themselves what they make of themselves.; Copernicus wondered whether the Earth might move.; With Gutenberg's type, books became faster to make and cheaper.
+- Explanation: What was new were the view of humans and asking for oneself. Both could spread fast through printing.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-art
@@ -175,9 +171,9 @@ Printing around 1500 and the internet today:
 - Task: Which answer to the key question fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People asked and observed for themselves, and printing brought their ideas quickly to many. – This joins thinking and spreading.
-  - ✗ Artists painted more exactly and printing made their pictures known, but thinking stayed the same. – Pico and Copernicus show new thinking.
-  - ✗ Antiquity became the model, and printing only spread old writings further. – New ideas and opinions were printed too.
-- Solution: People asked and observed for themselves, and printing brought their ideas quickly to many.
-- Explanation: A good answer names thinking and spreading.
+  - ✓ People now asked and observed for themselves, and printing brought their ideas to many quickly. – This answer says both: what was new and why it spread fast.
+  - ✗ People gave up their faith in order to do research, and printing spread this quickly. – Most humanists remained believers. What was new was that people asked for themselves.
+  - ✗ Painters now showed spaces in perspective, and merchants such as the Medici paid them well for it. – Both are true. But the key question asks about thinking and why it spread so fast.
+- Solution: People now asked and observed for themselves, and printing brought their ideas to many quickly.
+- Explanation: The key question has two parts. So a good answer explains the new thinking and how it spread.
 - Link: [../?via=tutor#urteil-art](../?via=tutor#urteil-art)

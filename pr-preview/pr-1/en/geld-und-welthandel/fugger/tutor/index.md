@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “New worlds: Renaissan
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,11 +47,15 @@ Explain with the Fuggers how merchants became rich and politically powerful thro
 
 **Key question of this chapter: How did money make merchants powerful, and who paid the price of world trade?**
 
-On this page you learn: How did the Fuggers become rich and powerful? You build on the long-distance trade of the Middle Ages.
+You already know the long-distance trade of the Middle Ages: merchants carried goods over long routes. The Fugger family from Augsburg also began with trade. On this page you learn how the Fuggers became rich and powerful.
 
-Picture: A half-length portrait of an older man with a golden cap and a dark fur coat. Caption: Albrecht Dürer: Jakob Fugger, about 1519. The merchant had himself painted as a rich and powerful man.
+Picture: A half-length portrait of an older man with a golden cap and a dark fur coat. Caption: Albrecht Dürer: Jakob Fugger, about 1519. Fugger had himself painted because he wanted to appear as a rich and powerful man.
+
+When did the Fuggers become powerful? The timeline shows it compared with the great periods of history.
 
 Interactive: Timeline from 1450 to 1550. Marked: 1519 Charles V becomes emperor, 1521 Fuggerei founded, 1523 Fugger's letter to Charles V.
+
+The next overview answers the question: What happened when in Jakob Fugger's life?
 
 - 1459: Jakob Fugger is born in Augsburg
 - 1519: Fugger lends money for the election of Charles V as emperor
@@ -58,39 +64,45 @@ Interactive: Timeline from 1450 to 1550. Marked: 1519 Charles V becomes emperor,
 
 ### How did one get so rich?
 
-The **Fugger** family from Augsburg began as cloth merchants. **Jakob Fugger** (1459 to 1525) made them rich. He bought shares in silver and copper mines. He also lent money to rulers, which is called a **loan** or **credit**. In return he got interest and rights to mines as security.
+**First trade.** The **Fugger** family first traded in cloth. **Jakob Fugger** (1459 to 1525) then made the family very rich.
 
-In 1519 Charles V became emperor. The seven electors chose the emperor and took money for their votes. Fugger lent Charles the largest part of the money. Whoever lends the emperor money has influence. In 1521 Jakob Fugger founded the **Fuggerei**, a settlement for poor people of Augsburg. The yearly rent is still one Rhenish guilder, which is less than one euro.
+**Then mining.** Jakob wanted to earn more. So he bought shares in silver and copper mines. A **share** is a piece of ownership: whoever holds it gets part of the profit. Silver and copper were sought after because people made coins from them, for example.
+
+**Then loans.** Fugger also lent money to rulers. This is called a **loan** or **credit**. Rulers needed a lot of money, for soldiers for example. In return Fugger demanded interest, which means more money back than he had lent. He also got rights to mines as **security**, that is, as something to keep if the ruler did not pay.
+
+**The election of the emperor.** In 1519 Charles wanted to become emperor. The emperor was chosen by seven powerful princes, the **electors**. They had their votes paid for because each of them wanted advantages for himself. For this Charles needed a great deal of money. Fugger lent him the largest part, because he hoped for profit and influence. So Charles became Emperor Charles V.
+
+**The Fuggerei.** In 1521 Jakob Fugger founded the **Fuggerei**, a settlement for poor people of Augsburg. He was a believer and wanted to do good. In return the residents were to pray for him and his family. To this day the yearly rent is one Rhenish guilder, an old coin. That is less than one euro.
 
 - **Credit**: Money that you borrow and have to pay back later with interest.
 
 - **Mining**: Digging ore, for example silver and copper, out of the earth.
 
-How the Fuggers' money grew:
+How did the Fuggers' trade turn into power step by step?:
 - Step | What happened?
-- Trade | Cloth and other goods bring profit.
-- Mining | Shares in silver and copper mines bring even more profit.
-- Credit | The money is lent to rulers.
-- Power | The rulers depend on Fugger.
+- Trade | The family earns money with cloth and other goods.
+- Mining | Jakob puts money into mines and so earns even more.
+- Credit | Jakob lends the money to rulers and demands interest.
+- Power | The rulers need Fugger's money. That is why he has influence.
 
 ### The letter to the emperor
 
 **Lena** (a clerk in the Fuggers' office, invented): "Every day I write letters. Who owes us money? Where is silver ready? Without us the emperor cannot pay his soldiers."
 
-Jakob Fugger himself wrote to the emperor in 1523. The quotation is rendered in today's language.
+You know Charles V from the chapter about the conquest of the Americas: he was King of Spain. In 1519 he also became emperor. In 1523 Fugger was still waiting for his money. That is why he wrote Charles a letter. The "Roman crown" in it is the emperor's crown, because the emperor saw himself as the successor of the rulers of ancient Rome. The quotation is rendered in today's language.
 
 > "It is well known and plain to see that Your Majesty could not have gained the Roman crown without my help. I ask you to give me back my money with interest."
 >
 > – Jakob Fugger (real), Letter to Charles V, 1523
 
-Source card for Fugger's letter:
+Who wrote the letter, when, to whom and why?:
 - Question | Answer
 - What? | A letter with a demand to the emperor
 - Who? | Jakob Fugger, merchant and banker from Augsburg
 - When? | 1523
 - For whom? | For Emperor Charles V
-- Why? | Fugger wanted his lent money back with interest.
-- Remnant (not made for later) or tradition (made for later readers)? | Remnant: A letter of everyday business, not written for later readers.
+- Why? | Fugger wanted his money back, with interest.
+- Remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)? | Remnant: The letter was made for a person of that time, the emperor.
 
 ### Practice
 
@@ -106,14 +118,15 @@ Source card for Fugger's letter:
 
 ### Exercise reichtum
 
-- Task: How did the Fuggers become rich? Choose everything that is right.
+- Task: How did Jakob Fugger earn money? Choose everything that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ With trading cloth and other goods – This is where the family began.
-  - ✓ With mines for silver and copper – This brought great profit.
-  - ✓ With loans to rulers – They brought interest and rights.
-  - ✗ With conquering foreign countries – That was done mostly by rulers such as the Spaniards. The Fuggers earned with trade, mining and credit.
-- Solution: With trading cloth and other goods; With mines for silver and copper; With loans to rulers
+  - ✓ With shares in mines for silver and copper – Jakob got part of the profit from the mines.
+  - ✗ With taxes he collected from citizens for the emperor – Fugger was a merchant. He lent the emperor money but collected no taxes.
+  - ✓ With interest on the money he lent to rulers – Rulers had to pay back more than they had borrowed.
+  - ✗ With rents that poor families paid in the Fuggerei – The rent was only one guilder a year. The Fuggerei was meant to help the poor.
+  - ✓ With trading cloth and many other goods – The family began with this trade.
+- Solution: With shares in mines for silver and copper; With interest on the money he lent to rulers; With trading cloth and many other goods
 - Explanation: Trade, mining and credit together made the Fuggers rich.
 - Link: [../?via=tutor#reichtum](../?via=tutor#reichtum)
 
@@ -122,37 +135,37 @@ Source card for Fugger's letter:
 - Task: What does Fugger's letter show about his relationship with the emperor?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The emperor depended on Fugger's money. – Fugger stresses: Without my help no crown.
-  - ✗ Fugger humbly asked the emperor for a gift. – He demanded his money back with interest.
-  - ✗ The emperor had already paid Fugger back. – Then Fugger would not have written.
-- Solution: The emperor depended on Fugger's money.
-- Explanation: The letter shows: Money means power.
+  - ✗ Fugger ranked above the emperor and could give him orders for the empire. – Fugger asks for his money. He did not rule the empire.
+  - ✓ The emperor needed Fugger's money, so Fugger dared to make a clear demand. – Fugger writes that without his help Charles would not have become emperor.
+  - ✗ The emperor had chosen Fugger, so Fugger owed him this money. – It is the other way round: the emperor owed Fugger money.
+- Solution: The emperor needed Fugger's money, so Fugger dared to make a clear demand.
+- Explanation: Because the emperor needed Fugger's money, Fugger could write to him so bluntly. Money gave him power.
 - Link: [../?via=tutor#brief-sinn](../?via=tutor#brief-sinn)
 
 ### Exercise aufstieg
 
-- Task: Put the rise in the right order, the beginning first.
+- Task: What happened first, what next? Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The family trades in cloth., 2. Jakob buys shares in silver and copper mines., 3. He lends rulers money., 4. He finances the election of Charles V as emperor.
-- Explanation: First trade, then mining, then credit, finally the imperial election.
+- Solution: 1. Jakob Fugger buys shares in mines., 2. Charles is elected emperor with Fugger's money., 3. Jakob Fugger founds a settlement for the poor., 4. Jakob Fugger demands his money back from the emperor.
+- Explanation: The mines made Fugger rich enough for large loans, including for the election. After that he founded the Fuggerei. Because the emperor had not yet paid, Fugger later wrote him the letter.
 - Link: [../?via=tutor#aufstieg](../?via=tutor#aufstieg)
 
 ### Exercise sicherheit
 
-- Task: Why did Fugger take rights to mines as security for his loans?
+- Task: What good was security to Fugger when he lent money to a ruler?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ If the ruler could not pay, Fugger got the silver and copper. – Security means: There is something in return if the money does not come.
-  - ✗ The miners were to serve the ruler as soldiers. – The text says nothing of that.
-  - ✗ The emperor wanted to keep mining for himself alone. – On the contrary: He handed rights to Fugger.
-- Solution: If the ruler could not pay, Fugger got the silver and copper.
-- Explanation: Without security a loan to a ruler would be risky.
+  - ✗ The mines belonged to him at once, even if the ruler paid everything back. – Security is only a replacement in case nobody pays.
+  - ✗ He no longer had to lend his own money but only had to manage mines. – Fugger still lent his money. The security came in addition.
+  - ✓ He still got something back even if the ruler could not pay. – Then Fugger could use the silver and copper from the mines.
+- Solution: He still got something back even if the ruler could not pay.
+- Explanation: A loan to a ruler was risky because it was hard to force him to pay. That is why Fugger demanded security.
 - Link: [../?via=tutor#sicherheit](../?via=tutor#sicherheit)
 
 ### Exercise begriffe-fugger
 
 - Task: Match each term with its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Credit – Money you borrow and pay back with interest; Mining – Getting ore such as silver and copper out of the earth; Fuggerei – Settlement for poor people in Augsburg; Electors – Powerful princes who chose the emperor
-- Explanation: These four terms explain the rise of the Fuggers.
+- Solution: Credit – Money you borrow and have to give back later; Interest – Money you pay on top of what you borrowed; Security – Something for the lender in case nobody pays; Share – Piece of ownership that brings part of the profit; Electors – Seven princes who had the right to choose the emperor
+- Explanation: Fugger gave rulers loans and demanded interest and security for them. With shares in mines he earned from silver and copper. The electors had the election paid for, so Charles needed Fugger's money.
 - Link: [../?via=tutor#begriffe-fugger](../?via=tutor#begriffe-fugger)
