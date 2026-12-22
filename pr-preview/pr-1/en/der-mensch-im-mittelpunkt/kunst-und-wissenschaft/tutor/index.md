@@ -47,7 +47,7 @@ Show with examples such as Leonardo da Vinci or Copernicus how art and science t
 
 On this page you learn: How did art and science take new paths in the Renaissance? You build on the page 'Renaissance and humanism': Humans moved to the centre. So they also wanted to observe and ask questions themselves.
 
-First a puzzle. The drawing answers the question: How can the sky be ordered? What is in the middle each time?
+First a puzzle. The diagram answers the question: How can the sky be ordered? On the left and on the right you see one diagram each. The circles are orbits. Yellow is the Sun, blue the Earth, the other dots are further planets. The numbers 1 and 2 are explained below the picture. There is nothing to operate. What is in the middle each time?
 
 Picture: Drawing of two views of the universe on a dark ground. Marker 1: the Earth in the middle on the left, the Sun circles around it. Marker 2: the Sun in the middle on the right, the Earth circles around it. Caption: On the left the old view (Earth in the middle), on the right Copernicus's view of the universe (Sun in the middle). Labels: 1 Old: The Earth stands still in the middle., 2 Copernicus: The Sun stands in the middle, the Earth circles.
 

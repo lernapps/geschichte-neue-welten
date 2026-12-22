@@ -47,7 +47,7 @@ Describe how the Spaniards conquered the Aztec and Inca empires and what this me
 
 After Columbus came conquerors. So on this page you will also read about violence and death.
 
-Where were the empires of the Aztecs and Incas, and what changed by 1550? The map shows it. Choose a point in time.
+Where were the empires of the Aztecs and Incas, and what changed by 1550? The map shows it. Choose the points in time one after another: What is added?
 
 Interactive: Map of Central and South America with three stages. About 1500 the Aztec Empire in Mexico and the Inca Empire in the Andes. 1519 to 1533 the routes of Cortés to Tenochtitlan and of Pizarro to Cajamarca. About 1550 New Spain and the Viceroyalty of Peru.
 
@@ -61,7 +61,7 @@ Interactive: Map of Central and South America with three stages. About 1500 the 
 
 **The allies.** The Spaniards returned with many allies. The Tlaxcalans had long been at war with the Aztecs. Others did not want to deliver tribute any more. They hoped to get rid of Aztec rule.
 
-**Smallpox.** The Spaniards brought diseases, above all smallpox. It is a catching disease with fever and blisters on the skin. It had not existed in the Americas before. So people's bodies had no defence against it, and very many died. Horses and firearms helped the Spaniards too. In 1521 Tenochtitlan fell.
+**Smallpox.** The Spaniards brought diseases, above all smallpox. It is a catching disease with fever and blisters on the skin. It had not existed in the Americas before. So people's bodies had no defence against it, and very many died. In 1520 smallpox spread in Tenochtitlan. Horses and firearms helped the Spaniards too. In 1521 Tenochtitlan fell.
 
 **The Inca Empire.** In the Andes, Spaniards were looking for gold too. In 1532 **Francisco Pizarro** captured the ruler of the Incas, Atahualpa. After that the Spaniards conquered the Inca Empire.
 
@@ -75,33 +75,35 @@ Not all Spaniards thought this was right. The friar Bartolomé de las Casas had 
 
 How did both sides experience the meeting?
 
+The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
+
 **Citlali** (a market woman in Tenochtitlan, invented): "Strangers with horses are in the city. Our ruler has received them. Nobody knows what they want."
 
 > "The market square is twice as big as that of Salamanca. Every day more than sixty thousand people are there buying and selling."
 >
 > – Hernán Cortés (real), Second letter to Charles V, 1520
 
-Who reports here, and why? Cortés:
+Source card for Cortés's letter:
 - Question | Answer
 - What? | Letter about Tenochtitlan and its market
 - Who? | Hernán Cortés, Spanish conqueror
 - When? | 1520
 - For whom? | For Emperor Charles V, the king of Spain
 - Why? | He wanted to justify his actions.
-- Remnant (for people of that time, like a letter) or tradition (to tell later people, like a chronicle)? | Remnant: a letter to the king
+- Remnant or tradition? | Remnant: a letter to the king
 
 **Retelling after the Florentine Codex, book 12.** A codex is an old book written by hand. This one is called “Florentine” because it is kept in Florence in Italy. In it Aztecs told their story in Nahuatl, their language. One passage in our words:
 
 When the Spaniards were given the gold, they were very glad. They grabbed it as if they were hungry for gold.
 
-Who reports here, and why? Florentine Codex:
+Source card for the Florentine Codex:
 - Question | Answer
 - What? | Report on how the Spaniards got gold
 - Who? | Aztec witnesses and the Spanish friar Sahagún
 - When? | About 1555 to 1577, decades later
 - For whom? | For Spaniards
 - Why? | Sahagún wanted to understand the culture in order to convert people, that is, make them Christians.
-- Remnant (for people of that time, like a letter) or tradition (to tell later people, like a chronicle)? | Tradition: It was meant to tell later people.
+- Remnant or tradition? | Tradition: It was meant to tell later people.
 
 ### Practice
 
@@ -171,7 +173,7 @@ Now you judge for yourself. First look for evidence, then choose an answer.
 
 ### Exercise quellen-vergleich
 
-- Task: Both sources come from the time of the conquest. What distinguishes them?
+- Task: Both sources report on the conquest. What distinguishes them?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Cortés wrote to the king at once, the Codex arose decades later. – Both have limits: purpose and time gap.

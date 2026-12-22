@@ -49,15 +49,15 @@ Erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom 
 
 Auf dieser Seite lernst du: Was waren Renaissance und Humanismus, und wie veränderte sich dabei das Bild vom Menschen? Dafür brauchst du, was du über die Antike und den Glauben im Mittelalter weißt.
 
-Wann war die Renaissance? Das zeigt der Zeitstrahl.
+Wann war die Renaissance? Das zeigt der Zeitstrahl. Du liest ihn nur, bedienen musst du nichts. Der Balken oben zeigt die großen Zeiten der Geschichte. Beim Zeichen ≈ ist er stark verkürzt. Der dicke Strich darunter zeigt, wann die Renaissance war. Der „Ausschnitt“ vergrößert diese Jahre. Seine Nummern gehören zu den Ereignissen in der Liste.
 
-Interaktiv: Zeitstrahl: die Renaissance von 1350 bis 1550. Eingetragen: 1455 Gutenberg druckt die Bibel, 1486 Pico schreibt seine Rede.
-
-- Aufgabe `bild-unterschied` (unten)
+Interaktiv: Zeitstrahl: die Renaissance von 1350 bis 1550. Eingetragen: 1425 Masaccio malt Bild B, 1486 Pico schreibt seine Rede.
 
 **Merke: Merke: Perspektive**
 
 Bei der Perspektive laufen Linien auf einen Punkt zu, den Fluchtpunkt. Dinge, die weiter hinten sind, malt man kleiner. So wirkt ein flaches Bild wie ein Raum. Im Mittelalter malte man oft anders: mit Gold als Hintergrund, und Wichtiges groß.
+
+- Aufgabe `bild-unterschied` (unten)
 
 ### Was ist neu?
 

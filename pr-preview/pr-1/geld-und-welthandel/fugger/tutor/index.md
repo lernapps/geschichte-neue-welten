@@ -91,18 +91,20 @@ Wie wurde aus dem Handel der Fugger Schritt für Schritt Macht?:
 
 Karl V. kennst du aus dem Kapitel über die Eroberung Amerikas: Er war König von Spanien. 1519 wurde er auch Kaiser. 1523 wartete Fugger noch immer auf sein Geld. Deshalb schrieb er Karl einen Brief. Die „römische Krone“ darin ist die Krone des Kaisers, denn der Kaiser sah sich als Nachfolger der Herrscher im alten Rom. Das Zitat ist in heutiges Deutsch übertragen.
 
+Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+
 > „Es ist bekannt und liegt klar vor Augen, dass Eure Majestät die römische Krone ohne meine Hilfe nicht hätte erlangen können. Ich bitte Euch, mir mein Geld mit Zinsen zurückzugeben.“
 >
 > – Jakob Fugger (echt), Brief an Karl V., 1523
 
-Wer schrieb den Brief, wann, an wen und warum?:
+Quellenkärtchen zu Fuggers Brief:
 - Frage | Antwort
 - Was? | Ein Brief mit einer Forderung an den Kaiser
 - Wer? | Jakob Fugger, Kaufmann und Bankier aus Augsburg
 - Wann? | 1523
 - Für wen? | Für Kaiser Karl V.
 - Warum? | Fugger wollte sein Geld zurück, und zwar mit Zinsen.
-- Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)? | Überrest: Der Brief entstand für einen Menschen von damals, den Kaiser.
+- Überrest oder Tradition? | Überrest: Der Brief entstand für einen Menschen von damals, den Kaiser.
 
 ### Übung
 

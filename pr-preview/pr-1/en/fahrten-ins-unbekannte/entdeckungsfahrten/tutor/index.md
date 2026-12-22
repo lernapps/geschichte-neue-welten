@@ -55,7 +55,7 @@ Interactive: Timeline: the voyages of discovery from 1480 to 1540. Marked: 1492 
 
 Which parts of the world did Europeans get to know through three great voyages? The map shows it.
 
-Choose a point in time. What is new has a thick border. The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
+This is how you use the map: choose a point in time with the buttons above it. Below it are a sentence about it, the legend, which explains the colours and patterns, and the places. What is added has a thick border and the word "new". The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
 
 Interactive: World map with four stages. Before 1492 Europeans know Europe, Africa and Asia. In 1492 Columbus sails west from Spain and lands in the Bahamas. From 1497 to 1499 da Gama sails from Lisbon round the Cape of Good Hope to Calicut in India. From 1519 to 1522 Magellan's fleet sails round the Earth.
 
@@ -81,7 +81,7 @@ Picture: A round medieval map of the world on parchment with many small pictures
 
 Picture: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America. Caption: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the map of the world grew after 1492.
 
-**The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea.
+**The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea. There was no telescope yet.
 
 **Remember: A common mistake**
 
@@ -157,6 +157,6 @@ Columbus did not want to prove that the Earth is round, because educated people 
 - Solution: 1
 - Explanation: Only one ship, the Victoria, came back. The voyage was very dangerous.
 - Typical mistakes and what the app says:
-  - 4: Then almost the whole fleet would have come home. Choose the stage “Magellan” on the map and read the sentence there.
+  - 4: Then almost the whole fleet would have come home. Choose the point in time “1519–1522: Magellan” on the map and read the sentence there.
   - 5: Then no ship would have been lost. Think how dangerous the voyage was.
 - Link: [../?via=tutor#schiffe](../?via=tutor#schiffe)

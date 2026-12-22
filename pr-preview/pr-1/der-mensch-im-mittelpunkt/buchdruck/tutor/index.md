@@ -84,10 +84,10 @@ Gutenberg hat das Drucken nicht erfunden, denn den Holzdruck, das Drucken mit ge
 Der Buchdruck verbreitete Wissen schnell, und heute tut das auch das Internet. Worin unterscheiden sich die beiden? Darauf antwortet die Tabelle.
 
 Buchdruck um 1500 und Internet heute:
-- Frage | Buchdruck um 1500 | Internet heute
-- Wie schnell kommt etwas an? | Tage und Wochen | Sekunden
-- Wer kann veröffentlichen? | Wer eine Druckerei hat oder bezahlt | Fast jeder mit einem Gerät
-- Erfährt man, woher es kommt? | Meist ja: Die Drucker nannten sich oft. | Oft nicht. Man muss nachprüfen.
+- Frage | Druck um 1500 | Internet heute
+- Wie schnell? | Tage, Wochen | Sekunden
+- Wer sendet? | Wer Druck bezahlen kann | Fast alle mit Gerät
+- Von wem? | Oft genannt | Oft unklar. Prüfen!
 
 - Aufgabe `internet-vergleich` (unten)
 

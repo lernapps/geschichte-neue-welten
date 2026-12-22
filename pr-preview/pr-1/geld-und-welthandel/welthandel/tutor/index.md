@@ -47,7 +47,7 @@ Erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien 
 
 Nach den Fahrten über die Ozeane und der Eroberung Amerikas entstand ein Handel rund um die Welt.
 
-Die Karte beantwortet die Frage: Auf welchen Wegen kamen Waren nach Europa, und wohin wurden Menschen verschleppt, also mit Gewalt weggebracht? Wähle einen Zeitpunkt.
+Die Karte beantwortet die Frage: Auf welchen Wegen kamen Waren nach Europa, und wohin wurden Menschen verschleppt, also mit Gewalt weggebracht? Wähle die Zeitpunkte nacheinander: Welche Wege kommen neu dazu?
 
 Interaktiv: Weltkarte mit drei Ständen. Vor 1492: Gewürzhandel von Indien über Land nach Venedig. Um 1600: Gewürze um das Kap, Silber aus Amerika nach Spanien, die Manila-Galeone über den Pazifik. Dreieckshandel: Waren von Europa nach Westafrika, versklavte Menschen nach Amerika, Zucker und Tabak nach Europa.
 
@@ -73,6 +73,8 @@ Zwei Quellen zeigen, was die verschleppten Menschen erleben mussten. Die erste i
 
 Die zweite stammt von Olaudah Equiano. Er hatte die Überfahrt selbst erlebt und schrieb später darüber.
 
+Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+
 Bild: Ein Plakat mit dem Grundriss und Schnitt eines Schiffs. Auf dem Deck und im Schiffsraum sind sehr viele kleine Figuren dicht an dicht eingezeichnet. Bildunterschrift: Plan des Schiffs „Brookes“, 1788. Gegner des Sklavenhandels in Plymouth ließen ihn drucken. Er sollte zeigen, wie eng die Menschen lagen. Es ist also eine Quelle mit einer Absicht.
 
 Bild: Ein aufgeschlagenes Buch. Links ein ovales Porträt eines Mannes in Rock und Halsbinde, der ein Buch in der Hand hält, rechts ein Titelblatt mit englischem Text. Bildunterschrift: Olaudah Equiano: Porträt von 1789 und Titelblatt seiner Lebensgeschichte, hier in der Ausgabe von 1794. Er ließ sich als gebildeter Mann zeigen, damit man ihn ernst nahm.
@@ -81,14 +83,14 @@ Bild: Ein aufgeschlagenes Buch. Links ein ovales Porträt eines Mannes in Rock u
 >
 > – Olaudah Equiano (echt), Die interessante Lebensgeschichte, 1789
 
-Wer berichtet hier, wann, für wen und warum?:
+Quellenkärtchen zu Equianos Bericht:
 - Frage | Antwort
 - Was? | Ein Bericht über die Überfahrt im Schiffsraum eines Sklavenschiffs
 - Wer? | Olaudah Equiano, nach eigenen Angaben in Westafrika geboren, als Kind versklavt, später frei
 - Wann? | Erlebt um 1756, aufgeschrieben 1789
 - Für wen? | Für Leserinnen und Leser in England
 - Warum? | Er wollte zeigen, was Sklaverei bedeutet, und sie beenden helfen.
-- Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)? | Tradition: Die Lebensgeschichte sollte berichten, was er erlebt hatte, auch Späteren.
+- Überrest oder Tradition? | Tradition: Die Lebensgeschichte sollte berichten, was er erlebt hatte, auch Späteren.
 
 ### Übung
 

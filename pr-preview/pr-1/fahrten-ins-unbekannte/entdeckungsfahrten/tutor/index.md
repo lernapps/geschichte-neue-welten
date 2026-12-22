@@ -55,7 +55,7 @@ Interaktiv: Zeitstrahl: Die Entdeckungsfahrten von 1480 bis 1540. Eingetragen: 1
 
 Welche Teile der Welt lernten die Europäer durch drei große Fahrten kennen? Das zeigt die Karte.
 
-Wähle einen Zeitpunkt. Was neu dazukommt, hat einen dicken Rand. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
+So nutzt du die Karte: Wähle mit den Knöpfen darüber einen Zeitpunkt. Darunter stehen ein Satz dazu, die Legende, also die Erklärung der Farben und Muster, und die Orte. Was neu dazukommt, hat einen dicken Rand und den Zusatz „neu“. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
 
 Interaktiv: Weltkarte mit vier Ständen. Vor 1492 kennen Europäer Europa, Afrika und Asien. 1492 segelt Kolumbus von Spanien nach Westen und landet auf den Bahamas. 1497 bis 1499 fährt da Gama von Lissabon um das Kap der Guten Hoffnung nach Calicut in Indien. 1519 bis 1522 umrundet die Flotte Magellans die Erde.
 
@@ -81,7 +81,7 @@ Bild: Eine runde mittelalterliche Weltkarte auf Pergament mit vielen kleinen Bil
 
 Bild: Zwölf Blätter einer großen Weltkarte, nebeneinandergelegt, mit Küsten, Ländern und Randbildern. Ganz im Westen steht ein langer Landstreifen mit dem Namen America. Bildunterschrift: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs die Weltkarte nach 1492.
 
-**Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen.
+**Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen. Ein Fernrohr gab es damals noch nicht.
 
 **Merke: Ein häufiger Irrtum**
 
@@ -157,6 +157,6 @@ Kolumbus wollte nicht beweisen, dass die Erde rund ist, denn das wussten gebilde
 - Lösung: 1
 - Erklärung: Nur ein Schiff, die Victoria, kam zurück. Die Fahrt war sehr gefährlich.
 - Typische Fehler und was die App sagt:
-  - 4: Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Stand „Magellan“ und lies den Satz dazu.
+  - 4: Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Zeitpunkt „1519–1522: Magellan“ und lies den Satz dazu.
   - 5: Dann hätte kein Schiff gefehlt. Bedenke, wie gefährlich die Fahrt war.
 - Link: [../?via=tutor#schiffe](../?via=tutor#schiffe)

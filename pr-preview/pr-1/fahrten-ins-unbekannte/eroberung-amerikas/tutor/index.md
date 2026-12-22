@@ -47,7 +47,7 @@ Beschreiben, wie die Spanier die Reiche der Azteken und Inka eroberten und was d
 
 Nach Kolumbus kamen Eroberer. Du liest hier auch von Gewalt und Tod.
 
-Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle einen Zeitpunkt.
+Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle die Zeitpunkte nacheinander: Was kommt neu dazu?
 
 Interaktiv: Karte von Mittel- und Südamerika mit drei Ständen. Um 1500 das Aztekenreich in Mexiko und das Inkareich in den Anden. 1519 bis 1533 die Wege von Cortés nach Tenochtitlan und von Pizarro nach Cajamarca. Um 1550 Neuspanien und das Vizekönigreich Peru.
 
@@ -61,7 +61,7 @@ Interaktiv: Karte von Mittel- und Südamerika mit drei Ständen. Um 1500 das Azt
 
 **Die Verbündeten.** Die Spanier kehrten mit vielen Verbündeten zurück. Die Tlaxcalteken führten schon lange Krieg gegen die Azteken. Andere wollten keinen Tribut mehr liefern. Sie hofften, die Herrschaft der Azteken loszuwerden.
 
-**Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
+**Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. 1520 breiteten sich die Pocken in Tenochtitlan aus. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
 
 **Das Reich der Inka.** In den Anden suchten Spanier ebenfalls nach Gold. 1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Danach eroberten die Spanier das Inkareich.
 
@@ -75,33 +75,35 @@ Nicht alle Spanier fanden das richtig. Der Mönch Bartolomé de las Casas hatte 
 
 Wie erlebten beide Seiten die Begegnung?
 
+Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+
 **Citlali** (Marktfrau in Tenochtitlan, erfunden): „Fremde mit Pferden sind in der Stadt. Unser Herrscher hat sie empfangen. Niemand weiß, was sie wollen.“
 
 > „Der Marktplatz ist doppelt so groß wie der von Salamanca. Jeden Tag sind dort mehr als sechzigtausend Menschen, die kaufen und verkaufen.“
 >
 > – Hernán Cortés (echt), Zweiter Brief an Karl V., 1520
 
-Wer berichtet hier warum? Cortés:
+Quellenkärtchen zu Cortés’ Brief:
 - Frage | Antwort
 - Was? | Brief über Tenochtitlan und ihren Markt
 - Wer? | Hernán Cortés, spanischer Eroberer
 - Wann? | 1520
 - Für wen? | Für Kaiser Karl V., den König von Spanien
 - Warum? | Er wollte sein Vorgehen rechtfertigen.
-- Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)? | Überrest: ein Brief an den König
+- Überrest oder Tradition? | Überrest: ein Brief an den König
 
 **Nacherzählung nach dem Florentiner Codex, Buch 12.** Ein Codex ist ein altes, von Hand geschriebenes Buch. Dieser heißt so, weil er in Florenz in Italien liegt. Azteken erzählten darin auf Nahuatl, ihrer Sprache. Eine Stelle in unseren Worten:
 
 Als die Spanier das Gold bekamen, freuten sie sich sehr. Sie griffen danach, als hätten sie Hunger auf Gold.
 
-Wer berichtet hier warum? Florentiner Codex:
+Quellenkärtchen zum Florentiner Codex:
 - Frage | Antwort
 - Was? | Bericht, wie die Spanier Gold bekamen
 - Wer? | Aztekische Zeugen und der spanische Mönch Sahagún
 - Wann? | Etwa 1555 bis 1577, Jahrzehnte später
 - Für wen? | Für Spanier
 - Warum? | Sahagún wollte die Kultur verstehen, um zu bekehren, also Menschen zu Christen zu machen.
-- Überrest (für Menschen von damals, wie ein Brief) oder Tradition (sollte Späteren berichten, wie eine Chronik)? | Tradition: Er sollte Späteren berichten.
+- Überrest oder Tradition? | Tradition: Er sollte Späteren berichten.
 
 ### Übung
 
@@ -171,7 +173,7 @@ Jetzt urteilst du selbst. Suche zuerst Belege und wähle dann eine Antwort.
 
 ### Aufgabe quellen-vergleich
 
-- Aufgabe: Beide Quellen stammen aus der Zeit der Eroberung. Was unterscheidet sie?
+- Aufgabe: Beide Quellen berichten über die Eroberung. Was unterscheidet sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Cortés schrieb sofort an den König, der Codex entstand Jahrzehnte später. – Beide haben Grenzen: Absicht und zeitlicher Abstand.

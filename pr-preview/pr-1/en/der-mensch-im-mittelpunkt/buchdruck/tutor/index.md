@@ -85,9 +85,9 @@ Printing spread knowledge fast, and today the internet does so too. How do the t
 
 Printing around 1500 and the internet today:
 - Question | Printing around 1500 | Internet today
-- How fast does it arrive? | Days and weeks | Seconds
-- Who can publish? | Those who own or pay a print shop | Almost anyone with a device
-- Can you tell where it comes from? | Mostly yes: printers often named themselves. | Often not. You have to check.
+- How fast? | Days and weeks | Seconds
+- Who sends? | Who can pay for print | Almost all with a device
+- From whom? | Often named | Often unclear. Check!
 
 - Exercise `internet-vergleich` (below)
 

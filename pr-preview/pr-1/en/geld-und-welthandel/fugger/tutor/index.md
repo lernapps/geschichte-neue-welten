@@ -91,18 +91,20 @@ How did the Fuggers' trade turn into power step by step?:
 
 You know Charles V from the chapter about the conquest of the Americas: he was King of Spain. In 1519 he also became emperor. In 1523 Fugger was still waiting for his money. That is why he wrote Charles a letter. The "Roman crown" in it is the emperor's crown, because the emperor saw himself as the successor of the rulers of ancient Rome. The quotation is rendered in today's language.
 
+The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
+
 > "It is well known and plain to see that Your Majesty could not have gained the Roman crown without my help. I ask you to give me back my money with interest."
 >
 > – Jakob Fugger (real), Letter to Charles V, 1523
 
-Who wrote the letter, when, to whom and why?:
+Source card for Fugger's letter:
 - Question | Answer
 - What? | A letter with a demand to the emperor
 - Who? | Jakob Fugger, merchant and banker from Augsburg
 - When? | 1523
 - For whom? | For Emperor Charles V
 - Why? | Fugger wanted his money back, with interest.
-- Remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)? | Remnant: The letter was made for a person of that time, the emperor.
+- Remnant or tradition? | Remnant: The letter was made for a person of that time, the emperor.
 
 ### Practice
 

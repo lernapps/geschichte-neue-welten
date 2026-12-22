@@ -47,7 +47,7 @@ An Beispielen wie Leonardo da Vinci oder Kopernikus zeigen, wie Kunst und Wissen
 
 Auf dieser Seite lernst du: Wie gingen Kunst und Wissenschaft in der Renaissance neue Wege? Du baust auf der Seite „Renaissance und Humanismus“ auf: Der Mensch rückte in den Mittelpunkt. Deshalb wollte er auch selbst beobachten und nachfragen.
 
-Zuerst ein Rätsel. Die Zeichnung beantwortet die Frage: Wie kann der Himmel geordnet sein? Was steht jeweils in der Mitte?
+Zuerst ein Rätsel. Das Schaubild beantwortet die Frage: Wie kann der Himmel geordnet sein? Links und rechts siehst du je ein Schaubild. Die Kreise sind Bahnen. Gelb ist die Sonne, Blau die Erde, die anderen Punkte sind weitere Planeten. Die Nummern 1 und 2 sind unter dem Bild erklärt. Du musst nichts bedienen. Was steht jeweils in der Mitte?
 
 Bild: Zeichnung zweier Weltbilder auf dunklem Grund. Marke 1: die Erde in der Mitte links, die Sonne kreist um sie. Marke 2: die Sonne in der Mitte rechts, die Erde kreist um sie. Bildunterschrift: Links das alte Weltbild (Erde in der Mitte), rechts das Weltbild des Kopernikus (Sonne in der Mitte). Beschriftungen: 1 Alt: Die Erde steht still in der Mitte., 2 Kopernikus: Die Sonne steht in der Mitte, die Erde kreist.
 

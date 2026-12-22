@@ -49,15 +49,15 @@ Explain what the Renaissance and humanism were and how the view of humans change
 
 On this page you learn: What were the Renaissance and humanism, and how did the view of humans change with them? For this you need what you know about antiquity and about faith in the Middle Ages.
 
-When was the Renaissance? The timeline shows it.
+When was the Renaissance? The timeline shows it. You only read it, there is nothing to operate. The bar at the top shows the great periods of history. At the sign ≈ it is strongly shortened. The thick line below shows when the Renaissance was. The "Close-up" enlarges these years. Its numbers belong to the events in the list.
 
-Interactive: Timeline: the Renaissance from 1350 to 1550. Marked: 1455 Gutenberg prints the Bible, 1486 Pico writes his speech.
-
-- Exercise `bild-unterschied` (below)
+Interactive: Timeline: the Renaissance from 1350 to 1550. Marked: 1425 Masaccio paints picture B, 1486 Pico writes his speech.
 
 **Remember: Remember: perspective**
 
 With perspective, lines run to one point, the vanishing point. Things that are further back are painted smaller. So a flat picture looks like a room. In the Middle Ages people often painted differently: with a gold background and important things big.
+
+- Exercise `bild-unterschied` (below)
 
 ### What is new?
 

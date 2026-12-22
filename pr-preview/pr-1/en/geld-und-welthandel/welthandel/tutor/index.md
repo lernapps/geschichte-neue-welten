@@ -47,7 +47,7 @@ Explain how after 1492 trade routes arose between Europe, America, Africa and As
 
 After the voyages across the oceans and the conquest of the Americas, trade around the world arose.
 
-The map answers the question: By which routes did goods come to Europe, and where were people carried off to, that is, taken away by force? Choose a point in time.
+The map answers the question: By which routes did goods come to Europe, and where were people carried off to, that is, taken away by force? Choose the points in time one after another: Which routes are added?
 
 Interactive: World map with three stages. Before 1492: spice trade from India over land to Venice. About 1600: spices round the Cape, silver from the Americas to Spain, the Manila galleon across the Pacific. Triangular trade: goods from Europe to West Africa, enslaved people to the Americas, sugar and tobacco to Europe.
 
@@ -73,6 +73,8 @@ Two sources show what the abducted people had to live through. The first is hard
 
 The second comes from Olaudah Equiano. He had lived through the crossing himself and later wrote about it.
 
+The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
+
 Picture: A poster with the plan and section of a ship. On the deck and in the hold very many small figures are drawn packed close together. Caption: Plan of the ship "Brookes", 1788. Opponents of the slave trade in Plymouth had it printed. It was meant to show how tightly people lay. So it is a source with a purpose.
 
 Picture: An open book. On the left an oval portrait of a man in a coat and neckcloth holding a book in his hand, on the right a title page with English text. Caption: Olaudah Equiano: portrait of 1789 and title page of his life story, here in the edition of 1794. He had himself shown as an educated man so that people would take him seriously.
@@ -81,14 +83,14 @@ Picture: An open book. On the left an oval portrait of a man in a coat and neckc
 >
 > – Olaudah Equiano (real), The Interesting Narrative, 1789
 
-Who is reporting here, when, for whom and why?:
+Source card for Equiano's report:
 - Question | Answer
 - What? | A report on the crossing in the hold of a slave ship
 - Who? | Olaudah Equiano, by his own account born in West Africa, enslaved as a child, later free
 - When? | Experienced about 1756, written down in 1789
 - For whom? | For readers in England
 - Why? | He wanted to show what slavery means and to help end it.
-- Remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)? | Tradition: The life story was meant to tell what he had lived through, also to later people.
+- Remnant or tradition? | Tradition: The life story was meant to tell what he had lived through, also to later people.
 
 ### Practice
 
