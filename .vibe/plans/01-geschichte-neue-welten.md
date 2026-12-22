@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 2
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 11 }
 ---
 
 # Plan: geschichte-neue-welten, first version

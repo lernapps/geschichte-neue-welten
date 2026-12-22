@@ -6,8 +6,24 @@ title:
   en: "New worlds: Renaissance, printing and voyages of discovery"
 intro:
   de: |
-    Um 1500 verändert sich das Bild, das Menschen von sich und von der Welt haben. Sie entdecken die Antike neu, verbreiten Wissen mit dem Buchdruck, fahren über die Ozeane und erobern fremde Länder. In drei Kapiteln gehst du dem nach. Auf jeder Seite siehst du Quellen, Karten und Bilder und übst, sie zu lesen.
+    Um 1500 ändert sich, wie Menschen sich selbst und die Welt sehen. Gelehrte entdecken die Antike neu. Der Buchdruck verbreitet ihr Wissen schnell.
+
+    Zur selben Zeit fahren Europäer über die Ozeane, weil sie neue Seewege zu Gewürzen und anderen Schätzen suchen. Dabei erobern sie fremde Länder. Kaufleute verdienen am Handel rund um die Welt, und manche werden dadurch sehr mächtig.
+
+    In drei Kapiteln gehst du diesen Veränderungen nach. Auf jeder Seite übst du, Quellen, Karten oder Bilder zu lesen.
   en: |
-    Around 1500 the picture that people have of themselves and of the world changes. They rediscover antiquity, spread knowledge with the printing press, sail across the oceans and conquer foreign lands. You follow this in three chapters. On every page you see sources, maps and pictures and practise reading them.
+    Around 1500 the way people see themselves and the world changes. Scholars rediscover antiquity. The printing press spreads their knowledge fast.
+
+    At the same time Europeans sail across the oceans because they are looking for new sea routes to spices and other treasures. In doing so they conquer foreign lands. Merchants earn money from trade around the world, and some become very powerful through it.
+
+    You follow these changes in three chapters. On every page you practise reading sources, maps or pictures.
+scope:
+  out:
+    - de: Reformation, Martin Luther und die Glaubenskriege
+      en: The Reformation, Martin Luther and the wars of religion
+    - de: Absolutismus, Aufklärung und Französische Revolution
+      en: Absolutism, the Enlightenment and the French Revolution
+    - de: Industrialisierung und die Zeit danach
+      en: Industrialisation and the time after it
 languages: [de, en]
 chapters: [der-mensch-im-mittelpunkt, fahrten-ins-unbekannte, geld-und-welthandel]

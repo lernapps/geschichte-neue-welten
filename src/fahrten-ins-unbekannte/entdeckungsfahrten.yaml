@@ -7,6 +7,9 @@ description:
   en: Why Europeans such as Columbus set out on voyages and what helped them.
 competencies:
   - entdeckungsfahrten
+scope:
+  de: "Europäer fuhren um 1500 über die Ozeane. Kaufleute wollten Gewürze, Seide und Gold ohne Zwischenhändler, die Könige von Portugal und Spanien wollten Geld und Macht und bezahlten die Fahrten, Kirche und Könige wollten den christlichen Glauben verbreiten, Seefahrer suchten Ruhm, Reichtum und Neues. Kolumbus fuhr mit Geld von Spaniens Königin und König, da Gama für Portugals König um den Gewürzhandel, Magellan für Spaniens König westwärts zu den Gewürzinseln, weil Portugal den Weg um Afrika beherrschte. Kompass, Karavelle, Seekarten und Astrolabium halfen. Kolumbus erreichte 1492 Amerika und hielt es für Indien, da Gama erreichte 1498 Indien um Afrika herum, Magellans Flotte brach 1519 mit fünf Schiffen auf und umrundete bis 1522 als erste die Erde, nur ein Schiff kam zurück. Dass die Erde rund ist, war Gelehrten längst bekannt."
+  en: "Around 1500 Europeans sailed across the oceans. Merchants wanted spices, silk and gold without middlemen, the kings of Portugal and Spain wanted money and power and paid for the voyages, the church and the kings wanted to spread the Christian faith, sailors looked for fame, riches and new things. Columbus sailed with money from Spain's queen and king, da Gama for Portugal's king to gain the spice trade, Magellan for Spain's king westward to the Spice Islands, because Portugal controlled the route round Africa. Compass, caravel, sea charts and astrolabe helped. Columbus reached the Americas in 1492 and took them for India, da Gama reached India round Africa in 1498, Magellan's fleet set out in 1519 with five ships and was the first to sail round the Earth by 1522, only one ship came back. Scholars had long known that the Earth is round."
 blocks:
   - type: section
     id: einstieg
@@ -16,18 +19,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Leitfrage dieses Kapitels: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
+          de: |
+            **Leitfrage dieses Kapitels: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
 
+            Hier lernst du, warum Europäer um 1500 über die Ozeane fuhren und was ihnen dabei half.
 
-            Auf dieser Seite lernst du: Warum sind Europäer um 1500 über die Ozeane gefahren, und was half ihnen dabei? Das Bild vom Menschen im Mittelpunkt aus dem ersten Kapitel gehört dazu: Man wollte die Welt erforschen und nutzen.
+            Wann fanden die großen Fahrten statt? Das zeigt der Zeitstrahl.
+          en: |
+            **Key question of this chapter: Who gained from the voyages into the unknown, and who paid the price?**
 
-            "
-          en: "**Key question of this chapter: Who gained from the voyages into the unknown, and who paid the price?**
+            Here you learn why Europeans sailed across the oceans around 1500 and what helped them.
 
-
-            On this page you learn: Why did Europeans sail across the oceans around 1500, and what helped them? The idea of humans at the centre from the first chapter is part of it: People wanted to explore the world and make use of it.
-
-            "
+            When did the great voyages take place? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -82,6 +85,9 @@ blocks:
             heute:
               de: heute
               en: today
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             vChr:
               de: v. Chr.
               en: BC
@@ -96,14 +102,14 @@ blocks:
           en: "Timeline: the voyages of discovery from 1480 to 1540. Marked: 1492 Columbus reaches America, 1498 da Gama reaches India, 1519 Magellan's fleet sets out."
       - type: text
         text:
-          de:
-            "Die Karte zeigt, was die Europäer vor 1492 von der Welt kannten und wie sich das bei drei Fahrten änderte. Wähle einen Zeitpunkt. Was neu dazukommt, hat einen dicken Rand. Die Wege sind schmale Bänder, die Linien sind nur grob gezeichnet.
+          de: |
+            Welche Teile der Welt lernten die Europäer durch drei große Fahrten kennen? Das zeigt die Karte.
 
-            "
-          en:
-            "The map shows what Europeans knew of the world before 1492 and how that changed with three voyages. Choose a point in time. What is new has a thick border. The routes are narrow bands, drawn only roughly.
+            Wähle einen Zeitpunkt. Was neu dazukommt, hat einen dicken Rand. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
+          en: |
+            Which parts of the world did Europeans get to know through three great voyages? The map shows it.
 
-            "
+            Choose a point in time. What is new has a thick border. The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -206,14 +212,26 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Europäer wollten **Gewürze** wie Pfeffer. Dazu wollten sie Seide und Gold aus Asien. Auf dem Landweg war die Ware teuer, denn viele Zwischenhändler verdienten mit. Portugal und Spanien suchten deshalb einen **Seeweg** nach Indien. Dazu kamen Neugier, der Wunsch, den christlichen Glauben zu verbreiten, und die Macht der Könige.
+          de: |
+            **Die Kaufleute: Waren aus Asien.** Europäer wollten **Gewürze** wie Pfeffer, außerdem Seide und Gold aus Asien. Auf dem Landweg waren die Waren teuer, weil viele Zwischenhändler daran verdienten: Händler, die Waren kaufen und teurer weiterverkaufen. Wer sie selbst holte, konnte deshalb viel Geld verdienen.
 
-            "
-          en:
-            "Europeans wanted **spices** such as pepper. They also wanted silk and gold from Asia. Goods were expensive on the land route, because many middlemen took a share. Portugal and Spain therefore looked for a **sea route** to India. There were also curiosity, the wish to spread the Christian faith and the power of kings.
+            **Die Könige: Geld und Macht.** Die Könige von Portugal und Spanien wollten reicher und mächtiger werden. Deshalb ließen sie einen **Seeweg** nach Asien suchen.
 
-            "
+              **Wer bezahlte?** Spaniens Königin Isabella und König Ferdinand halfen Kolumbus, weil sie einen kurzen Weg nach Asien wollten. Portugals König schickte da Gama, um selbst mit Gewürzen zu handeln. Magellan fuhr für den König von Spanien. Er sollte im Westen einen Weg zu den Gewürzinseln finden, weil Portugal den Weg um Afrika beherrschte.
+
+              **Die Kirche: neue Christen.** Auch der Glaube trieb die Europäer an. Kirche und Könige wollten das Christentum verbreiten, weil sie überzeugt waren: Nur Christen kommen nach dem Tod zu Gott.
+
+            **Die Seefahrer: Ruhm und Neugier.** Seefahrer wie Kolumbus wollten Neues finden. Sie hofften auch auf Ruhm und Reichtum. Weil eine Flotte teuer war, baten sie Könige um Geld.
+          en: |
+            **The merchants: goods from Asia.** Europeans wanted **spices** such as pepper, and also silk and gold from Asia. On the land route the goods were expensive because many middlemen took a share: traders who buy goods and sell them on at a higher price. Whoever fetched them directly could therefore earn a lot of money.
+
+            **The kings: money and power.** The kings of Portugal and Spain wanted to become richer and more powerful. So they had people look for a **sea route** to Asia.
+
+              **Who paid?** Queen Isabella and King Ferdinand of Spain helped Columbus because they wanted a short route to Asia. Portugal's king sent da Gama in order to trade in spices himself. Magellan sailed for the king of Spain. He was to find a way west to the Spice Islands, because Portugal controlled the route round Africa.
+
+              **The church: new Christians.** Faith drove the Europeans too. The church and the kings wanted to spread Christianity because they were convinced that only Christians come to God after death.
+
+            **The sailors: fame and curiosity.** Sailors such as Columbus wanted to find new things. They also hoped for fame and riches. But a fleet was expensive, so they asked kings for money.
       - type: definition
         term:
           de: Gewürze
@@ -228,6 +246,12 @@ blocks:
         explanation:
           de: Ein Weg über das Meer von einem Ort zu einem anderen.
           en: A way over the sea from one place to another.
+      - type: text
+        text:
+          de: |
+            Wie stellten sich Europäer die Welt vor, und wie änderte sich das nach 1492? Das zeigen die beiden Weltkarten.
+          en: |
+            How did Europeans picture the world, and how did this change after 1492? The two world maps show it.
       - type: figure
         image: images/hereford-mappa-mundi.jpg
         alt:
@@ -246,8 +270,8 @@ blocks:
           de: Zwölf Blätter einer großen Weltkarte, nebeneinandergelegt, mit Küsten, Ländern und Randbildern. Ganz im Westen steht ein langer Landstreifen mit dem Namen America.
           en: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America.
         caption:
-          de: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs das Weltbild nach 1492.
-          en: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the view of the world grew after 1492.
+          de: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs die Weltkarte nach 1492.
+          en: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the map of the world grew after 1492.
         source:
           de: Library of Congress, über Wikimedia Commons
           en: Library of Congress, via Wikimedia Commons
@@ -255,23 +279,21 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
-          de:
-            "Fahrten über das offene Meer waren nur mit neuer Technik möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das gegen den Wind kreuzen kann. Seekarten und das **Astrolabium** helfen, den Ort auf dem Meer zu bestimmen.
-
-            "
-          en:
-            "Voyages across the open sea were only possible with new technology. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can sail against the wind. Sea charts and the **astrolabe** help to find a position at sea.
-
-            "
+          de: |
+            **Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen.
+          en: |
+            **The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea.
       - type: note
         title:
-          de: Merke
-          en: Remember
+          de: Ein häufiger Irrtum
+          en: A common mistake
         blocks:
           - type: text
             text:
-              de: Kolumbus wollte nicht beweisen, dass die Erde rund ist. Das wussten gebildete Menschen längst. Er wollte auf dem Westweg nach Indien. Er schätzte die Erde zu klein und stieß auf Amerika, wo schon Menschen lebten. Bis zu seinem Tod glaubte er, in Indien gewesen zu sein.
-              en: Columbus did not want to prove that the Earth is round. Educated people had known that for a long time. He wanted to reach India by sailing west. He thought the Earth was smaller than it is and came upon the Americas, where people already lived. Until his death he believed he had been in India.
+              de: |
+                Kolumbus wollte nicht beweisen, dass die Erde rund ist, denn das wussten gebildete Menschen längst. Er wollte nach Westen segeln und so Indien erreichen. Weil er die Erde für zu klein hielt, hielt er das neue Land für Indien. In Wahrheit war er in Amerika, wo schon lange Menschen lebten. Bis zu seinem Tod glaubte er, in Indien gewesen zu sein.
+              en: |
+                Columbus did not want to prove that the Earth is round, because educated people had long known that. He wanted to sail west and reach India that way. Because he thought the Earth was smaller than it is, he took the new land for India. In fact he was in the Americas, where people had been living for a long time. Until his death he believed he had been in India.
   - type: section
     id: uebung
     title:
@@ -285,29 +307,29 @@ blocks:
           en: Why did Portugal and Spain look for a sea route to India?
         options:
           - text:
-              de: Der Landweg war teuer, weil viele Zwischenhändler mitverdienten.
-              en: The land route was expensive because many middlemen took a share.
+              de: "Die Waren verdarben auf dem Landweg, weil die Reise viel zu lange dauerte."
+              en: "The goods went bad on the land route because the journey took far too long."
+            correct: false
+            info:
+              de: "Gewürze waren getrocknet. Das Problem war der hohe Preis."
+              en: "Spices were dried. The problem was the high price."
+          - text:
+              de: "Der Landweg war teuer, weil viele Zwischenhändler an den Waren mitverdienten."
+              en: "The land route was expensive because many middlemen took a share of the goods."
             correct: true
             info:
-              de: Ein eigener Seeweg sparte die Zwischenhändler.
-              en: A sea route of their own cut out the middlemen.
+              de: "Ein eigener Seeweg sparte die Zwischenhändler."
+              en: "A sea route of their own cut out the middlemen."
           - text:
-              de: Der Landweg war gesperrt, weil die Kirche Handel mit Asien verbot.
-              en: The land route was closed because the church banned trade with Asia.
+              de: "Europa war zu voll geworden, und die Könige suchten in Indien Land für Siedler."
+              en: "Europe had become too crowded, and the kings sought land for settlers in India."
             correct: false
             info:
-              de: Die Kirche verbot den Handel nicht. Er war nur teuer.
-              en: The church did not ban the trade. It was just expensive.
-          - text:
-              de: Europa war zu klein geworden, und man suchte Land für Siedler.
-              en: Europe had become too small, and people looked for land for settlers.
-            correct: false
-            info:
-              de: Es ging um Handel, Glauben und Macht, nicht um Siedlungsland.
-              en: It was about trade, faith and power, not land for settlers.
+              de: "Es ging um Handel, Glauben und Macht, nicht um Siedlungsland."
+              en: "It was about trade, faith and power, not land for settlers."
         explanation:
-          de: Gewürze und Seide waren auf dem Landweg teuer.
-          en: Spices and silk were expensive on the land route.
+          de: Gewürze und Seide waren auf dem Landweg teuer, deshalb suchte man einen eigenen Weg über das Meer.
+          en: Spices and silk were expensive on the land route, so people looked for their own way over the sea.
       - type: multiple-choice
         id: hilfen
         text:
@@ -326,8 +348,8 @@ blocks:
               en: The caravel
             correct: true
             info:
-              de: Das Schiff ist schnell und kann gegen den Wind kreuzen.
-              en: The ship is fast and can sail against the wind.
+              de: Das Schiff ist schnell und kommt auch bei Gegenwind im Zickzack voran.
+              en: The ship is fast and can zigzag forward even against the wind.
           - text:
               de: Das Astrolabium
               en: The astrolabe
@@ -370,8 +392,10 @@ blocks:
               de: Sie umrundet als erste die Erde.
               en: It is the first to sail round the Earth.
         distractors:
-          - de: Sie entdeckt Australien.
-            en: It discovers Australia.
+          - de: Er beweist als Erster, dass die Erde rund ist.
+            en: He is the first to prove that the Earth is round.
+          - de: Er findet einen neuen Landweg nach Indien.
+            en: He finds a new land route to India.
         explanation:
           de: Kolumbus fuhr nach Westen, da Gama nach Osten um Afrika, Magellans Flotte rund um die Erde.
           en: Columbus sailed west, da Gama east round Africa, Magellan's fleet right round the Earth.
@@ -412,8 +436,8 @@ blocks:
         mistakes:
           - answer: 4
             message:
-              de: Dann wäre fast die ganze Flotte heimgekehrt. Lies noch einmal den Satz unter der Karte.
-              en: Then almost the whole fleet would have come home. Read the sentence under the map again.
+              de: Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Stand „Magellan“ und lies den Satz dazu.
+              en: Then almost the whole fleet would have come home. Choose the stage “Magellan” on the map and read the sentence there.
           - answer: 5
             message:
               de: Dann hätte kein Schiff gefehlt. Bedenke, wie gefährlich die Fahrt war.

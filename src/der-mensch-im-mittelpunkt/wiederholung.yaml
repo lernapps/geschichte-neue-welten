@@ -5,10 +5,14 @@ title:
 recap:
   - geschichte/erbe-der-antike
   - geschichte/glaube-im-mittelalter
+scope:
+  de: "Die Seite wiederholt, dass Spuren der griechischen und römischen Antike in unserer Kultur zu finden sind, etwa in Wörtern, Säulen und Ideen der Demokratie, und dass Glaube und Kirche im Mittelalter den Alltag, die Bildung und das Bild von der Welt prägten."
+  en: "The page repeats that traces of Greek and Roman antiquity can be found in our culture, for example in words, columns and ideas of democracy, and that faith and church shaped daily life, education and the view of the world in the Middle Ages."
 blocks:
   - type: text
     text:
-      de: "Kannst du das schon? Du brauchst es für dieses Kapitel.
+      de:
+        "Kannst du das schon? Um 1500 entdeckten Menschen die Antike neu und dachten anders als im Mittelalter. Deshalb brauchst du für dieses Kapitel zwei Dinge.
 
 
         **Erbe der Antike:** Ich kann Spuren der griechischen und römischen Antike in unserer Kultur zeigen, zum Beispiel in Sprache, Bauwerken, Recht und Politik. Beispiel: Viele Wörter, Säulen an Gebäuden und Ideen der Demokratie kommen aus der Antike.
@@ -17,7 +21,8 @@ blocks:
         **Glaube und Kirche im Mittelalter:** Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten. Beispiel: Die Kirche prägte den Alltag, die Bildung und das Bild von der Welt. Gelehrte waren oft Geistliche.
 
         "
-      en: "Can you do this already? You need it for this chapter.
+      en:
+        "Can you do this already? Around 1500 people rediscovered antiquity and thought differently from the Middle Ages. So you need two things for this chapter.
 
 
         **The legacy of antiquity:** I can show traces of Greek and Roman antiquity in our culture, for example in language, buildings, law and politics. Example: Many words, columns on buildings and ideas of democracy come from antiquity.

@@ -20,7 +20,7 @@ Kapitel 3 `geld-und-welthandel`: `fugger` (fugger), `welthandel` (welthandel). R
 
 ## Content structure
 
-Abschnitts-ids: `einstieg` (Ziel in Kinderworten, bei der ersten Seite eines Kapitels die Leitfrage und die `ZeitstrahlAnzeige`, Karte oder Bild), `erklaerung` (kurzer Text, Definitionen), `quelle` (Zitat mit Quellenkärtchen als `table`, `rowHeaders`, Zeilen Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?), `uebung` (Pflichtübungen), `heute` (Gegenwartsbezug), `urteil` (am Kapitelende: Belege als `multiple-choice`, Urteil als `single-choice`, dieselbe Leitfrage wie am Anfang). Seiten höchstens 350 Wörter Text. `ordering` ohne Zahl in den Optionen.
+Abschnitts-ids: `einstieg` (Ziel in Kinderworten, bei der ersten Seite eines Kapitels die Leitfrage und die `ZeitstrahlAnzeige`, Karte oder Bild), `erklaerung` (kurzer Text, Definitionen), `quelle` (Zitat mit Quellenkärtchen als `table`, `rowHeaders`, Zeilen Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?), `uebung` (Pflichtübungen), `heute` (Gegenwartsbezug), `urteil` (am Kapitelende: Belege als `multiple-choice`, Urteil als `single-choice`, dieselbe Leitfrage wie am Anfang). Seiten um 400 Wörter Text; deutlich längere kürzen oder klarer teilen. `ordering` ohne Zahl in den Optionen.
 
 ## Terminology
 
@@ -47,3 +47,8 @@ Eigene Übersetzungen oder Nacherzählungen, sinngemäß und gekennzeichnet: Pic
 - Wege auf dem Meer brauchen `meer: true`, sonst beschneidet die Karte sie auf das Land.
 - Mehr als vier Textblöcke hintereinander (auch Definitionen) meldet `explainer-text-load`; eine Karte, ein Bild oder eine Übung dazwischen setzen.
 - Eine Datei in `src/data/`, die keine Seite nutzt, bricht den Build.
+- Sprache (Nachtrag 6): Wolf Schneider; Zusammenhänge und Motive ausschreiben, ein Gedanke je Absatz; vor Tabelle, Karte, Schaubild und Zeitstrahl ein Satz, welche Frage sie beantworten; „Darstellung“ nur neben einer Quelle.
+- Quellenkärtchen, ein Test für alle Kapitel: „Überrest“ entstand für Menschen von damals (Brief, Rechnung), „Tradition“ sollte Späteren berichten (Chronik, Lebensgeschichte).
+- Einfachwahl mischt die App nicht: die richtige Option steht an wechselnden Stellen. Keine reine Rechenaufgabe, keine absurden Ablenker.
+- Kapitel mit mehreren Gruppen und eigenen Interessen (2 und 3) enden mit einer offenen Aufgabe (Lage und Motive, mit Musterantwort und `scope`). Deshalb hat jede Seite `scope` und `app.yaml` `scope.out`.
+- Die Textmenge liegt auf einigen Seiten über 350 Wörtern (Hinweis `explainer-text-load`), weil die Zusammenhänge ausgeschrieben sind.

@@ -7,6 +7,9 @@ description:
   en: Explain how Gutenberg's printing press changed the spread of knowledge and opinions.
 competencies:
   - buchdruck
+scope:
+  de: "Vor 1450 wurden Bücher monatelang von Hand abgeschrieben und waren teuer. Um 1450 entwickelte Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Metall-Lettern: Lettern gießen, zum Satz zusammensetzen, einfärben, in der Presse aufs Papier drücken; die Gutenberg-Bibel entstand um 1455. Holzdruck gab es schon, in Korea druckte man früher mit Metall-Lettern. Druckereien verdienten mit Büchern und Flugblättern; Gedrucktes wurde billiger, mehr Menschen lasen, Wissen und Meinungen verbreiteten sich schneller. Vergleich mit dem Internet: beide verbreiten schnell, bei beiden muss man prüfen. Leitfrage des Kapitels: neu waren das Bild vom Menschen und das eigene Beobachten und Nachfragen; der Buchdruck verbreitete diese Ideen schnell."
+  en: "Before 1450 books were copied by hand over months and were expensive. Around 1450 Johannes Gutenberg developed printing with movable metal type in Mainz: cast the type, set the page, ink it, press it onto paper; the Gutenberg Bible was made around 1455. Woodblock printing already existed, and in Korea people had printed with metal type earlier. Print shops earned money with books and leaflets; printed things became cheaper, more people read, knowledge and opinions spread faster. Comparison with the internet: both spread things fast, and with both you have to check. Key question of the chapter: new were the view of humans and observing and asking for oneself; printing spread these ideas fast."
 blocks:
   - type: section
     id: einstieg
@@ -16,28 +19,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der ersten Seite auf: Menschen wollten wissen und lesen.
+          de: |
+            Auf dieser Seite lernst du: Wie funktionierte Gutenbergs Buchdruck, und was veränderte er? Du baust auf der Seite „Renaissance und Humanismus“ auf: Die Humanisten wollten, dass viele Menschen sich bilden. Dafür brauchte man Bücher.
 
+            Wie entsteht eine gedruckte Seite? Ammans Holzschnitt zeigt eine Druckerei. Das Drucken hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall. Man setzt sie zu Zeilen zusammen. Man streicht Farbe darauf. Man drückt in der Presse ein Blatt Papier darauf. Dann ist das Blatt bedruckt.
+          en: |
+            On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the page 'Renaissance and humanism': The humanists wanted many people to get an education. For that, books were needed.
 
-            Ammans Holzschnitt zeigt eine Druckerei. Der Druck hat fünf Schritte: Man gießt Buchstaben (Lettern) aus Metall, setzt sie zu Zeilen zusammen, färbt sie mit Farbe ein, drückt in der Presse ein Blatt Papier darauf und hat dann das bedruckte Blatt.
-
-            "
-          en:
-            "On this page you learn: How did Gutenberg's printing press work, and what did it change? You build on the first page: People wanted to know and to read.
-
-
-            Amman's woodcut shows a print shop. Printing has five steps: Letters (type) are cast from metal, set together in lines, inked, a sheet of paper is pressed onto them in the press, and then you have the printed sheet.
-
-            "
+            How is a printed page made? Amman's woodcut shows a print shop. Printing has five steps: Letters (type) are cast from metal. They are set together in lines. Ink is spread on them. A sheet of paper is pressed onto them in the press. Then the sheet is printed.
       - type: figure
         image: images/buchdrucker-amman-1568.jpg
         alt:
           de: Ein Holzschnitt einer Druckerwerkstatt. Links setzt ein Mann Buchstaben in Zeilen, rechts färbt einer den Satz ein, ein anderer bedient die Presse.
           en: A woodcut of a print shop. On the left a man sets letters in lines, on the right one inks the type and another works the press.
         caption:
-          de: "Holzschnitt von Jost Amman, 1568: Eine Druckerei. Hier arbeiten Setzer, Drucker und Presse zusammen. Das Bild ist eine Darstellung aus späterer Zeit, nicht aus Gutenbergs Werkstatt."
-          en: "Woodcut by Jost Amman, 1568: A print shop. Typesetter, printer and press work together. The picture shows a later time, not Gutenberg's workshop."
+          de: "Holzschnitt von Jost Amman, 1568: Eine Druckerei. Der Setzer setzt die Buchstaben, andere färben sie ein und bedienen die Presse. Das Bild entstand später und zeigt nicht Gutenbergs Werkstatt."
+          en: "Woodcut by Jost Amman, 1568: A print shop. The typesetter sets the letters, others ink them and work the press. The picture was made later and does not show Gutenberg's workshop."
         source:
           de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
           en: Wikimedia Commons, reproduction of a public-domain work
@@ -51,27 +48,25 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Vor 1450 schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate und kostete viel. Um 1450 entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Die zusammengesetzte Seite heißt **Satz**. Man konnte die Buchstaben immer wieder neu zusammensetzen. Seine berühmte Bibel entstand um 1455.
+          de: |
+            **Vor 1450** schrieben Mönche und Schreiber Bücher von Hand ab. Das dauerte Monate. Deshalb waren Bücher teuer, und nur wenige Menschen besaßen welche.
 
+            **Um 1450** entwickelte **Johannes Gutenberg** in Mainz den **Buchdruck mit beweglichen Lettern**. Er wollte viele Bücher schneller herstellen und verkaufen. Jeder Buchstabe, eine **Letter**, war ein kleines Stück Metall. Man setzte die Lettern zu einer Seite zusammen, dem **Satz**. Danach konnte man sie für neue Seiten wieder verwenden. Gutenbergs berühmte Bibel entstand um 1455.
 
-            Danach gab es bald in vielen Städten Druckereien. Bücher und Flugblätter wurden billiger. Mehr Menschen konnten lesen. Wissen und Meinungen verbreiteten sich schneller als je zuvor.
+            **Danach** entstanden bald in vielen Städten Druckereien, weil man mit Büchern und Flugblättern Geld verdienen konnte. Gedrucktes war billiger als Abgeschriebenes. Deshalb konnten sich mehr Menschen etwas zu lesen leisten, und mehr Menschen lernten lesen. So verbreiteten sich Wissen und Meinungen schneller als je zuvor.
+          en: |
+            **Before 1450** monks and scribes copied books by hand. That took months. So books were expensive and only few people owned any.
 
-            "
-          en:
-            "Before 1450 monks and scribes copied books by hand. That took months and cost a lot. Around 1450 **Johannes Gutenberg** developed **printing with movable type** in Mainz. Each letter, a **type**, was a small piece of metal. The assembled page is called the **set page**. The letters could be put together again and again. His famous Bible was made around 1455.
+            **Around 1450** **Johannes Gutenberg** developed **printing with movable type** in Mainz. He wanted to make many books faster and sell them. Each letter, a **type**, was a small piece of metal. The type was put together to make a page, the **set page**. Afterwards it could be used again for new pages. Gutenberg's famous Bible was made around 1455.
 
-
-            Soon there were print shops in many towns. Books and leaflets became cheaper. More people could read. Knowledge and opinions spread faster than ever.
-
-            "
+            **After that** there were soon print shops in many towns, because money could be earned with books and leaflets. Printed things were cheaper than copied ones. So more people could afford something to read, and more people learned to read. In this way knowledge and opinions spread faster than ever before.
       - type: figure
         image: images/gutenberg-bibel.jpg
         alt:
           de: Eine aufgeschlagene alte Bibel in einer Vitrine, zwei Spalten dichter schwarzer Schrift auf jeder Seite.
           en: An old Bible open in a display case, two columns of dense black script on each page.
         caption:
-          de: Die Gutenberg-Bibel, gedruckt um 1455, hier ein Exemplar in New York. Jede Seite hat zwei Spalten.
+          de: "Die Gutenberg-Bibel, gedruckt um 1455, hier ein Exemplar in New York. Jede Seite hat zwei Spalten."
           en: The Gutenberg Bible, printed around 1455, here a copy in New York. Each page has two columns.
         source:
           de: "Wikimedia Commons, Foto: NYC Wanderer (Kevin Eng), 2009"
@@ -99,14 +94,10 @@ blocks:
         blocks:
           - type: text
             text:
-              de:
-                "Gutenberg hat das Drucken nicht erfunden. Holzdruck gab es schon. In Europa neu waren die beweglichen Metall-Lettern. In Korea druckte man schon früher damit. Mit den Lettern konnte man schnell viele verschiedene Seiten setzen.
-
-                "
-              en:
-                "Gutenberg did not invent printing as such. Woodblock printing already existed. New in Europe were the movable metal letters. In Korea people had printed with them earlier. With type one could set many different pages quickly.
-
-                "
+              de: |
+                Gutenberg hat das Drucken nicht erfunden, denn den Holzdruck, das Drucken mit geschnitzten Holzplatten, gab es schon. In Europa neu waren seine beweglichen Lettern aus Metall. In Korea druckte man schon früher damit. Mit solchen Lettern konnte man schnell viele verschiedene Seiten setzen.
+              en: |
+                Gutenberg did not invent printing as such, because woodblock printing, printing with carved wooden blocks, already existed. New in Europe were his movable letters made of metal. In Korea people had printed with such type earlier. With it, many different pages could be set quickly.
   - type: section
     id: uebung
     title:
@@ -116,137 +107,112 @@ blocks:
       - type: ordering
         id: druckschritte
         text:
-          de: Bringe die Schritte des Buchdrucks in die richtige Reihenfolge, den ersten zuerst.
-          en: Put the steps of printing in the right order, the first first.
+          de: "Wie führte Gutenbergs Technik dazu, dass mehr Menschen lasen? Bringe die Kette in die richtige Reihenfolge, die Ursache zuerst."
+          en: "How did Gutenberg's technique lead to more people reading? Put the chain in the right order, the cause first."
         items:
-          - de: Man gießt Buchstaben aus Metall.
-            en: Letters are cast from metal.
-          - de: Man setzt die Buchstaben zu Zeilen zusammen.
-            en: The letters are set together in lines.
-          - de: Man färbt die Buchstaben mit Farbe ein.
-            en: The letters are inked.
-          - de: Man drückt ein Blatt Papier in der Presse auf die Buchstaben.
-            en: A sheet of paper is pressed onto the letters in the press.
+          - de: "Seiten werden aus Lettern gesetzt, die man wieder verwenden kann."
+            en: "Pages are set from type that can be used again."
+          - de: "Viele gleiche Seiten lassen sich rasch hintereinander drucken."
+            en: "Many identical pages can be printed quickly one after another."
+          - de: "Ein gedrucktes Buch kostet weniger als ein abgeschriebenes."
+            en: "A printed book costs less than a copied one."
+          - de: "Mehr Menschen können sich etwas zu lesen leisten."
+            en: "More people can afford something to read."
         explanation:
-          de: Erst braucht man die Lettern, dann den Satz, dann Farbe und Presse. Zuletzt entsteht das bedruckte Blatt.
-          en: First you need the type, then the set page, then ink and press. Last comes the printed sheet.
+          de: "Weil die Lettern wieder verwendbar sind, druckt man schnell. Deshalb wird Gedrucktes billiger, und mehr Menschen können es kaufen."
+          en: "Because type can be used again, printing is fast. So printed things become cheaper and more people can buy them."
       - type: single-choice
         id: neu-bei-gutenberg
         text:
-          de: Was war bei Gutenberg wirklich neu?
-          en: What was really new with Gutenberg?
+          de: "Was ging mit Gutenbergs Lettern, was mit dem Holzdruck so nicht ging?"
+          en: "What could be done with Gutenberg's type that could not be done in this way with woodblock printing?"
         options:
           - text:
-              de: Bewegliche Buchstaben aus Metall
-              en: Movable letters made of metal
+              de: "Man konnte von ein und derselben Seite viele gleiche Blätter herstellen."
+              en: "Many identical sheets could be made from one and the same page."
+            correct: false
+            info:
+              de: "Das ging auch mit dem Holzdruck."
+              en: "That was possible with woodblock printing too."
+          - text:
+              de: "Man konnte dieselben Buchstaben für immer neue Seiten zusammensetzen."
+              en: "The same letters could be put together again and again for new pages."
             correct: true
             info:
-              de: Damit konnte man schnell neue Seiten setzen.
-              en: With them one could set new pages quickly.
+              de: "Die Lettern ließen sich neu zusammensetzen. So entstanden schnell neue Seiten."
+              en: "The type could be rearranged. So new pages were made quickly."
           - text:
-              de: Das Drucken mit Holztafeln
-              en: Printing with woodblocks
+              de: "Man konnte mit Farbe einen Text von einer Vorlage auf Papier bringen."
+              en: "A text could be transferred from a template to paper with ink."
             correct: false
             info:
-              de: Holzdruck gab es schon vorher.
-              en: Woodblock printing existed before.
-          - text:
-              de: Das Schreiben auf Papier
-              en: Writing on paper
-            correct: false
-            info:
-              de: Papier kannte man schon.
-              en: Paper was already known.
+              de: "Auch beim Holzdruck brachte man Farbe auf Papier."
+              en: "In woodblock printing, too, ink was put on paper."
         explanation:
-          de: Die beweglichen Metall-Lettern waren die Neuerung.
-          en: The movable metal letters were the innovation.
+          de: "Neu in Europa waren die beweglichen Lettern aus Metall."
+          en: "What was new in Europe were the movable letters made of metal."
       - type: matching
         id: folgen
         text:
-          de: "Ordne zu: Was gehört zu Abschreiben von Hand, was zum Druck mit Lettern?"
-          en: "Match: What belongs to copying by hand and what to printing with type?"
+          de: "Ordne jeder Ursache ihre Folge zu."
+          en: "Match each cause with its effect."
         pairs:
           - left:
-              de: Abschreiben von Hand
-              en: Copying by hand
+              de: "Bücher werden monatelang von Hand abgeschrieben."
+              en: "Books are copied by hand for months."
             right:
-              de: Ein Buch dauert Monate und ist teuer.
-              en: A book takes months and is expensive.
+              de: "Nur wenige Menschen besitzen Bücher."
+              en: "Only few people own books."
           - left:
-              de: Druck mit Lettern
-              en: Printing with type
+              de: "Lettern lassen sich wieder verwenden."
+              en: "Type can be used again."
             right:
-              de: Viele gleiche Seiten entstehen schnell.
-              en: Many identical pages are made quickly.
+              de: "Neue Seiten sind schnell gesetzt."
+              en: "New pages are set quickly."
           - left:
-              de: Flugblatt
-              en: Leaflet
+              de: "Mit Büchern lässt sich Geld verdienen."
+              en: "Money can be earned with books."
             right:
-              de: Eine Meinung erreicht schnell viele Menschen.
-              en: An opinion reaches many people quickly.
+              de: "In vielen Städten entstehen Druckereien."
+              en: "Print shops open in many towns."
         explanation:
-          de: Der Druck machte Kopien billig und schnell, deshalb verbreiteten sich Meinungen rascher.
-          en: Printing made copies cheap and fast, so opinions spread faster.
+          de: "Jede Folge hat ihren Grund: Abschreiben macht Bücher teuer, Lettern sparen Zeit, und der Gewinn lockt Drucker."
+          en: "Every effect has its reason: copying makes books expensive, type saves time, and profit attracts printers."
         distractors:
-          - de: Ein Buch darf nur in Klöstern entstehen.
-            en: A book may only be made in monasteries.
+          - de: "Nur noch Klöster dürfen Bücher herstellen."
+            en: "Only monasteries may still make books."
+          - de: "Bald darauf können alle Menschen lesen."
+            en: "Soon afterwards all people can read."
       - type: single-choice
         id: druck-folge-wissen
         text:
-          de: Warum verbreiteten sich neue Ideen nach 1450 schneller als vorher?
-          en: Why did new ideas spread faster after 1450 than before?
+          de: "Warum verbreiteten sich neue Ideen nach 1450 schneller als vorher?"
+          en: "Why did new ideas spread faster after 1450 than before?"
         options:
           - text:
-              de: Gedruckte Seiten waren in Mengen und billig herzustellen, Abschreiben dauerte Monate.
-              en: Printed pages could be made in numbers and cheaply, whereas copying took months.
+              de: "Johannes Gutenberg druckte um 1455 in Mainz eine berühmte Bibel mit zwei Spalten."
+              en: "Around 1455 Johannes Gutenberg printed a famous Bible with two columns in Mainz."
+            correct: false
+            info:
+              de: "Das stimmt, erklärt aber nicht, warum sich neue Ideen schneller verbreiteten."
+              en: "That is true but does not explain why new ideas spread faster."
+          - text:
+              de: "In Korea hatte man schon vor Gutenberg mit beweglichen Lettern aus Metall gedruckt."
+              en: "In Korea people had printed with movable metal type before Gutenberg."
+            correct: false
+            info:
+              de: "Das stimmt, erklärt aber nicht, warum es in Europa nun schneller ging."
+              en: "That is true but does not explain why it now went faster in Europe."
+          - text:
+              de: "Viele Seiten ließen sich nun rasch drucken, und Gedrucktes war billiger als Abschriften."
+              en: "Many pages could now be printed quickly, and printed things were cheaper than copies."
             correct: true
             info:
-              de: "Das ist der Kern: Viele gleiche Seiten entstehen schnell."
-              en: "That is the core: many identical pages are made quickly."
-          - text:
-              de: Die Kirche ließ neue Ideen in allen Kirchen verlesen, damit alle sie hörten.
-              en: The church had new ideas read out in all churches so that everyone heard them.
-            correct: false
-            info:
-              de: Der Buchdruck war nicht Sache der Kirche. Er verbreitete auch Meinungen, die sie nicht wollte.
-              en: Printing was not the church's business. It also spread opinions that it did not want.
-          - text:
-              de: Die Menschen konnten nun alle lesen und brauchten deshalb keine Bücher mehr zu kaufen.
-              en: People could now all read and so no longer needed to buy books.
-            correct: false
-            info:
-              de: Mehr Menschen lasen, aber längst nicht alle.
-              en: More people read, but by no means everyone.
+              de: "Das ist der Grund: Viele gleiche Seiten entstehen schnell und günstig."
+              en: "That is the reason: many identical pages are made quickly and cheaply."
         explanation:
-          de: Der Buchdruck machte Kopien billig und schnell.
-          en: Printing made copies cheap and fast.
-      - type: matching
-        id: gutenberg-neu
-        text:
-          de: "Ordne zu: Was gab es schon, was war neu, und was entstand um 1455?"
-          en: "Match: What already existed, what was new, and what was made around 1455?"
-        pairs:
-          - left:
-              de: Holzdruck
-              en: Woodblock printing
-            right:
-              de: gab es schon vor Gutenberg
-              en: existed before Gutenberg
-          - left:
-              de: Bewegliche Metall-Lettern
-              en: Movable metal type
-            right:
-              de: Neuerung von Gutenberg
-              en: Gutenberg's innovation
-          - left:
-              de: Gutenberg-Bibel
-              en: Gutenberg Bible
-            right:
-              de: entstand in Mainz um 1455
-              en: made in Mainz around 1455
-        explanation:
-          de: Neu waren die beweglichen Metall-Lettern, nicht das Drucken selbst.
-          en: What was new were the movable metal letters, not printing itself.
+          de: "Weil der Buchdruck schnell und billig war, erreichten neue Ideen viele Menschen."
+          en: "Because printing was fast and cheap, new ideas reached many people."
   - type: section
     id: heute
     title:
@@ -255,12 +221,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Der Buchdruck verbreitete Wissen schnell. Heute tut das Internet. Vergleiche beide.
-
-            "
-          en: "Printing spread knowledge fast. Today the internet does. Compare the two.
-
-            "
+          de: Der Buchdruck verbreitete Wissen schnell, und heute tut das auch das Internet. Worin unterscheiden sich die beiden? Darauf antwortet die Tabelle.
+          en: Printing spread knowledge fast, and today the internet does so too. How do the two differ? The table answers this.
       - type: table
         caption:
           de: Buchdruck um 1500 und Internet heute
@@ -286,42 +248,49 @@ blocks:
               en: Those who own or pay a print shop
             - de: Fast jeder mit einem Gerät
               en: Almost anyone with a device
-          - - de: Wissen wir, wer es schrieb?
-              en: Do we know who wrote it?
-            - de: Meist ja, die Drucker nannten sich oft.
-              en: Mostly yes, printers often named themselves.
-            - de: Oft nicht. Man muss prüfen.
+          - - de: Erfährt man, woher es kommt?
+              en: Can you tell where it comes from?
+            - de: "Meist ja: Die Drucker nannten sich oft."
+              en: "Mostly yes: printers often named themselves."
+            - de: Oft nicht. Man muss nachprüfen.
               en: Often not. You have to check.
       - type: multiple-choice
         id: internet-vergleich
         text:
-          de: Was haben Buchdruck und Internet gemeinsam? Wähle alles, was stimmt.
-          en: What do printing and the internet have in common? Choose everything that is right.
+          de: "Buchdruck und Internet verbreiten Neues schnell. Was folgt daraus für beide? Wähle alles, was stimmt."
+          en: "Printing and the internet spread new things fast. What follows from this for both? Choose everything that is right."
         options:
           - text:
-              de: Beide verbreiten Wissen und Meinungen schnell.
-              en: Both spread knowledge and opinions fast.
-            correct: true
-            info:
-              de: Das ist der Kern.
-              en: That is the core.
-          - text:
-              de: Bei beiden muss man prüfen, ob etwas stimmt.
-              en: With both you have to check whether something is true.
-            correct: true
-            info:
-              de: Gedrucktes und Gepostetes kann falsch sein.
-              en: Printed and posted things can be wrong.
-          - text:
-              de: Bei beiden wird jeder Inhalt geprüft, bevor er verbreitet wird.
-              en: With both, every piece of content is checked before it is spread.
+              de: "Was viele Menschen lesen, hat vorher jemand auf Richtigkeit geprüft."
+              en: "What many people read has been checked for accuracy by someone beforehand."
             correct: false
             info:
-              de: Gedrucktes und Gepostetes kann falsch sein, auch wenn es verbreitet wird.
-              en: Printed and posted things can be wrong even though they are spread.
+              de: "Nein. Vieles wird verbreitet, ohne dass es jemand vorher geprüft hat."
+              en: "No. Many things are spread without anyone checking them first."
+          - text:
+              de: "Eine Meinung kann in kurzer Zeit sehr viele Menschen erreichen."
+              en: "An opinion can reach a great many people in a short time."
+            correct: true
+            info:
+              de: "Das war schon beim Flugblatt so."
+              en: "That was already true of the leaflet."
+          - text:
+              de: "Auch Falsches kann rasch viele erreichen, deshalb muss man prüfen."
+              en: "False things can also reach many quickly, so you have to check."
+            correct: true
+            info:
+              de: "Gedrucktes und Gepostetes kann falsch sein."
+              en: "Printed and posted things can be wrong."
+          - text:
+              de: "Jede Person kann etwas veröffentlichen, ohne Geld oder Geräte zu brauchen."
+              en: "Anyone can publish something without needing money or devices."
+            correct: false
+            info:
+              de: "Man braucht eine Druckerei, die man besitzt oder bezahlt, oder ein Gerät."
+              en: "You need a print shop that you own or pay, or a device."
         explanation:
-          de: Schnelle Verbreitung gab es mit beiden, und beide brauchen kritisches Lesen.
-          en: Both spread fast, and both need critical reading.
+          de: "Beide verbreiten Neues schnell. Gerade deshalb muss man bei beiden kritisch lesen."
+          en: "Both spread new things fast. That is exactly why you have to read both critically."
   - type: section
     id: urteil
     title:
@@ -330,78 +299,81 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "**Leitfrage: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?** Du hast jetzt Belege.
-
-            "
-          en:
-            "**Key question: What was new about thinking around 1500, and why could it spread so fast?** Now you have evidence.
-
-            "
+          de: |
+            **Leitfrage: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?** Du hast auf drei Seiten Belege dafür gesammelt.
+          en: |
+            **Key question: What was new about thinking around 1500, and why could it spread so fast?** You have collected evidence for it on three pages.
       - type: multiple-choice
         id: urteil-belege
         text:
-          de: Was belegt die Antwort auf die Leitfrage? Wähle alles, was hilft.
-          en: What supports the answer to the key question? Choose everything that helps.
+          de: "Was belegt, was um 1500 neu am Denken war oder warum es sich schnell verbreitete? Wähle alles, was stimmt."
+          en: "What is evidence of what was new about thinking around 1500, or why it spread fast? Choose everything that is right."
         options:
           - text:
               de: "Pico: Der Mensch bestimmt selbst, was er aus sich macht."
               en: "Pico: Humans decide for themselves what they make of themselves."
             correct: true
             info:
-              de: Das zeigt das neue Bild vom Menschen.
-              en: This shows the new view of humans.
+              de: "Das zeigt, was neu am Denken war: das Bild vom freien Menschen."
+              en: "This shows what was new about thinking: the view of humans as free."
           - text:
-              de: Kopernikus fragte, ob sich die Erde bewegt.
-              en: Copernicus asked whether the Earth moves.
-            correct: true
-            info:
-              de: "Das zeigt: Man fragte und rechnete nach."
-              en: "This shows: People asked and calculated."
-          - text:
-              de: Gutenbergs Lettern machten Bücher billiger.
-              en: Gutenberg's type made books cheaper.
-            correct: true
-            info:
-              de: Das zeigt, warum sich Neues schnell verbreitete.
-              en: This shows why new things spread fast.
-          - text:
-              de: Die Kirche verbot im 15. Jahrhundert jedes neue Buch.
-              en: The church banned every new book in the 15th century.
+              de: "Mönche und Schreiber schrieben Bücher mit der Hand ab."
+              en: "Monks and scribes copied books by hand."
             correct: false
             info:
-              de: Das stimmt nicht. Bücher wurden in vielen Städten gedruckt.
-              en: That is not true. Books were printed in many towns.
+              de: "Das stimmt, beschreibt aber die Zeit vor dem Neuen."
+              en: "That is true but describes the time before the new things."
+          - text:
+              de: "Kopernikus überlegte, ob sich die Erde vielleicht bewegt."
+              en: "Copernicus wondered whether the Earth might move."
+            correct: true
+            info:
+              de: "Das zeigt, was neu am Denken war: Man fragte nach und rechnete selbst."
+              en: "This shows what was new about thinking: people asked questions and calculated for themselves."
+          - text:
+              de: "Mit Gutenbergs Lettern wurden Bücher schneller und billiger."
+              en: "With Gutenberg's type, books became faster to make and cheaper."
+            correct: true
+            info:
+              de: "Das zeigt, warum sich Neues schnell verbreiten konnte."
+              en: "This shows why new things could spread fast."
+          - text:
+              de: "Viele Maler malten Heilige vor einem goldenen Hintergrund."
+              en: "Many painters painted saints against a golden background."
+            correct: false
+            info:
+              de: "Das stimmt, gehört aber zur Malerei des Mittelalters."
+              en: "That is true but belongs to the painting of the Middle Ages."
         explanation:
-          de: Neues Menschenbild, Fragen und Druck gehören zusammen.
-          en: A new view of humans, questions and printing belong together.
+          de: "Neu waren das Bild vom Menschen und das eigene Nachfragen. Schnell verbreiten konnte sich beides durch den Buchdruck."
+          en: "What was new were the view of humans and asking for oneself. Both could spread fast through printing."
       - type: single-choice
         id: urteil-art
         text:
-          de: Welche Antwort auf die Leitfrage passt am besten?
-          en: Which answer to the key question fits best?
+          de: "Welche Antwort auf die Leitfrage passt am besten?"
+          en: "Which answer to the key question fits best?"
         options:
           - text:
-              de: Menschen fragten und beobachteten selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen.
-              en: People asked and observed for themselves, and printing brought their ideas quickly to many.
+              de: "Menschen fragten und beobachteten nun selbst, und der Buchdruck brachte ihre Ideen schnell zu vielen."
+              en: "People now asked and observed for themselves, and printing brought their ideas to many quickly."
             correct: true
             info:
-              de: Das verbindet Denken und Verbreitung.
-              en: This joins thinking and spreading.
+              de: "Diese Antwort sagt beides: was neu war und warum es sich schnell verbreitete."
+              en: "This answer says both: what was new and why it spread fast."
           - text:
-              de: Künstler malten genauer, und der Buchdruck machte ihre Bilder bekannt, doch das Denken blieb gleich.
-              en: Artists painted more exactly and printing made their pictures known, but thinking stayed the same.
+              de: "Menschen gaben ihren Glauben auf, um selbst zu forschen, und der Buchdruck verbreitete das schnell."
+              en: "People gave up their faith in order to do research, and printing spread this quickly."
             correct: false
             info:
-              de: Pico und Kopernikus zeigen neues Denken.
-              en: Pico and Copernicus show new thinking.
+              de: "Die meisten Humanisten blieben gläubig. Neu war, dass man selbst nachfragte."
+              en: "Most humanists remained believers. What was new was that people asked for themselves."
           - text:
-              de: Die Antike wurde zum Vorbild, und der Buchdruck verbreitete nur alte Schriften weiter.
-              en: Antiquity became the model, and printing only spread old writings further.
+              de: "Maler zeigten nun Räume mit Perspektive, und Kaufleute wie die Medici bezahlten sie dafür gut."
+              en: "Painters now showed spaces in perspective, and merchants such as the Medici paid them well for it."
             correct: false
             info:
-              de: Gedruckt wurden auch neue Ideen und Meinungen.
-              en: New ideas and opinions were printed too.
+              de: "Beides stimmt. Die Leitfrage fragt aber nach dem Denken und danach, warum es sich schnell verbreitete."
+              en: "Both are true. But the key question asks about thinking and why it spread so fast."
         explanation:
-          de: Eine gute Antwort nennt Denken und Verbreitung.
-          en: A good answer names thinking and spreading.
+          de: "Die Leitfrage hat zwei Teile. Eine gute Antwort erklärt deshalb das neue Denken und seine Verbreitung."
+          en: "The key question has two parts. So a good answer explains the new thinking and how it spread."
