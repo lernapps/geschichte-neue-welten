@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap:
+  - geschichte/hanse-und-fernhandel
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? In diesem Kapitel geht es um Kaufleute und ihren Handel. Deshalb brauchst du dieses Wissen.
+
+        **Hanse und Fernhandel:** Ich kann erklären, wie Kaufleute im Mittelalter Waren über weite Wege handelten und warum sich Städte in der Hanse verbündeten. Beispiel: Kaufleute brachten Waren von Stadt zu Stadt. Weil die Wege gefährlich waren, schlossen sie sich zusammen und schützten sich.
+      en: |
+        Can you do this already? This chapter is about merchants and their trade. That is why you need this knowledge.
+
+        **Hanseatic League and long-distance trade:** I can explain how merchants in the Middle Ages traded goods over long distances and why towns allied in the Hanseatic League. Example: Merchants carried goods from town to town. Because the routes were dangerous, they joined together and protected one another.
+scope:
+  de: |
+    Wiederholung: Im Mittelalter handelten Kaufleute mit Waren über weite Wege. Zum Schutz schlossen sie sich zusammen, und Städte verbündeten sich in der Hanse.
+  en: |
+    Recap: In the Middle Ages merchants traded goods over long distances. They joined together for protection, and towns allied in the Hanseatic League.

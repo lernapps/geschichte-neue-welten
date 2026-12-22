@@ -1,0 +1,438 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Entdeckungsfahrten
+  en: Voyages of discovery
+description:
+  de: Warum Europäer wie Kolumbus auf Entdeckungsfahrt gingen und was ihnen dabei half.
+  en: Why Europeans such as Columbus set out on voyages and what helped them.
+competencies:
+  - entdeckungsfahrten
+scope:
+  de: "Europäer fuhren um 1500 über die Ozeane. Kaufleute wollten Gewürze, Seide und Gold ohne Zwischenhändler, die Könige von Portugal und Spanien wollten Geld und Macht und bezahlten die Fahrten, Kirche und Könige wollten den christlichen Glauben verbreiten, Seefahrer suchten Ruhm, Reichtum und Neues. Kolumbus fuhr mit Geld von Spaniens Königin und König, da Gama für Portugals König um den Gewürzhandel, Magellan für Spaniens König westwärts zu den Gewürzinseln, weil Portugal den Weg um Afrika beherrschte. Kompass, Karavelle, Seekarten und Astrolabium halfen. Kolumbus erreichte 1492 Amerika und hielt es für Indien, da Gama erreichte 1498 Indien um Afrika herum, Magellans Flotte brach 1519 mit fünf Schiffen auf und umrundete bis 1522 als erste die Erde, nur ein Schiff kam zurück. Dass die Erde rund ist, war Gelehrten längst bekannt."
+  en: "Around 1500 Europeans sailed across the oceans. Merchants wanted spices, silk and gold without middlemen, the kings of Portugal and Spain wanted money and power and paid for the voyages, the church and the kings wanted to spread the Christian faith, sailors looked for fame, riches and new things. Columbus sailed with money from Spain's queen and king, da Gama for Portugal's king to gain the spice trade, Magellan for Spain's king westward to the Spice Islands, because Portugal controlled the route round Africa. Compass, caravel, sea charts and astrolabe helped. Columbus reached the Americas in 1492 and took them for India, da Gama reached India round Africa in 1498, Magellan's fleet set out in 1519 with five ships and was the first to sail round the Earth by 1522, only one ship came back. Scholars had long known that the Earth is round."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Welt wird größer
+      en: The world grows bigger
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
+
+            Hier lernst du, warum Europäer um 1500 über die Ozeane fuhren und was ihnen dabei half.
+
+            Wann fanden die großen Fahrten statt? Das zeigt der Zeitstrahl.
+          en: |
+            **Key question of this chapter: Who gained from the voyages into the unknown, and who paid the price?**
+
+            Here you learn why Europeans sailed across the oceans around 1500 and what helped them.
+
+            When did the great voyages take place? The timeline shows it.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1480
+            bis: 1540
+            name:
+              de: Entdeckungsfahrten
+              en: Voyages of discovery
+          ereignisse:
+            - name:
+                de: Kolumbus erreicht Amerika
+                en: Columbus reaches America
+              jahr: 1492
+            - name:
+                de: da Gama erreicht Indien
+                en: da Gama reaches India
+              jahr: 1498
+            - name:
+                de: Magellans Flotte startet
+                en: Magellan's fleet sets out
+              jahr: 1519
+          texte:
+            massstab:
+              de: "Maßstab: die großen Epochen"
+              en: "Scale: the great periods"
+            kaestchen:
+              de: ""
+              en: ""
+            satz:
+              de: "Zeitstrahl: Die Entdeckungsfahrten liegen von 1480 bis 1540 am Anfang der Neuzeit, nach der Antike und dem Mittelalter."
+              en: "Timeline: The voyages of discovery lie from 1480 to 1540 at the start of modern times, after antiquity and the Middle Ages."
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+        nojs:
+          de: "Zeitstrahl: Die Entdeckungsfahrten von 1480 bis 1540. Eingetragen: 1492 Kolumbus erreicht Amerika, 1498 da Gama erreicht Indien, 1519 Magellans Flotte startet."
+          en: "Timeline: the voyages of discovery from 1480 to 1540. Marked: 1492 Columbus reaches America, 1498 da Gama reaches India, 1519 Magellan's fleet sets out."
+      - type: text
+        text:
+          de: |
+            Welche Teile der Welt lernten die Europäer durch drei große Fahrten kennen? Das zeigt die Karte.
+
+            So nutzt du die Karte: Wähle mit den Knöpfen darüber einen Zeitpunkt. Darunter stehen ein Satz dazu, die Legende, also die Erklärung der Farben und Muster, und die Orte. Was neu dazukommt, hat einen dicken Rand und den Zusatz „neu“. Die Bänder sind grob gezeichnete Schiffswege. „Alte Welt“ nennt man Europa, Afrika und Asien, weil die Europäer sie schon kannten.
+          en: |
+            Which parts of the world did Europeans get to know through three great voyages? The map shows it.
+
+            This is how you use the map: choose a point in time with the buttons above it. Below it are a sentence about it, the legend, which explains the colours and patterns, and the places. What is added has a thick border and the word "new". The bands are roughly drawn ship routes. Europe, Africa and Asia are called the “Old World” because Europeans already knew them.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: welt-gebiete
+          orte:
+            data: welt-orte
+          start: vor-1492
+          staende:
+            - id: vor-1492
+              name:
+                de: Vor 1492
+                en: Before 1492
+              gebiete:
+                - alte-welt
+                - amerika-unbekannt
+              satz:
+                de: "Vor 1492: Die Europäer kennen Europa, Afrika und Asien. Amerika ist ihnen unbekannt."
+                en: "Before 1492: Europeans know Europe, Africa and Asia. The Americas are unknown to them."
+            - id: kolumbus
+              name:
+                de: "1492: Kolumbus"
+                en: "1492: Columbus"
+              gebiete:
+                - alte-welt
+                - amerika-neu
+                - kolumbus
+              orte:
+                - guanahani
+              satz:
+                de: "1492: Kolumbus segelt nach Westen und landet auf der Insel Guanahani in den Bahamas. Für Europäer ist Amerika nun bekannt."
+                en: "1492: Columbus sails west and lands on the island of Guanahani in the Bahamas. For Europeans the Americas are now known."
+            - id: da-gama
+              name:
+                de: "1497–1499: da Gama"
+                en: "1497–1499: da Gama"
+              gebiete:
+                - alte-welt
+                - amerika-neu
+                - kolumbus
+                - da-gama
+              orte:
+                - lissabon
+                - kap
+                - calicut
+              satz:
+                de: "1497 bis 1499: Vasco da Gama segelt von Lissabon um das Kap der Guten Hoffnung nach Calicut in Indien."
+                en: "1497 to 1499: Vasco da Gama sails from Lisbon round the Cape of Good Hope to Calicut in India."
+            - id: magellan
+              name:
+                de: "1519–1522: Magellan"
+                en: "1519–1522: Magellan"
+              gebiete:
+                - alte-welt
+                - amerika-neu
+                - kolumbus
+                - da-gama
+                - magellan
+              satz:
+                de: "1519 bis 1522: Die Flotte Magellans umrundet als erste die Erde. Magellan selbst stirbt unterwegs. Nur eines der fünf Schiffe kehrt zurück."
+                en: "1519 to 1522: Magellan's fleet is the first to sail round the Earth. Magellan himself dies on the way. Only one of the five ships comes back."
+          texte:
+            staende:
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
+            gebiete:
+              de: "Auf der Karte:"
+              en: "On the map:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: Weltkarte mit vier Ständen. Vor 1492 kennen Europäer Europa, Afrika und Asien. 1492 segelt Kolumbus von Spanien nach Westen und landet auf den Bahamas. 1497 bis 1499 fährt da Gama von Lissabon um das Kap der Guten Hoffnung nach Calicut in Indien. 1519 bis 1522 umrundet die Flotte Magellans die Erde.
+          en: World map with four stages. Before 1492 Europeans know Europe, Africa and Asia. In 1492 Columbus sails west from Spain and lands in the Bahamas. From 1497 to 1499 da Gama sails from Lisbon round the Cape of Good Hope to Calicut in India. From 1519 to 1522 Magellan's fleet sails round the Earth.
+  - type: section
+    id: erklaerung
+    title:
+      de: Warum fuhren sie los?
+      en: Why did they set out?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Kaufleute: Waren aus Asien.** Europäer wollten **Gewürze** wie Pfeffer, außerdem Seide und Gold aus Asien. Auf dem Landweg waren die Waren teuer, weil viele Zwischenhändler daran verdienten: Händler, die Waren kaufen und teurer weiterverkaufen. Wer sie selbst holte, konnte deshalb viel Geld verdienen.
+
+            **Die Könige: Geld und Macht.** Die Könige von Portugal und Spanien wollten reicher und mächtiger werden. Deshalb ließen sie einen **Seeweg** nach Asien suchen.
+
+              **Wer bezahlte?** Spaniens Königin Isabella und König Ferdinand halfen Kolumbus, weil sie einen kurzen Weg nach Asien wollten. Portugals König schickte da Gama, um selbst mit Gewürzen zu handeln. Magellan fuhr für den König von Spanien. Er sollte im Westen einen Weg zu den Gewürzinseln finden, weil Portugal den Weg um Afrika beherrschte.
+
+              **Die Kirche: neue Christen.** Auch der Glaube trieb die Europäer an. Kirche und Könige wollten das Christentum verbreiten, weil sie überzeugt waren: Nur Christen kommen nach dem Tod zu Gott.
+
+            **Die Seefahrer: Ruhm und Neugier.** Seefahrer wie Kolumbus wollten Neues finden. Sie hofften auch auf Ruhm und Reichtum. Weil eine Flotte teuer war, baten sie Könige um Geld.
+          en: |
+            **The merchants: goods from Asia.** Europeans wanted **spices** such as pepper, and also silk and gold from Asia. On the land route the goods were expensive because many middlemen took a share: traders who buy goods and sell them on at a higher price. Whoever fetched them directly could therefore earn a lot of money.
+
+            **The kings: money and power.** The kings of Portugal and Spain wanted to become richer and more powerful. So they had people look for a **sea route** to Asia.
+
+              **Who paid?** Queen Isabella and King Ferdinand of Spain helped Columbus because they wanted a short route to Asia. Portugal's king sent da Gama in order to trade in spices himself. Magellan sailed for the king of Spain. He was to find a way west to the Spice Islands, because Portugal controlled the route round Africa.
+
+              **The church: new Christians.** Faith drove the Europeans too. The church and the kings wanted to spread Christianity because they were convinced that only Christians come to God after death.
+
+            **The sailors: fame and curiosity.** Sailors such as Columbus wanted to find new things. They also hoped for fame and riches. But a fleet was expensive, so they asked kings for money.
+      - type: definition
+        term:
+          de: Gewürze
+          en: Spices
+        explanation:
+          de: Getrocknete Pflanzenteile wie Pfeffer oder Zimt, die Essen würzen und im Mittelalter in Europa sehr teuer waren.
+          en: Dried parts of plants such as pepper or cinnamon that flavour food and were very expensive in medieval Europe.
+      - type: definition
+        term:
+          de: Seeweg
+          en: Sea route
+        explanation:
+          de: Ein Weg über das Meer von einem Ort zu einem anderen.
+          en: A way over the sea from one place to another.
+      - type: text
+        text:
+          de: |
+            Wie stellten sich Europäer die Welt vor, und wie änderte sich das nach 1492? Das zeigen die beiden Weltkarten.
+          en: |
+            How did Europeans picture the world, and how did this change after 1492? The two world maps show it.
+      - type: figure
+        image: images/hereford-mappa-mundi.jpg
+        alt:
+          de: Eine runde mittelalterliche Weltkarte auf Pergament mit vielen kleinen Bildern. Osten liegt oben, Jerusalem etwa in der Mitte. Es gibt nur Europa, Asien und Afrika.
+          en: A round medieval map of the world on parchment with many small pictures. East is at the top, Jerusalem about in the middle. There are only Europe, Asia and Africa.
+        caption:
+          de: "Die Hereford-Weltkarte, um 1300. Das Weltbild: drei Erdteile um Jerusalem, Osten oben. Amerika fehlt."
+          en: "The Hereford map of the world, about 1300. The view of the world: three continents around Jerusalem, east at the top. The Americas are missing."
+        source:
+          de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
+          en: Wikimedia Commons, reproduction of a public-domain work
+        licence: gemeinfrei
+      - type: figure
+        image: images/waldseemueller-1507.jpg
+        alt:
+          de: Zwölf Blätter einer großen Weltkarte, nebeneinandergelegt, mit Küsten, Ländern und Randbildern. Ganz im Westen steht ein langer Landstreifen mit dem Namen America.
+          en: Twelve sheets of a large map of the world, laid side by side, with coasts, countries and pictures in the margin. Far in the west stands a long strip of land with the name America.
+        caption:
+          de: Weltkarte von Martin Waldseemüller, 1507, die zwölf Blätter nebeneinander. Hier steht zum ersten Mal der Name „America“. So wuchs die Weltkarte nach 1492.
+          en: World map by Martin Waldseemüller, 1507, the twelve sheets side by side. Here the name "America" appears for the first time. This is how the map of the world grew after 1492.
+        source:
+          de: Library of Congress, über Wikimedia Commons
+          en: Library of Congress, via Wikimedia Commons
+        author: Martin Waldseemüller
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Die neue Technik.** Auf dem offenen Meer sieht man kein Land. Erst neue Technik machte die weiten Fahrten möglich. Der **Kompass** zeigt Norden, auch bei Wolken. Die **Karavelle** ist ein schnelles, wendiges Schiff, das sogar vorankommt, wenn der Wind von vorn bläst. Dafür fährt es im Zickzack. Seekarten und das **Astrolabium** helfen, den eigenen Ort auf dem Meer zu bestimmen. Ein Fernrohr gab es damals noch nicht.
+          en: |
+            **The new technology.** On the open sea you see no land. Only new technology made the long voyages possible. The **compass** shows north, even under clouds. The **caravel** is a fast, handy ship that can move forward even when the wind blows from ahead. To do this it zigzags. Sea charts and the **astrolabe** help sailors find their position at sea. There was no telescope yet.
+      - type: note
+        title:
+          de: Ein häufiger Irrtum
+          en: A common mistake
+        blocks:
+          - type: text
+            text:
+              de: |
+                Kolumbus wollte nicht beweisen, dass die Erde rund ist, denn das wussten gebildete Menschen längst. Er wollte nach Westen segeln und so Indien erreichen. Weil er die Erde für zu klein hielt, hielt er das neue Land für Indien. In Wahrheit war er in Amerika, wo schon lange Menschen lebten. Bis zu seinem Tod glaubte er, in Indien gewesen zu sein.
+              en: |
+                Columbus did not want to prove that the Earth is round, because educated people had long known that. He wanted to sail west and reach India that way. Because he thought the Earth was smaller than it is, he took the new land for India. In fact he was in the Americas, where people had been living for a long time. Until his death he believed he had been in India.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: warum-seeweg
+        text:
+          de: Warum suchten Portugal und Spanien einen Seeweg nach Indien?
+          en: Why did Portugal and Spain look for a sea route to India?
+        options:
+          - text:
+              de: "Die Waren verdarben auf dem Landweg, weil die Reise viel zu lange dauerte."
+              en: "The goods went bad on the land route because the journey took far too long."
+            correct: false
+            info:
+              de: "Gewürze waren getrocknet. Das Problem war der hohe Preis."
+              en: "Spices were dried. The problem was the high price."
+          - text:
+              de: "Der Landweg war teuer, weil viele Zwischenhändler an den Waren mitverdienten."
+              en: "The land route was expensive because many middlemen took a share of the goods."
+            correct: true
+            info:
+              de: "Ein eigener Seeweg sparte die Zwischenhändler."
+              en: "A sea route of their own cut out the middlemen."
+          - text:
+              de: "Europa war zu voll geworden, und die Könige suchten in Indien Land für Siedler."
+              en: "Europe had become too crowded, and the kings sought land for settlers in India."
+            correct: false
+            info:
+              de: "Es ging um Handel, Glauben und Macht, nicht um Siedlungsland."
+              en: "It was about trade, faith and power, not land for settlers."
+        explanation:
+          de: Gewürze und Seide waren auf dem Landweg teuer, deshalb suchte man einen eigenen Weg über das Meer.
+          en: Spices and silk were expensive on the land route, so people looked for their own way over the sea.
+      - type: multiple-choice
+        id: hilfen
+        text:
+          de: Was half den Seefahrern, weit aufs Meer hinauszufahren? Wähle alles, was stimmt.
+          en: What helped sailors to go far out to sea? Choose everything that is right.
+        options:
+          - text:
+              de: Der Kompass
+              en: The compass
+            correct: true
+            info:
+              de: Er zeigt Norden, auch wenn man kein Land und keine Sterne sieht.
+              en: It shows north even when you can see neither land nor stars.
+          - text:
+              de: Die Karavelle
+              en: The caravel
+            correct: true
+            info:
+              de: Das Schiff ist schnell und kommt auch bei Gegenwind im Zickzack voran.
+              en: The ship is fast and can zigzag forward even against the wind.
+          - text:
+              de: Das Astrolabium
+              en: The astrolabe
+            correct: true
+            info:
+              de: Es misst die Höhe der Sonne oder von Sternen. So findet man seinen Ort.
+              en: It measures the height of the sun or of stars. That is how you find your position.
+          - text:
+              de: Das Fernrohr
+              en: The telescope
+            correct: false
+            info:
+              de: Das Fernrohr wurde erst um 1608 erfunden, lange nach den ersten Fahrten.
+              en: The telescope was invented only around 1608, long after the first voyages.
+        explanation:
+          de: Kompass, Karavelle und Astrolabium machten Fahrten über das offene Meer möglich.
+          en: The compass, the caravel and the astrolabe made voyages across the open sea possible.
+      - type: matching
+        id: fahrten
+        text:
+          de: Ordne jeder Fahrt zu, was sie erreichte.
+          en: Match each voyage with what it achieved.
+        pairs:
+          - left:
+              de: Kolumbus
+              en: Columbus
+            right:
+              de: Er landet in Amerika, glaubt aber, in Indien zu sein.
+              en: He lands in the Americas but thinks he is in India.
+          - left:
+              de: Vasco da Gama
+              en: Vasco da Gama
+            right:
+              de: Er findet den Seeweg um Afrika nach Indien.
+              en: He finds the sea route round Africa to India.
+          - left:
+              de: Magellans Flotte
+              en: Magellan's fleet
+            right:
+              de: Sie umrundet als erste die Erde.
+              en: It is the first to sail round the Earth.
+        distractors:
+          - de: Er beweist als Erster, dass die Erde rund ist.
+            en: He is the first to prove that the Earth is round.
+          - de: Er findet einen neuen Landweg nach Indien.
+            en: He finds a new land route to India.
+        explanation:
+          de: Kolumbus fuhr nach Westen, da Gama nach Osten um Afrika, Magellans Flotte rund um die Erde.
+          en: Columbus sailed west, da Gama east round Africa, Magellan's fleet right round the Earth.
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bringe die Fahrten in die richtige Reihenfolge, die früheste zuerst.
+          en: Put the voyages in the right order, the earliest first.
+        items:
+          - de: Kolumbus landet auf den Bahamas
+            en: Columbus lands in the Bahamas
+          - de: Vasco da Gama erreicht Indien
+            en: Vasco da Gama reaches India
+          - de: Magellans Flotte beginnt die Weltumsegelung
+            en: Magellan's fleet starts to sail round the world
+        explanation:
+          de: Kolumbus kam 1492 an, da Gama erreichte Indien 1498, Magellans Flotte brach 1519 auf.
+          en: Columbus arrived in 1492, da Gama reached India in 1498, Magellan's fleet set out in 1519.
+      - type: true-false
+        id: kugel
+        text:
+          de: Kolumbus wollte beweisen, dass die Erde eine Kugel ist.
+          en: Columbus wanted to prove that the Earth is a sphere.
+        answer: false
+        explanation:
+          de: Dass die Erde rund ist, wussten Gelehrte längst. Kolumbus suchte den Westweg nach Indien.
+          en: Scholars had long known that the Earth is round. Columbus was looking for the western route to India.
+      - type: number
+        id: schiffe
+        text:
+          de: Magellans Flotte brach mit fünf Schiffen auf. Wie viele Schiffe kamen zurück nach Spanien?
+          en: Magellan's fleet set out with five ships. How many ships came back to Spain?
+        answer: 1
+        tolerance: 0
+        explanation:
+          de: Nur ein Schiff, die Victoria, kam zurück. Die Fahrt war sehr gefährlich.
+          en: Only one ship, the Victoria, came back. The voyage was very dangerous.
+        mistakes:
+          - answer: 4
+            message:
+              de: "Dann wäre fast die ganze Flotte heimgekehrt. Wähle auf der Karte den Zeitpunkt „1519–1522: Magellan“ und lies den Satz dazu."
+              en: "Then almost the whole fleet would have come home. Choose the point in time “1519–1522: Magellan” on the map and read the sentence there."
+          - answer: 5
+            message:
+              de: Dann hätte kein Schiff gefehlt. Bedenke, wie gefährlich die Fahrt war.
+              en: Then no ship would have been lost. Think how dangerous the voyage was.

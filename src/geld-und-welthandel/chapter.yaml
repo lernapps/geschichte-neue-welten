@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Geld und Welthandel
+  en: Money and world trade
+summary:
+  de: Wie Kaufleute wie die Fugger reich und mächtig wurden, wie ein Handel rund um die Welt entstand und wer dafür leiden musste.
+  en: How merchants such as the Fuggers became rich and powerful, how trade around the world came about and who had to suffer for it.
+pages:
+  - wiederholung
+  - fugger
+  - welthandel

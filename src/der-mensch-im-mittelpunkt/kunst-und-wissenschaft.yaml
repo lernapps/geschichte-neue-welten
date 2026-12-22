@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Kunst und Wissenschaft der Renaissance
+  en: Renaissance art and science
+description:
+  de: An Beispielen wie Leonardo da Vinci oder Kopernikus zeigen, wie Kunst und Wissenschaft in der Renaissance neue Wege gingen.
+  en: Show with examples such as Leonardo da Vinci or Copernicus how art and science took new paths in the Renaissance.
+competencies:
+  - kunst-und-wissenschaft-der-renaissance
+scope:
+  de: "Künstler der Renaissance wollten Körper und Räume zeigen, wie sie wirklich aussehen, und beobachteten genau: Leonardo da Vinci (Mona Lisa, Zeichnungen von Körpern, Pflanzen, Flugmaschinen), Michelangelo (Statue David, 1504). Im Mittelalter stand im Weltbild die Erde in der Mitte. Kopernikus rechnete nach und setzte die Sonne in die Mitte, um die die Erde kreist; das neue Weltbild setzte sich nur nach und nach durch. Dass die Erde rund ist, war längst bekannt, und Aristarch hatte die Idee schon in der Antike. Im Vorwort von 1543, für den Papst und Gelehrte, erklärt Kopernikus, wie er auf seine Idee kam; weil es für Menschen von damals geschrieben war, ist es ein Überrest."
+  en: "Renaissance artists wanted to show bodies and spaces as they really look and observed closely: Leonardo da Vinci (Mona Lisa, drawings of bodies, plants, flying machines), Michelangelo (statue David, 1504). In the medieval view of the universe the Earth was in the middle. Copernicus did the calculations and put the Sun in the middle, with the Earth circling it; the new view caught on only bit by bit. It had long been known that the Earth is round, and Aristarchus had had the idea in antiquity. In the preface of 1543, addressed to the pope and scholars, Copernicus explains how he came to his idea; because it was written for people of that time, it is a remnant."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Weltbilder
+      en: Two views of the universe
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite lernst du: Wie gingen Kunst und Wissenschaft in der Renaissance neue Wege? Du baust auf der Seite „Renaissance und Humanismus“ auf: Der Mensch rückte in den Mittelpunkt. Deshalb wollte er auch selbst beobachten und nachfragen.
+
+            Zuerst ein Rätsel. Das Schaubild beantwortet die Frage: Wie kann der Himmel geordnet sein? Links und rechts siehst du je ein Schaubild. Die Kreise sind Bahnen. Gelb ist die Sonne, Blau die Erde, die anderen Punkte sind weitere Planeten. Die Nummern 1 und 2 sind unter dem Bild erklärt. Du musst nichts bedienen. Was steht jeweils in der Mitte?
+          en: |
+            On this page you learn: How did art and science take new paths in the Renaissance? You build on the page 'Renaissance and humanism': Humans moved to the centre. So they also wanted to observe and ask questions themselves.
+
+            First a puzzle. The diagram answers the question: How can the sky be ordered? On the left and on the right you see one diagram each. The circles are orbits. Yellow is the Sun, blue the Earth, the other dots are further planets. The numbers 1 and 2 are explained below the picture. There is nothing to operate. What is in the middle each time?
+      - type: labelled-figure
+        image: images/weltbild.svg
+        alt:
+          de: "Zeichnung zweier Weltbilder auf dunklem Grund. Marke 1: die Erde in der Mitte links, die Sonne kreist um sie. Marke 2: die Sonne in der Mitte rechts, die Erde kreist um sie."
+          en: "Drawing of two views of the universe on a dark ground. Marker 1: the Earth in the middle on the left, the Sun circles around it. Marker 2: the Sun in the middle on the right, the Earth circles around it."
+        caption:
+          de: Links das alte Weltbild (Erde in der Mitte), rechts das Weltbild des Kopernikus (Sonne in der Mitte).
+          en: On the left the old view (Earth in the middle), on the right Copernicus's view of the universe (Sun in the middle).
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        legend: true
+        labels:
+          - marker: "1"
+            x: 25
+            y: 50
+            text:
+              de: "Alt: Die Erde steht still in der Mitte."
+              en: "Old: The Earth stands still in the middle."
+          - marker: "2"
+            x: 75
+            y: 50
+            text:
+              de: "Kopernikus: Die Sonne steht in der Mitte, die Erde kreist."
+              en: "Copernicus: The Sun stands in the middle, the Earth circles."
+  - type: section
+    id: erklaerung
+    title:
+      de: Genau hinsehen und nachrechnen
+      en: Looking closely and calculating
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Kunst:** Die Künstler wollten Körper und Räume nun so zeigen, wie sie wirklich aussehen. Deshalb beobachteten sie genau. Leonardo da Vinci (1452 bis 1519) malte die „Mona Lisa“ und zeichnete Körper, Pflanzen und Flugmaschinen. Michelangelo schuf die Statue „David“ (1504). Auch für diesen Körper aus Stein musste er Menschen genau beobachten.
+          en: |
+            **Art:** Artists now wanted to show bodies and spaces as they really look. So they observed closely. Leonardo da Vinci (1452 to 1519) painted the "Mona Lisa" and drew bodies, plants and flying machines. Michelangelo made the statue "David" (1504). For this body of stone, too, he had to observe people closely.
+      - type: figure
+        image: images/mona-lisa.jpg
+        alt:
+          de: Das Brustbild einer Frau mit dunklem Haar und ruhigem Blick vor einer weiten Landschaft.
+          en: A half-length portrait of a woman with dark hair and a calm gaze in front of a wide landscape.
+        caption:
+          de: "Leonardo da Vinci: „Mona Lisa“, 1503 bis 1506. Damit das Bild lebendig wirkt, beobachtete er Gesichter, Licht und Landschaft sehr genau."
+          en: 'Leonardo da Vinci: "Mona Lisa", 1503 to 1506. To make the picture look alive, he observed faces, light and landscape very closely.'
+        source:
+          de: Wikimedia Commons, Reproduktion eines gemeinfreien Werks
+          en: Wikimedia Commons, reproduction of a public-domain work
+        author: Leonardo da Vinci
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Wissenschaft:** Im Mittelalter glaubte man: Die Erde steht in der Mitte. Der Gelehrte Nikolaus Kopernikus (1473 bis 1543) wollte die Bewegungen am Himmel besser erklären. Deshalb rechnete er nach und schrieb: Die Sonne steht in der Mitte, die Erde kreist um sie.
+
+            **Das neue Weltbild** setzte sich trotzdem erst nach und nach durch. Viele vertrauten dem alten, denn jeden Tag sieht es so aus, als wandere die Sonne um die Erde.
+          en: |
+            **Science:** In the Middle Ages people believed: The Earth stands in the middle. The scholar Nicolaus Copernicus (1473 to 1543) wanted to explain the movements in the sky better. So he did the calculations and wrote: The Sun stands in the middle, the Earth circles round it.
+
+            **The new view of the universe** still caught on only bit by bit. Many trusted the old one, because every day it looks as if the Sun moves round the Earth.
+      - type: definition
+        term:
+          de: Weltbild
+          en: View of the universe
+        explanation:
+          de: Die Vorstellung, wie die Welt und der Himmel aufgebaut sind.
+          en: The idea of how the world and the sky are built.
+      - type: figure
+        image: images/kopernikanisches-weltsystem-fuessli-1732.jpg
+        alt:
+          de: Ein großer Kreis mit strahlender Sonne in der Mitte, um die die Planetenbahnen laufen. Außen stehen die Tierkreiszeichen, in den Ecken kleinere Kreisdiagramme.
+          en: A large circle with a radiant sun in the middle, around which the planetary orbits run. Outside are the signs of the zodiac, in the corners smaller circle diagrams.
+        caption:
+          de: Das Weltbild des Kopernikus, Kupferstich von 1732. Das Bild entstand später und ist kein Blatt aus dem Buch des Kopernikus von 1543.
+          en: Copernicus's view of the universe, copper engraving of 1732. The picture was made later and is not a page from the book of Copernicus of 1543.
+        source:
+          de: Wellcome Collection (Public Domain Mark)
+          en: Wellcome Collection (Public Domain Mark)
+        author: Melchior Füssli und Jacob Andreas Fridrich
+        licence: gemeinfrei
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: |
+                Kopernikus hat nicht entdeckt, dass die Erde rund ist, denn das wussten gebildete Menschen schon lange. Schon in der Antike hatte Aristarch daran gedacht, dass die Erde um die Sonne kreist. Neu in Europa war, dass Kopernikus diese Bewegung genau durchrechnete.
+              en: |
+                Copernicus did not discover that the Earth is round, because educated people had known that for a long time. Already in antiquity Aristarchus had thought that the Earth circles the Sun. What was new in Europe was that Copernicus worked out this movement in detail.
+  - type: section
+    id: quelle
+    title:
+      de: Eine Quelle lesen
+      en: Reading a source
+    blocks:
+      - type: text
+        text:
+          de: Wie kam Kopernikus auf seine Idee? Das erzählt er im Vorwort seines Buches. Er ahnte, dass viele ihn für verrückt halten würden. Deshalb wollte er seine Gedanken erklären.
+          en: How did Copernicus come to his idea? He tells this in the preface of his book. He expected that many would think him mad. So he wanted to explain his thoughts.
+      - type: quote
+        text:
+          de: „Ich begann zu überlegen, ob die Erde sich vielleicht bewegt.“
+          en: '"I began to wonder whether the Earth might move."'
+        origin:
+          author:
+            de: Nikolaus Kopernikus
+            en: Nicolaus Copernicus
+          work:
+            de: Vorwort zu „Über die Umläufe der Himmelskörper“
+            en: Preface to "On the Revolutions of the Heavenly Spheres"
+          year: 1543
+        source:
+          de: eigene Übersetzung aus dem Lateinischen, sinngemäß
+          en: own translation from the Latin, freely translated
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wer schrieb den Satz, für wen und warum? Diese Fragen beantwortet das Quellenkärtchen. Überrest: entstand für Menschen von damals (Brief, Rechnung). Tradition: sollte Späteren berichten (Chronik, Lebensgeschichte)."
+          en: "Who wrote the sentence, for whom and why? The source card answers these questions. Remnant: made for people of that time (letter, bill). Tradition: meant to tell later people (chronicle, life story)."
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Kopernikus
+          en: Source card for Copernicus
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Satz aus dem Vorwort eines Buches über die Bewegung der Himmelskörper
+              en: A sentence from the preface of a book on the movement of the heavenly bodies
+          - - de: Wer?
+              en: Who?
+            - de: Nikolaus Kopernikus, Gelehrter und Kirchenmann aus Polen
+              en: Nicolaus Copernicus, a scholar and churchman from Poland
+          - - de: Wann?
+              en: When?
+            - de: 1543, im Jahr seines Todes gedruckt
+              en: 1543, printed in the year of his death
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den Papst und andere Gelehrte
+              en: For the pope and other scholars
+          - - de: Warum?
+              en: Why?
+            - de: "Er wollte erklären, wie er auf seine neue Idee gekommen war, damit man sie ernst nimmt."
+              en: "He wanted to explain how he had come to his new idea so that people would take it seriously."
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: Das Vorwort war für den Papst und Gelehrte von damals gedacht."
+              en: "Remnant: The preface was meant for the pope and scholars of that time."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: personen
+        text:
+          de: "Ordne jeder Person zu, was zu ihrer Arbeit passt."
+          en: "Match each person with what fits their work."
+        pairs:
+          - left:
+              de: "Leonardo da Vinci"
+              en: "Leonardo da Vinci"
+            right:
+              de: "Er sah sich Körper und Pflanzen genau an und zeichnete sie."
+              en: "He looked closely at bodies and plants and drew them."
+          - left:
+              de: "Michelangelo"
+              en: "Michelangelo"
+            right:
+              de: "Er zeigte den menschlichen Körper als Figur aus Stein."
+              en: "He showed the human body as a figure of stone."
+          - left:
+              de: "Kopernikus"
+              en: "Copernicus"
+            right:
+              de: "Er rechnete durch, wie die Erde um die Sonne kreist."
+              en: "He worked out how the Earth circles the Sun."
+        explanation:
+          de: "Leonardo malte und zeichnete, Michelangelo schuf als Bildhauer den „David“, und Kopernikus erforschte den Himmel."
+          en: 'Leonardo painted and drew, Michelangelo made "David" as a sculptor, and Copernicus studied the sky.'
+        distractors:
+          - de: "Er dachte schon in der Antike, die Erde kreise um die Sonne."
+            en: "Already in antiquity he thought that the Earth circles the Sun."
+          - de: "Er schrieb, der Mensch habe keinen festen Platz in der Welt."
+            en: "He wrote that humans have no fixed place in the world."
+      - type: single-choice
+        id: kopernikus-neu
+        text:
+          de: "Was war am Weltbild des Kopernikus neu in Europa?"
+          en: "What was new in Europe about Copernicus's view of the universe?"
+        options:
+          - text:
+              de: "Er zeigte als Erster, dass die Erde rund wie eine Kugel ist und keine flache Scheibe."
+              en: "He was the first to show that the Earth is round like a ball and not a flat disc."
+            correct: false
+            info:
+              de: "Dass die Erde rund ist, wussten Gelehrte schon seit der Antike."
+              en: "Scholars had known since antiquity that the Earth is round."
+          - text:
+              de: "Er hatte als erster Mensch überhaupt die Idee, dass die Erde um die Sonne kreist."
+              en: "He was the very first person ever to have the idea that the Earth circles the Sun."
+            correct: false
+            info:
+              de: "Schon Aristarch hatte in der Antike daran gedacht."
+              en: "Aristarchus had already thought of it in antiquity."
+          - text:
+              de: "Er rechnete genau durch, wie sich die Erde um die Sonne in der Mitte bewegt."
+              en: "He worked out in detail how the Earth moves around the Sun in the middle."
+            correct: true
+            info:
+              de: "Die Idee war älter. Neu in Europa war die genaue Rechnung."
+              en: "The idea was older. What was new in Europe was the detailed calculation."
+        explanation:
+          de: "Kopernikus setzte die Sonne in die Mitte und rechnete das genau durch."
+          en: "Copernicus put the Sun in the middle and worked it out in detail."
+      - type: multiple-choice
+        id: merkmale
+        text:
+          de: "Was hatte die Arbeit von Leonardo und Kopernikus gemeinsam? Wähle alles, was stimmt."
+          en: "What did the work of Leonardo and Copernicus have in common? Choose everything that is right."
+        options:
+          - text:
+              de: "Beide hielten alles Wissen aus der Antike für falsch und überholt."
+              en: "Both thought all knowledge from antiquity was wrong and out of date."
+            correct: false
+            info:
+              de: "Die Renaissance wollte das Wissen der Antike gerade neu beleben."
+              en: "The Renaissance wanted precisely to revive the knowledge of antiquity."
+          - text:
+              de: "Beide verließen sich nicht einfach auf das, was schon immer galt."
+              en: "Both did not simply rely on what had always been accepted."
+            correct: true
+            info:
+              de: "Neu war gerade, dass man weiterfragte und selbst prüfte."
+              en: "What was new was exactly that people asked further and checked for themselves."
+          - text:
+              de: "Beide wollten vor allem zeigen, dass die Kirche überall unrecht hat."
+              en: "Both wanted above all to show that the church was wrong about everything."
+            correct: false
+            info:
+              de: "Darum ging es ihnen nicht. Sie wollten genau verstehen, wie etwas ist."
+              en: "That was not their aim. They wanted to understand exactly how things are."
+          - text:
+              de: "Beide prüften selbst nach, durch Beobachten oder durch Rechnen."
+              en: "Both checked for themselves, by observing or by calculating."
+            correct: true
+            info:
+              de: "Leonardo beobachtete genau, Kopernikus rechnete nach."
+              en: "Leonardo observed closely, Copernicus did the calculations."
+        explanation:
+          de: "Beide trauten ihren eigenen Augen und ihrem eigenen Verstand. Das war das neue Denken."
+          en: "Both trusted their own eyes and their own minds. That was the new thinking."
+      - type: matching
+        id: weltbilder
+        text:
+          de: "Ordne zu: Welche Erklärung passt?"
+          en: "Match: Which explanation fits?"
+        pairs:
+          - left:
+              de: "Warum viele am alten Weltbild festhielten"
+              en: "Why many held on to the old view of the universe"
+            right:
+              de: "Jeden Tag sieht es so aus, als wandere die Sonne um uns."
+              en: "Every day it looks as if the Sun moves around us."
+          - left:
+              de: "Wie Kopernikus zu seinem Weltbild kam"
+              en: "How Copernicus came to his view of the universe"
+            right:
+              de: "Er wollte den Himmel besser erklären und rechnete nach."
+              en: "He wanted to explain the sky better and did the calculations."
+          - left:
+              de: "Wie Leonardo arbeitete"
+              en: "How Leonardo worked"
+            right:
+              de: "Er sah sich Dinge genau an und zeichnete sie dann."
+              en: "He looked at things closely and then drew them."
+        explanation:
+          de: "Das alte Weltbild passte zu dem, was man jeden Tag sah. Kopernikus und Leonardo prüften genauer."
+          en: "The old view fitted what people saw every day. Copernicus and Leonardo checked more closely."
+        distractors:
+          - de: "Er übernahm alles aus alten Büchern, ohne selbst zu prüfen."
+            en: "He took everything from old books without checking it himself."
+          - de: "Er schuf aus Stein die Statue „David“."
+            en: 'He made the statue "David" out of stone.'
+      - type: single-choice
+        id: kopernikus-absicht
+        text:
+          de: "Warum erklärt Kopernikus im Vorwort, wie er auf seine Idee kam?"
+          en: "Why does Copernicus explain in the preface how he came to his idea?"
+        options:
+          - text:
+              de: "Der Papst und die Gelehrten sollten seine ungewohnte Idee ernst nehmen."
+              en: "The pope and the scholars were to take his unfamiliar idea seriously."
+            correct: true
+            info:
+              de: "Das Vorwort richtete sich an den Papst und an Gelehrte. Sie wollte er überzeugen."
+              en: "The preface was addressed to the pope and scholars. He wanted to convince them."
+          - text:
+              de: "Spätere Menschen sollten erfahren, wie man damals über den Himmel dachte."
+              en: "Later people were to learn how people thought about the sky at that time."
+            correct: false
+            info:
+              de: "Er schrieb für Leser seiner Zeit, vor allem für den Papst und Gelehrte."
+              en: "He wrote for readers of his time, above all for the pope and scholars."
+          - text:
+              de: "Die Gelehrten sollten sehen, dass schon die Antike seine Idee bewiesen hatte."
+              en: "The scholars were to see that antiquity had already proved his idea."
+            correct: false
+            info:
+              de: "In der Antike hatte Aristarch daran gedacht. Das Vorwort erklärt aber den Weg des Kopernikus."
+              en: "Aristarchus had thought of it in antiquity. But the preface explains Copernicus's own path."
+        explanation:
+          de: "Ein Vorwort soll die Leser für das Buch gewinnen. Danach fragt im Quellenkärtchen die Zeile „Warum?“."
+          en: 'A preface is meant to win readers for the book. The row "Why?" on the source card asks about this.'

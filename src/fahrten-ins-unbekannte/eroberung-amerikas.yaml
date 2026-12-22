@@ -1,0 +1,543 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Eroberung Amerikas
+  en: Spanish conquest of the Americas
+description:
+  de: Beschreiben, wie die Spanier die Reiche der Azteken und Inka eroberten und was das für die Menschen dort bedeutete.
+  en: Describe how the Spaniards conquered the Aztec and Inca empires and what this meant for the people there.
+competencies:
+  - eroberung-amerikas
+scope:
+  de: "In Amerika lebten lange vor den Europäern viele Völker, darunter die Azteken mit der Hauptstadt Tenochtitlan und die Inka in den Anden. Unterworfene Völker mussten den Azteken Tribut liefern, die Tlaxcalteken führten seit Langem Krieg gegen sie. Die Eroberer wollten Gold, Land und Ansehen, der König neue Länder, Gold und Silber, die Kirche neue Christen. Cortés kam 1519 mit rund 500 Soldaten, Moctezuma empfing ihn. Die Spanier nahmen Moctezuma gefangen und töteten bei einem Fest viele vornehme Azteken, die Stadt erhob sich und vertrieb sie 1520. Sie kamen mit vielen Verbündeten zurück, Tenochtitlan fiel 1521. Die Pocken, gegen die die Menschen in Amerika keine Abwehr hatten, töteten viele. Pizarro nahm 1532 den Inka-Herrscher Atahualpa gefangen. Folgen waren Tod, Zwangsarbeit, zerstörte Tempel, Gold und Silber für Europa. Las Casas kritisierte das 1542. Quellen: Cortés' Brief an Karl V. von 1520 (Überrest) und der Florentiner Codex, Buch 12 (Tradition)."
+  en: "Long before the Europeans many peoples lived in the Americas, among them the Aztecs with their capital Tenochtitlan and the Incas in the Andes. Subject peoples had to deliver tribute to the Aztecs, the Tlaxcalans had long been at war with them. The conquerors wanted gold, land and rank, the king new lands, gold and silver, the church new Christians. Cortés came in 1519 with about 500 soldiers, Moctezuma received him. The Spaniards took Moctezuma prisoner and killed many Aztec nobles at a festival, the city rose up and drove them out in 1520. They returned with many allies, Tenochtitlan fell in 1521. Smallpox, against which the people of the Americas had no defence, killed many. Pizarro captured the Inca ruler Atahualpa in 1532. The results were death, forced labour, destroyed temples, gold and silver for Europe. Las Casas criticised this in 1542. Sources: Cortés's letter to Charles V of 1520 (remnant) and the Florentine Codex, book 12 (tradition)."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei Reiche, ein Treffen
+      en: Two empires, one meeting
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach Kolumbus kamen Eroberer. Du liest hier auch von Gewalt und Tod.
+
+            Wo lagen die Reiche der Azteken und Inka, und was änderte sich bis 1550? Das zeigt die Karte. Wähle die Zeitpunkte nacheinander: Was kommt neu dazu?
+          en: |
+            After Columbus came conquerors. So on this page you will also read about violence and death.
+
+            Where were the empires of the Aztecs and Incas, and what changed by 1550? The map shows it. Choose the points in time one after another: What is added?
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: welt-gebiete
+          orte:
+            data: welt-orte
+          start: um-1500
+          staende:
+            - id: um-1500
+              name:
+                de: Um 1500
+                en: About 1500
+              gebiete:
+                - azteken
+                - inka
+              orte:
+                - tenochtitlan
+              satz:
+                de: "Um 1500: Das Reich der Azteken liegt in Mexiko, das Reich der Inka in den Anden."
+                en: "About 1500: The Aztec Empire lies in Mexico, the Inca Empire in the Andes."
+              ausschnitt: &id001
+                west: -120
+                ost: -60
+                sued: -40
+                nord: 35
+            - id: eroberung
+              name:
+                de: "1519–1533: Eroberung"
+                en: "1519–1533: Conquest"
+              gebiete:
+                - azteken
+                - inka
+                - route-cortes
+                - route-pizarro
+              orte:
+                - veracruz
+                - tenochtitlan
+                - panama
+                - cajamarca
+              satz:
+                de: 1519 landet Cortés bei Veracruz und zieht nach Tenochtitlan. 1532 zieht Pizarro von Panama nach Cajamarca.
+                en: In 1519 Cortés lands near Veracruz and marches to Tenochtitlan. In 1532 Pizarro marches from Panama to Cajamarca.
+              ausschnitt: *id001
+            - id: um-1550
+              name:
+                de: "Um 1550: Spanische Herrschaft"
+                en: "About 1550: Spanish rule"
+              gebiete:
+                - neuspanien
+                - peru
+              satz:
+                de: "Um 1550: Die Spanier haben Neuspanien (Mexiko) und das Vizekönigreich Peru gegründet: Dort regiert ein Vizekönig als Vertreter des Königs. Ihre Herrschaft reicht vor allem in Städte und Bergbaugebiete."
+                en: "About 1550: The Spaniards have founded New Spain (Mexico) and the Viceroyalty of Peru, where a viceroy rules for the king. Their rule reaches mainly into towns and mining areas."
+              ausschnitt: *id001
+          texte:
+            staende:
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
+            gebiete:
+              de: "Auf der Karte:"
+              en: "On the map:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: Karte von Mittel- und Südamerika mit drei Ständen. Um 1500 das Aztekenreich in Mexiko und das Inkareich in den Anden. 1519 bis 1533 die Wege von Cortés nach Tenochtitlan und von Pizarro nach Cajamarca. Um 1550 Neuspanien und das Vizekönigreich Peru.
+          en: Map of Central and South America with three stages. About 1500 the Aztec Empire in Mexico and the Inca Empire in the Andes. 1519 to 1533 the routes of Cortés to Tenochtitlan and of Pizarro to Cajamarca. About 1550 New Spain and the Viceroyalty of Peru.
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie konnten sie siegen?
+      en: How could they win?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Menschen in Amerika.** Lange vor den Europäern lebten in Amerika viele Völker. Azteken und Inka hatten große Reiche. **Tenochtitlan**, die Hauptstadt der Azteken, hatte einen riesigen Markt. Unterworfene Völker mussten den Azteken **Tribut** liefern, also Abgaben wie Lebensmittel und Stoffe.
+
+            **Was die Spanier wollten.** Die Eroberer hofften auf Gold, Land und Ansehen. Der König wollte neue Länder und brauchte Gold für seine Kriege. Die Kirche wollte, dass die Menschen Christen werden. Diese Ziele erklären das Handeln der Spanier, aber sie entschuldigen es nicht.
+
+            **Vom Empfang zum Krieg.** 1519 kam **Hernán Cortés** mit rund 500 Soldaten. Der Aztekenherrscher **Moctezuma** empfing ihn friedlich. Bald aber nahmen die Spanier ihn gefangen, weil sie über ihn das Reich beherrschen wollten. 1520 töteten sie bei einem Fest viele vornehme Azteken. Deshalb erhoben sich die Menschen in der Stadt und vertrieben die Spanier. Sie wollten ihr Leben, ihre Stadt und ihre Herrschaft verteidigen.
+
+            **Die Verbündeten.** Die Spanier kehrten mit vielen Verbündeten zurück. Die Tlaxcalteken führten schon lange Krieg gegen die Azteken. Andere wollten keinen Tribut mehr liefern. Sie hofften, die Herrschaft der Azteken loszuwerden.
+
+            **Die Pocken.** Die Spanier brachten Krankheiten mit, vor allem die Pocken. Das ist eine ansteckende Krankheit mit Fieber und Bläschen auf der Haut. In Amerika hatte es sie vorher nicht gegeben. Deshalb hatten die Körper der Menschen keine Abwehr gegen sie, und sehr viele starben. 1520 breiteten sich die Pocken in Tenochtitlan aus. Auch Pferde und Feuerwaffen halfen den Spaniern. 1521 fiel Tenochtitlan.
+
+            **Das Reich der Inka.** In den Anden suchten Spanier ebenfalls nach Gold. 1532 nahm **Francisco Pizarro** den Herrscher der Inka, Atahualpa, gefangen. Danach eroberten die Spanier das Inkareich.
+          en: |
+            **The people of the Americas.** Long before the Europeans, many peoples lived in the Americas. The Aztecs and the Incas had large empires. **Tenochtitlan**, the Aztec capital, had a huge market. Subject peoples had to deliver **tribute** to the Aztecs, that is, payments such as food and cloth.
+
+            **What the Spaniards wanted.** The conquerors hoped for gold, land and rank. The king wanted new lands and needed gold for his wars. The church wanted the people to become Christians. These aims explain what the Spaniards did, but they do not excuse it.
+
+            **From welcome to war.** In 1519 **Hernán Cortés** came with about 500 soldiers. The Aztec ruler **Moctezuma** received him peacefully. But soon the Spaniards took him prisoner because they wanted to control the empire through him. In 1520 they killed many Aztec nobles at a festival. So the people of the city rose up and drove the Spaniards out. They wanted to defend their lives, their city and their rule.
+
+            **The allies.** The Spaniards returned with many allies. The Tlaxcalans had long been at war with the Aztecs. Others did not want to deliver tribute any more. They hoped to get rid of Aztec rule.
+
+            **Smallpox.** The Spaniards brought diseases, above all smallpox. It is a catching disease with fever and blisters on the skin. It had not existed in the Americas before. So people's bodies had no defence against it, and very many died. In 1520 smallpox spread in Tenochtitlan. Horses and firearms helped the Spaniards too. In 1521 Tenochtitlan fell.
+
+            **The Inca Empire.** In the Andes, Spaniards were looking for gold too. In 1532 **Francisco Pizarro** captured the ruler of the Incas, Atahualpa. After that the Spaniards conquered the Inca Empire.
+      - type: note
+        title:
+          de: Folgen für die Menschen in Amerika
+          en: Consequences for the people of the Americas
+        blocks:
+          - type: text
+            text:
+              de: |
+                Die Menschen in Amerika zahlten einen hohen Preis. Viele starben an Krankheiten, Gewalt und Zwangsarbeit, also an Arbeit, zu der man sie zwang. Die Spanier zerstörten Tempel, weil alle Christen werden sollten. Gold und Silber brachten sie nach Europa.
+
+                Nicht alle Spanier fanden das richtig. Der Mönch Bartolomé de las Casas hatte die Gewalt selbst gesehen. Er wollte die Menschen schützen und kritisierte die Spanier deshalb schon 1542 scharf.
+              en: |
+                The people of the Americas paid a high price. Many died of diseases, violence and forced labour, that is, work they were made to do. The Spaniards destroyed temples because everyone was to become Christian. They took gold and silver to Europe.
+
+                Not all Spaniards thought this was right. The friar Bartolomé de las Casas had seen the violence himself. He wanted to protect the people and therefore criticised the Spaniards sharply as early as 1542.
+  - type: section
+    id: quelle
+    title:
+      de: Zwei Sichten
+      en: Two views
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie erlebten beide Seiten die Begegnung?
+
+            Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+
+            **Citlali** (Marktfrau in Tenochtitlan, erfunden): „Fremde mit Pferden sind in der Stadt. Unser Herrscher hat sie empfangen. Niemand weiß, was sie wollen.“
+          en: |
+            How did both sides experience the meeting?
+
+            The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
+
+            **Citlali** (a market woman in Tenochtitlan, invented): "Strangers with horses are in the city. Our ruler has received them. Nobody knows what they want."
+      - type: quote
+        text:
+          de: „Der Marktplatz ist doppelt so groß wie der von Salamanca. Jeden Tag sind dort mehr als sechzigtausend Menschen, die kaufen und verkaufen.“
+          en: '"The market square is twice as big as that of Salamanca. Every day more than sixty thousand people are there buying and selling."'
+        origin:
+          author:
+            de: Hernán Cortés (echt)
+            en: Hernán Cortés (real)
+          work:
+            de: Zweiter Brief an Karl V.
+            en: Second letter to Charles V
+          year: 1520
+        source:
+          de: eigene Übertragung ins Deutsche, sinngemäß und gekürzt
+          en: own rendering in English, freely translated and shortened
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Cortés’ Brief
+          en: Source card for Cortés's letter
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Brief über Tenochtitlan und ihren Markt
+              en: Letter about Tenochtitlan and its market
+          - - de: Wer?
+              en: Who?
+            - de: Hernán Cortés, spanischer Eroberer
+              en: Hernán Cortés, Spanish conqueror
+          - - de: Wann?
+              en: When?
+            - de: "1520"
+              en: "1520"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Kaiser Karl V., den König von Spanien
+              en: For Emperor Charles V, the king of Spain
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte sein Vorgehen rechtfertigen.
+              en: He wanted to justify his actions.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: ein Brief an den König"
+              en: "Remnant: a letter to the king"
+      - type: text
+        text:
+          de: |
+            **Nacherzählung nach dem Florentiner Codex, Buch 12.** Ein Codex ist ein altes, von Hand geschriebenes Buch. Dieser heißt so, weil er in Florenz in Italien liegt. Azteken erzählten darin auf Nahuatl, ihrer Sprache. Eine Stelle in unseren Worten:
+
+            Als die Spanier das Gold bekamen, freuten sie sich sehr. Sie griffen danach, als hätten sie Hunger auf Gold.
+          en: |
+            **Retelling after the Florentine Codex, book 12.** A codex is an old book written by hand. This one is called “Florentine” because it is kept in Florence in Italy. In it Aztecs told their story in Nahuatl, their language. One passage in our words:
+
+            When the Spaniards were given the gold, they were very glad. They grabbed it as if they were hungry for gold.
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Florentiner Codex
+          en: Source card for the Florentine Codex
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Bericht, wie die Spanier Gold bekamen
+              en: Report on how the Spaniards got gold
+          - - de: Wer?
+              en: Who?
+            - de: Aztekische Zeugen und der spanische Mönch Sahagún
+              en: Aztec witnesses and the Spanish friar Sahagún
+          - - de: Wann?
+              en: When?
+            - de: Etwa 1555 bis 1577, Jahrzehnte später
+              en: About 1555 to 1577, decades later
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Spanier
+              en: For Spaniards
+          - - de: Warum?
+              en: Why?
+            - de: Sahagún wollte die Kultur verstehen, um zu bekehren, also Menschen zu Christen zu machen.
+              en: Sahagún wanted to understand the culture in order to convert people, that is, make them Christians.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: Er sollte Späteren berichten."
+              en: "Tradition: It was meant to tell later people."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: stimmen
+        text:
+          de: Von wem stammen diese Sätze? Ordne zu.
+          en: Whose sentences are these? Match.
+        pairs:
+          - left:
+              de: „Der Marktplatz ist doppelt so groß wie der von Salamanca.“
+              en: '"The market square is twice as big as that of Salamanca."'
+            right:
+              de: Cortés in seinem Brief
+              en: Cortés in his letter
+          - left:
+              de: Sie griffen danach, als hätten sie Hunger auf Gold.
+              en: They grabbed it as if they were hungry for gold.
+            right:
+              de: Nacherzählung nach dem Codex
+              en: Retelling after the Codex
+          - left:
+              de: „Niemand weiß, was sie wollen.“
+              en: '"Nobody knows what they want."'
+            right:
+              de: Citlali, eine erfundene Frau
+              en: Citlali, an invented woman
+        explanation:
+          de: Cortés schrieb an den König, der Codex gibt die Sicht von Azteken wieder, Citlali ist erfunden.
+          en: Cortés wrote to the king, the Codex gives the view of Aztecs, Citlali is invented.
+        distractors:
+          - de: Las Casas in seiner Kritik
+            en: Las Casas in his criticism
+          - de: Moctezuma in einer Rede
+            en: Moctezuma in a speech
+      - type: single-choice
+        id: cortes-warum
+        text:
+          de: Warum schrieb Cortés so ausführlich an den König?
+          en: Why did Cortés write so fully to the king?
+        options:
+          - text:
+              de: "Er wollte den König warnen, damit Spanien die Stadt künftig in Ruhe lässt."
+              en: "He wanted to warn the king so that Spain would leave the city alone."
+            correct: false
+            info:
+              de: "Cortés wollte die Stadt erobern, nicht schützen."
+              en: "Cortés wanted to conquer the city, not protect it."
+          - text:
+              de: "Er wollte späteren Lesern in einer Chronik von seinem Leben erzählen."
+              en: "He wanted to tell later readers about his life in a chronicle."
+            correct: false
+            info:
+              de: "Es ist ein Brief an den König, keine Chronik für Spätere."
+              en: "It is a letter to the king, not a chronicle for later readers."
+          - text:
+              de: "Er wollte über seine Eroberung berichten und sein Vorgehen rechtfertigen."
+              en: "He wanted to report on his conquest and justify what he was doing."
+            correct: true
+            info:
+              de: "Der König sollte sein Vorgehen gutheißen."
+              en: "The king was to approve of his actions."
+        explanation:
+          de: Wer schreibt, will oft etwas erreichen. Deshalb fragt man bei jeder Quelle „Warum?“.
+          en: Writers often want to achieve something. That is why you ask "Why?" about every source.
+      - type: multiple-choice
+        id: siegursachen
+        text:
+          de: Warum konnten rund 500 Spanier das Aztekenreich erobern? Wähle alles, was stimmt.
+          en: Why could about 500 Spaniards conquer the Aztec Empire? Choose everything that is right.
+        options:
+          - text:
+              de: "Andere Völker kämpften gemeinsam mit den Spaniern."
+              en: "Other peoples fought together with the Spaniards."
+            correct: true
+            info:
+              de: "Zum Beispiel die Tlaxcalteken."
+              en: "For example the Tlaxcalans."
+          - text:
+              de: "Die Azteken gaben ihre Stadt ohne Gegenwehr auf."
+              en: "The Aztecs gave up their city without a fight."
+            correct: false
+            info:
+              de: "Sie wehrten sich und vertrieben die Spanier sogar einmal."
+              en: "They defended themselves and even drove the Spaniards out once."
+          - text:
+              de: "Eine für sie neue Krankheit tötete sehr viele Menschen."
+              en: "A disease that was new to them killed very many people."
+            correct: true
+            info:
+              de: "Gegen die Pocken hatten sie keine Abwehr."
+              en: "They had no defence against smallpox."
+          - text:
+              de: "Der König schickte ein riesiges Heer aus Spanien nach."
+              en: "The king sent a huge army from Spain after them."
+            correct: false
+            info:
+              de: "Es waren nur wenige Spanier. Die meisten Kämpfer waren Verbündete."
+              en: "There were only few Spaniards. Most fighters were allies."
+          - text:
+              de: "Die Spanier setzten Pferde und Feuerwaffen im Kampf ein."
+              en: "The Spaniards used horses and firearms in battle."
+            correct: true
+            info:
+              de: "Allein hätte das aber nicht gereicht."
+              en: "But that alone would not have been enough."
+        explanation:
+          de: Verbündete, Krankheiten und Waffen zusammen erklären den Sieg.
+          en: Allies, diseases and weapons together explain the victory.
+      - type: ordering
+        id: verlauf
+        text:
+          de: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: Put the events in the right order, the earliest first.
+        items:
+          - de: Cortés landet bei Veracruz.
+            en: Cortés lands near Veracruz.
+          - de: Die Pocken breiten sich in Tenochtitlan aus.
+            en: Smallpox spreads in Tenochtitlan.
+          - de: Tenochtitlan fällt.
+            en: Tenochtitlan falls.
+          - de: Pizarro nimmt den Inka-Herrscher gefangen.
+            en: Pizarro captures the Inca ruler.
+        explanation:
+          de: Cortés landete 1519, die Pocken kamen 1520, Tenochtitlan fiel 1521, Pizarro handelte 1532.
+          en: Cortés landed in 1519, smallpox came in 1520, Tenochtitlan fell in 1521, Pizarro acted in 1532.
+      - type: single-choice
+        id: quellen-vergleich
+        text:
+          de: Beide Quellen berichten über die Eroberung. Was unterscheidet sie?
+          en: Both sources report on the conquest. What distinguishes them?
+        options:
+          - text:
+              de: "Cortés schrieb sofort an den König, der Codex entstand Jahrzehnte später."
+              en: "Cortés wrote to the king at once, the Codex arose decades later."
+            correct: true
+            info:
+              de: "Beide haben Grenzen: Absicht und zeitlicher Abstand."
+              en: "Both have limits: purpose and time gap."
+          - text:
+              de: "Cortés schrieb erst Jahrzehnte später, die Azteken berichteten sofort."
+              en: "Cortés wrote only decades later, the Aztecs reported at once."
+            correct: false
+            info:
+              de: "Es ist umgekehrt: Der Brief stammt von 1520."
+              en: "It is the other way round: The letter dates from 1520."
+          - text:
+              de: "Cortés berichtet nur Wahres, der Codex enthält vor allem Erfundenes."
+              en: "Cortés reports only the truth, the Codex contains mostly invention."
+            correct: false
+            info:
+              de: "Jede Quelle hat eine Sicht. Man muss beide prüfen."
+              en: "Every source has a point of view. You have to check both."
+        explanation:
+          de: "Quellen vergleichen heißt: Wer schrieb wann für wen, und was fehlt?"
+          en: "Comparing sources means: Who wrote when for whom, and what is missing?"
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer hatte Nutzen von den Fahrten ins Unbekannte, und wer zahlte den Preis?**
+
+            Jetzt urteilst du selbst. Suche zuerst Belege und wähle dann eine Antwort.
+          en: |
+            **Key question: Who gained from the voyages into the unknown, and who paid the price?**
+
+            Now you judge for yourself. First look for evidence, then choose an answer.
+      - type: multiple-choice
+        id: urteil-nutzen
+        text:
+          de: Was belegt, wer Nutzen hatte und wer den Preis zahlte? Wähle alles, was passt.
+          en: What shows who gained and who paid the price? Choose everything that fits.
+        options:
+          - text:
+              de: "Gold und Silber aus Amerika gingen nach Europa."
+              en: "Gold and silver from the Americas went to Europe."
+            correct: true
+            info:
+              de: "Daran verdienten die Herrscher in Europa."
+              en: "The rulers in Europe profited from this."
+          - text:
+              de: "Die Verbündeten erhielten am Ende das Reich der Azteken."
+              en: "In the end the allies received the Aztec Empire."
+            correct: false
+            info:
+              de: "Die Spanier übernahmen die Herrschaft."
+              en: "The Spaniards took over the rule."
+          - text:
+              de: "Viele Menschen in Amerika starben durch Zwangsarbeit."
+              en: "Many people in the Americas died through forced labour."
+            correct: true
+            info:
+              de: "Sie zahlten den Preis."
+              en: "They paid the price."
+          - text:
+              de: "Cortés beschreibt den riesigen Markt von Tenochtitlan."
+              en: "Cortés describes the huge market of Tenochtitlan."
+            correct: false
+            info:
+              de: "Das zeigt den Reichtum der Stadt, aber nicht, wer Nutzen hatte."
+              en: "That shows the wealth of the city, but not who gained."
+        explanation:
+          de: Der Nutzen lag vor allem in Europa, den Preis zahlten die Menschen in Amerika.
+          en: The gain lay mostly in Europe; the price was paid by the people in the Americas.
+      - type: single-choice
+        id: urteil-art2
+        text:
+          de: Welche Antwort auf die Leitfrage passt am besten?
+          en: Which answer to the key question fits best?
+        options:
+          - text:
+              de: "Vor allem die verbündeten Völker gewannen, und die Spanier zahlten den Preis."
+              en: "Mostly the allied peoples gained, and the Spaniards paid the price."
+            correct: false
+            info:
+              de: "Am Ende herrschten die Spanier, auch über die Verbündeten."
+              en: "In the end the Spaniards ruled, over the allies too."
+          - text:
+              de: "Vor allem Herrscher in Europa gewannen, und Menschen in Amerika zahlten den Preis."
+              en: "Mostly rulers in Europe gained, and people in the Americas paid the price."
+            correct: true
+            info:
+              de: "Gold und Silber gingen nach Europa, viele Menschen in Amerika starben."
+              en: "Gold and silver went to Europe, many people in the Americas died."
+          - text:
+              de: "Beide Seiten gewannen durch neue Waren, und den Preis zahlte am Ende niemand."
+              en: "Both sides gained from new goods, and in the end nobody paid the price."
+            correct: false
+            info:
+              de: "Tod und Zwangsarbeit zeigen, dass Menschen in Amerika den Preis zahlten."
+              en: "Death and forced labour show that people in the Americas paid the price."
+        explanation:
+          de: Eine gute Antwort vergleicht die Sichten.
+          en: A good answer compares the views.
+      - type: open-task
+        id: lage-eroberung
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage war, als die Spanier ins Aztekenreich kamen, und was die Spanier und ihre Verbündeten dazu brachte, gegen die Azteken zu kämpfen.
+          en: Describe in your own words what the situation was when the Spaniards came to the Aztec Empire, and what led the Spaniards and their allies to fight against the Aztecs.
+        points:
+          - text:
+              de: Ich beschreibe die Lage, also das große Reich der Azteken, den Tribut und die Feinde der Azteken.
+              en: I describe the situation, that is, the large Aztec Empire, the tribute and the enemies of the Aztecs.
+            source: /fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung
+          - text:
+              de: Ich nenne, was die Spanier wollten, zum Beispiel Gold, Land, Ansehen oder neue Christen.
+              en: I name what the Spaniards wanted, for example gold, land, rank or new Christians.
+            source: /fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung
+          - text:
+              de: Ich erkläre, warum Völker wie die Tlaxcalteken mit den Spaniern kämpften.
+              en: I explain why peoples such as the Tlaxcalans fought alongside the Spaniards.
+            source: /fahrten-ins-unbekannte/eroberung-amerikas/#erklaerung
+          - text:
+              de: Ich verbinde meine Sätze mit Wörtern wie „weil“ oder „deshalb“.
+              en: I link my sentences with words such as "because" or "therefore".
+            kind: form
+        solution:
+          de: |
+            Die Azteken beherrschten ein großes Reich. Unterworfene Völker mussten ihnen Tribut liefern. Die Tlaxcalteken führten schon lange Krieg gegen sie. Die Spanier wollten Gold, Land und Ansehen. Ihr König wollte neue Länder und Gold, und die Kirche wollte neue Christen. Deshalb kämpften die Spanier gegen die Azteken. Ihre Verbündeten kämpften mit, weil sie die Herrschaft der Azteken loswerden wollten.
+          en: |
+            The Aztecs ruled a large empire. Subject peoples had to deliver tribute to them. The Tlaxcalans had long been at war with them. The Spaniards wanted gold, land and rank. Their king wanted new lands and gold, and the church wanted new Christians. Therefore the Spaniards fought against the Aztecs. Their allies joined because they wanted to get rid of Aztec rule.

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap:
+  - geschichte/handel-mit-asien-und-afrika
+scope:
+  de: Die Seite wiederholt, dass Europa im Mittelalter über Handelswege zu Land und zur See mit Asien und Afrika verbunden war. Gewürze und Seide kamen aus Asien über weite Wege und viele Zwischenhändler nach Europa.
+  en: The page repeats that in the Middle Ages Europe was linked to Asia and Africa by trade routes over land and sea. Spices and silk came from Asia to Europe over long routes and through many middlemen.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Du brauchst es für dieses Kapitel, weil die Europäer neue Wege zu den Waren aus Asien suchten.
+
+        **Handelswege nach Asien und Afrika:** Ich kann beschreiben, wie Europa im Mittelalter über Handelswege zu Land und zur See mit Asien und Afrika verbunden war. Beispiel: Gewürze und Seide kamen aus Asien nach Europa. Der Weg war weit, und viele Zwischenhändler handelten mit den Waren.
+      en: |
+        Can you do this already? You need it for this chapter because Europeans looked for new routes to the goods from Asia.
+
+        **Trade routes to Asia and Africa:** I can describe how Europe was linked to Asia and Africa in the Middle Ages by trade routes over land and sea. Example: Spices and silk came from Asia to Europe. The way was long, and many middlemen traded the goods.

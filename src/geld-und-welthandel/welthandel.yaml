@@ -1,0 +1,527 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Entstehung des Welthandels
+  en: Emergence of global trade
+description:
+  de: Erklären, wie nach 1492 Handelswege zwischen Europa, Amerika, Afrika und Asien entstanden und die Welt enger verbanden.
+  en: Explain how after 1492 trade routes arose between Europe, America, Africa and Asia and linked the world more closely.
+competencies:
+  - welthandel
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Handelswege rund um die Welt
+      en: Trade routes around the world
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach den Fahrten über die Ozeane und der Eroberung Amerikas entstand ein Handel rund um die Welt.
+
+            Die Karte beantwortet die Frage: Auf welchen Wegen kamen Waren nach Europa, und wohin wurden Menschen verschleppt, also mit Gewalt weggebracht? Wähle die Zeitpunkte nacheinander: Welche Wege kommen neu dazu?
+          en: |
+            After the voyages across the oceans and the conquest of the Americas, trade around the world arose.
+
+            The map answers the question: By which routes did goods come to Europe, and where were people carried off to, that is, taken away by force? Choose the points in time one after another: Which routes are added?
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: welt-grundkarte
+          gebiete:
+            data: welt-gebiete
+          orte:
+            data: welt-orte
+          start: vor-1492
+          staende:
+            - id: vor-1492
+              name:
+                de: Vor 1492
+                en: Before 1492
+              gebiete:
+                - gewuerzweg
+              orte:
+                - venedig
+                - calicut
+              satz:
+                de: "Vor 1492: Gewürze kommen von Indien vor allem über Land nach Venedig. Viele Zwischenhändler verdienen daran."
+                en: "Before 1492: Spices come from India mainly over land to Venice. Many middlemen earn money from them."
+            - id: um-1600
+              name:
+                de: Um 1600
+                en: About 1600
+              gebiete:
+                - kapweg
+                - silberweg
+                - galeone
+              orte:
+                - lissabon
+                - potosi
+                - manila
+              satz:
+                de: "Um 1600: Gewürze kommen auf dem Seeweg um Afrika. Silber aus Amerika fährt nach Spanien und über Manila nach Asien."
+                en: "About 1600: Spices come by sea round Africa. Silver from the Americas goes to Spain and via Manila to Asia."
+            - id: dreieck
+              name:
+                de: "1500–1900: Dreieckshandel"
+                en: "1500–1900: triangular trade"
+              gebiete:
+                - waren
+                - versklavte
+                - zuckerweg
+              satz:
+                de: "Vom 16. bis zum 19. Jahrhundert, am meisten im 18.: Schiffe bringen Waren nach Westafrika, verschleppen versklavte Menschen nach Amerika und bringen Zucker und Tabak nach Europa."
+                en: "From the 16th to the 19th century, most in the 18th: Ships carry goods to West Africa, transport enslaved people to the Americas and bring sugar and tobacco to Europe."
+          texte:
+            staende:
+              de: Zeitpunkt der Karte
+              en: Point in time of the map
+            gebiete:
+              de: "Auf der Karte:"
+              en: "On the map:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Weltkarte.
+              en: World map.
+        nojs:
+          de: "Weltkarte mit drei Ständen. Vor 1492: Gewürzhandel von Indien über Land nach Venedig. Um 1600: Gewürze um das Kap, Silber aus Amerika nach Spanien, die Manila-Galeone über den Pazifik. Dreieckshandel: Waren von Europa nach Westafrika, versklavte Menschen nach Amerika, Zucker und Tabak nach Europa."
+          en: "World map with three stages. Before 1492: spice trade from India over land to Venice. About 1600: spices round the Cape, silver from the Americas to Spain, the Manila galleon across the Pacific. Triangular trade: goods from Europe to West Africa, enslaved people to the Americas, sugar and tobacco to Europe."
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie die Welt zusammenwuchs
+      en: How the world grew together
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Waren zwischen den Erdteilen.** Nach 1492 gelangten Pflanzen, Tiere und Waren von einem Erdteil zum anderen. Aus Amerika kamen Kartoffeln, Mais, Tomaten, Kakao, Tabak und viel Silber. Die Europäer brachten Pferde, Rinder, Weizen und Zuckerrohr nach Amerika.
+
+            **Silber gegen Seide.** Die Europäer wollten Seide und Porzellan aus China. Dafür brauchten sie Silber, weil man in China damit bezahlte. Das Silber aus Amerika fuhr deshalb nach Spanien, und spanische Schiffe, die Manila-Galeonen, brachten es auch über den Pazifik nach Manila. So kam es nach Asien, und Händler tauschten es gegen Waren aus China. Gewürze holten die Europäer nun auf dem Seeweg. So entstand der **Welthandel**.
+
+            **Zwangsarbeit für das Silber.** Menschen, die schon in Amerika lebten, mussten in den Silberminen Zwangsarbeit leisten, zum Beispiel in Potosí. Die Spanier zwangen sie dazu, weil sie möglichst viel Silber wollten.
+
+            **Versklavt und verschleppt.** Rund 12 Millionen Menschen aus Afrika wurden versklavt und über den Atlantik gebracht. Rund 2 Millionen starben schon auf der Überfahrt, eng zusammengesperrt im Schiff. Wer ankam, musste ohne Lohn und ohne Freiheit arbeiten. Die Versklavten wollten frei sein, und viele wehrten sich oder flohen.
+
+            **Warum geschah das?** In Amerika gab es **Plantagen**, große Felder für nur eine Pflanze, etwa Zucker, Tabak oder Baumwolle. Ihre Besitzer wollten viel verdienen und suchten Arbeitskräfte, die sie nicht bezahlen mussten. Viele Menschen in Amerika waren an Krankheiten und Gewalt gestorben. Deshalb ließen die Besitzer Menschen aus Afrika holen.
+
+            **Der Dreieckshandel.** Schiffe brachten Waren und Waffen aus Europa nach Westafrika. Dort tauschten Europäer sie gegen gefangene Menschen ein. Auch manche afrikanische Herrscher und Händler verkauften Gefangene, weil sie diese Waren und Waffen haben wollten. Die Schiffe verschleppten die Menschen nach Amerika und brachten danach Zucker und Tabak nach Europa. Diesen Weg nennt man **Dreieckshandel**.
+          en: |
+            **Goods between the continents.** After 1492 plants, animals and goods travelled from one continent to another. From America came potatoes, maize, tomatoes, cocoa, tobacco and a lot of silver. The Europeans brought horses, cattle, wheat and sugar cane to America.
+
+            **Silver for silk.** The Europeans wanted silk and porcelain from China. For this they needed silver, because people in China paid with it. So the silver from America went to Spain, and Spanish ships, the Manila galleons, also carried it across the Pacific to Manila. In this way it reached Asia, and traders exchanged it for goods from China. The Europeans now fetched spices by sea. This is how **world trade** came about.
+
+            **Forced labour for silver.** People who already lived in America had to do forced labour in the silver mines, for example in Potosí. The Spaniards forced them to do it because they wanted as much silver as possible.
+
+            **Enslaved and carried away.** About 12 million people from Africa were enslaved and taken across the Atlantic. About 2 million died on the crossing, locked up close together in the ship. Those who arrived had to work without pay and without freedom. The enslaved people wanted to be free, and many resisted or fled.
+
+            **Why did this happen?** In America there were **plantations**, large fields for just one crop, such as sugar, tobacco or cotton. Their owners wanted to earn a lot and looked for workers they did not have to pay. Many people in America had died from diseases and violence. So the owners had people brought from Africa.
+
+            **The triangular trade.** Ships carried goods and weapons from Europe to West Africa. There Europeans exchanged them for captured people. Some African rulers and traders also sold captives because they wanted these goods and weapons. The ships carried the people off to America and afterwards took sugar and tobacco to Europe. This route is called the **triangular trade**.
+      - type: definition
+        term:
+          de: Dreieckshandel
+          en: Triangular trade
+        explanation:
+          de: Der Handel zwischen Europa, Westafrika und Amerika, bei dem versklavte Menschen als Ware behandelt wurden. Das war schweres Unrecht.
+          en: The trade between Europe, West Africa and the Americas in which enslaved people were treated as goods. This was a grave injustice.
+  - type: section
+    id: quelle
+    title:
+      de: Eine Stimme der Betroffenen
+      en: A voice of those affected
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zwei Quellen zeigen, was die verschleppten Menschen erleben mussten. Die erste ist schwer anzusehen: Sie zeigt, wie Menschen in ein Schiff eingepfercht wurden. Sie stammt von Menschen, die den Sklavenhandel beenden wollten.
+
+            Die zweite stammt von Olaudah Equiano. Er hatte die Überfahrt selbst erlebt und schrieb später darüber.
+
+            Das Quellenkärtchen fragt auch: Überrest (entstand für Menschen von damals: Brief, Rechnung) oder Tradition (sollte Späteren berichten: Chronik, Lebensgeschichte)?
+          en: |
+            Two sources show what the abducted people had to live through. The first is hard to look at: it shows how people were packed into a ship. It comes from people who wanted to end the slave trade.
+
+            The second comes from Olaudah Equiano. He had lived through the crossing himself and later wrote about it.
+
+            The source card also asks: remnant (made for people of that time: letter, bill) or tradition (meant to tell later people: chronicle, life story)?
+      - type: figure
+        image: images/brookes-1788.jpg
+        alt:
+          de: Ein Plakat mit dem Grundriss und Schnitt eines Schiffs. Auf dem Deck und im Schiffsraum sind sehr viele kleine Figuren dicht an dicht eingezeichnet.
+          en: A poster with the plan and section of a ship. On the deck and in the hold very many small figures are drawn packed close together.
+        caption:
+          de: Plan des Schiffs „Brookes“, 1788. Gegner des Sklavenhandels in Plymouth ließen ihn drucken. Er sollte zeigen, wie eng die Menschen lagen. Es ist also eine Quelle mit einer Absicht.
+          en: Plan of the ship "Brookes", 1788. Opponents of the slave trade in Plymouth had it printed. It was meant to show how tightly people lay. So it is a source with a purpose.
+        source:
+          de: Library of Congress, über Wikimedia Commons
+          en: Library of Congress, via Wikimedia Commons
+        author: Plymouth-Zweig der Gesellschaft zur Abschaffung des Sklavenhandels
+        licence: gemeinfrei
+      - type: figure
+        image: images/equiano-frontispiz-1789-ausgabe-1794.jpg
+        alt:
+          de: Ein aufgeschlagenes Buch. Links ein ovales Porträt eines Mannes in Rock und Halsbinde, der ein Buch in der Hand hält, rechts ein Titelblatt mit englischem Text.
+          en: An open book. On the left an oval portrait of a man in a coat and neckcloth holding a book in his hand, on the right a title page with English text.
+        caption:
+          de: "Olaudah Equiano: Porträt von 1789 und Titelblatt seiner Lebensgeschichte, hier in der Ausgabe von 1794. Er ließ sich als gebildeter Mann zeigen, damit man ihn ernst nahm."
+          en: "Olaudah Equiano: portrait of 1789 and title page of his life story, here in the edition of 1794. He had himself shown as an educated man so that people would take him seriously."
+        source:
+          de: Library of Congress
+          en: Library of Congress
+        author: Daniel Orme nach William Denton
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: „Der Gestank im Schiffsraum war kaum auszuhalten. Ich war so krank, dass ich nichts essen konnte. Ich wünschte mir zu sterben.“
+          en: '"The stench in the hold was hardly bearable. I was so sick that I could not eat anything. I wished to die."'
+        origin:
+          author:
+            de: Olaudah Equiano (echt)
+            en: Olaudah Equiano (real)
+          work:
+            de: Die interessante Lebensgeschichte
+            en: The Interesting Narrative
+          year: 1789
+        source:
+          de: eigene Übertragung ins Deutsche, sinngemäß und stark gekürzt
+          en: own rendering in English, freely translated and much shortened
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Equianos Bericht
+          en: Source card for Equiano's report
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Bericht über die Überfahrt im Schiffsraum eines Sklavenschiffs
+              en: A report on the crossing in the hold of a slave ship
+          - - de: Wer?
+              en: Who?
+            - de: Olaudah Equiano, nach eigenen Angaben in Westafrika geboren, als Kind versklavt, später frei
+              en: Olaudah Equiano, by his own account born in West Africa, enslaved as a child, later free
+          - - de: Wann?
+              en: When?
+            - de: Erlebt um 1756, aufgeschrieben 1789
+              en: Experienced about 1756, written down in 1789
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Leserinnen und Leser in England
+              en: For readers in England
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte zeigen, was Sklaverei bedeutet, und sie beenden helfen.
+              en: He wanted to show what slavery means and to help end it.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: Die Lebensgeschichte sollte berichten, was er erlebt hatte, auch Späteren."
+              en: "Tradition: The life story was meant to tell what he had lived through, also to later people."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: dreieck
+        text:
+          de: "Bringe die Schritte des Dreieckshandels in die richtige Reihenfolge, beginnend in Europa."
+          en: "Put the steps of the triangular trade in the right order, starting in Europe."
+        items:
+          - de: "Schiffe mit Waren und Waffen an Bord verlassen den Hafen."
+            en: "Ships with goods and weapons on board leave the harbour."
+          - de: "Händler tauschen Waren und Waffen gegen gefangene Menschen."
+            en: "Traders exchange goods and weapons for captured people."
+          - de: "Die gefangenen Menschen werden über den Ozean verschleppt."
+            en: "The captured people are carried across the ocean."
+          - de: "Schiffe bringen Zucker und Tabak zum ersten Hafen zurück."
+            en: "Ships bring sugar and tobacco back to the first harbour."
+        explanation:
+          de: "Der Weg bildet ein Dreieck: von Europa nach Westafrika, von dort nach Amerika und zurück nach Europa."
+          en: "The route forms a triangle: from Europe to West Africa, from there to America and back to Europe."
+      - type: multiple-choice
+        id: aus-amerika
+        text:
+          de: Was kam aus Amerika nach Europa? Wähle alles, was stimmt.
+          en: What came from America to Europe? Choose everything that is right.
+        options:
+          - text:
+              de: Kartoffeln
+              en: Potatoes
+            correct: true
+            info:
+              de: Kartoffeln stammen aus Amerika und wurden in Europa ein wichtiges Essen.
+              en: Potatoes come from America and became an important food in Europe.
+          - text:
+              de: Pferde
+              en: Horses
+            correct: false
+            info:
+              de: Pferde fuhren in die andere Richtung, denn die Spanier brachten sie nach Amerika.
+              en: Horses travelled the other way, because the Spaniards brought them to America.
+          - text:
+              de: Tomaten
+              en: Tomatoes
+            correct: true
+            info:
+              de: Vor 1492 kannte man Tomaten in Europa nicht.
+              en: Before 1492 tomatoes were not known in Europe.
+          - text:
+              de: Kakao
+              en: Cocoa
+            correct: true
+            info:
+              de: Kakao kam aus Amerika. Daraus macht man Schokolade.
+              en: Cocoa came from America. It is used to make chocolate.
+        explanation:
+          de: Kartoffel, Tomate und Kakao kamen aus Amerika.
+          en: Potato, tomato and cocoa came from America.
+      - type: single-choice
+        id: galeone-sinn
+        text:
+          de: "Warum brachten spanische Schiffe Silber aus Amerika bis nach Manila?"
+          en: "Why did Spanish ships carry silver from America as far as Manila?"
+        options:
+          - text:
+              de: "Händler bekamen dort für das Silber Waren aus China, die in Europa begehrt waren."
+              en: "There traders got goods from China for the silver that were sought after in Europe."
+            correct: true
+            info:
+              de: "In China war Silber sehr gefragt. Deshalb bekam man dafür Seide und Porzellan."
+              en: "Silver was in great demand in China. So it could buy silk and porcelain."
+          - text:
+              de: "Händler holten dort für das Silber Kartoffeln und Mais, die es in Europa nicht gab."
+              en: "There traders got potatoes and maize for the silver, which Europe did not have."
+            correct: false
+            info:
+              de: "Kartoffeln und Mais kamen aus Amerika selbst."
+              en: "Potatoes and maize came from America itself."
+          - text:
+              de: "Der König ließ das Silber dort lagern, weil es in Spanien nur noch wenig wert war."
+              en: "The king had the silver stored there because it was worth little in Spain."
+            correct: false
+            info:
+              de: "Das Silber blieb nicht liegen. Händler tauschten es gegen Waren."
+              en: "The silver did not stay there. Traders exchanged it for goods."
+        explanation:
+          de: "Weil Silber in China begehrt war, verband der Silberhandel Amerika, Europa und Asien."
+          en: "Because silver was sought after in China, the silver trade linked America, Europe and Asia."
+      - type: single-choice
+        id: unrecht
+        text:
+          de: "Was unterschied den Dreieckshandel vor allem vom Handel mit Tuch oder Gewürzen?"
+          en: "What above all made the triangular trade different from trade in cloth or spices?"
+        options:
+          - text:
+              de: "Der Gewinn war ungleich verteilt, weil Europäer die Preise allein bestimmen konnten."
+              en: "The profit was unequally shared because Europeans alone could set the prices."
+            correct: false
+            info:
+              de: "Ungleiche Gewinne gibt es auch bei anderem Handel. Hier wurden Menschen verkauft."
+              en: "Unequal profits exist in other trade too. Here people were sold."
+          - text:
+              de: "Die Fahrten waren gefährlich, weil Schiffe und Waren oft im Meer verloren gingen."
+              en: "The voyages were dangerous because ships and goods were often lost at sea."
+            correct: false
+            info:
+              de: "Gefährlich waren auch andere Fahrten. Hier wurden Menschen verschleppt."
+              en: "Other voyages were dangerous too. Here people were carried off."
+          - text:
+              de: "Menschen wurden selbst zur Ware und verloren ihre Freiheit und oft ihr Leben."
+              en: "People themselves were made into goods and lost their freedom and often their lives."
+            correct: true
+            info:
+              de: "Menschen sind keine Waren. Deshalb war das schweres Unrecht."
+              en: "People are not goods. That is why this was a grave injustice."
+        explanation:
+          de: "Das Schlimmste ist, dass Menschen zur Ware gemacht wurden und ihre Freiheit verloren."
+          en: "The worst thing is that people were made into goods and lost their freedom."
+  - type: section
+    id: heute
+    title:
+      de: Und heute? Dein Alltag
+      en: And today? Your daily life
+    blocks:
+      - type: text
+        text:
+          de: |
+            Viele Dinge auf deinem Tisch haben eine weite Reise hinter sich, zum Beispiel Schokolade, Tomaten oder Zucker. Heute fragen viele Menschen, ob solche Waren fair hergestellt und gehandelt werden. Sie fragen das, weil am Handel nicht alle gleich viel verdienen.
+          en: |
+            Many things on your table have travelled far, for example chocolate, tomatoes or sugar. Today many people ask whether such goods are made and traded fairly. They ask this because not everyone earns the same from trade.
+      - type: multiple-choice
+        id: heute-bezug
+        text:
+          de: "Was verbindet den Welthandel nach 1492 mit heute? Wähle alles, was stimmt."
+          en: "What links world trade after 1492 with today? Choose everything that is right."
+        options:
+          - text:
+              de: "Waren aus anderen Erdteilen gehören weiterhin zu unserem Alltag."
+              en: "Goods from other continents are still part of our daily life."
+            correct: true
+            info:
+              de: "Waren reisen wie damals, heute aber in viel größeren Mengen."
+              en: "Goods travel as they did then, but today in much larger amounts."
+          - text:
+              de: "Waren aus China bezahlt man auch heute noch vor allem mit Silber."
+              en: "Goods from China are still paid for mainly with silver today."
+            correct: false
+            info:
+              de: "Heute bezahlt man mit Geld, nicht mit Silber aus Amerika."
+              en: "Today people pay with money, not with silver from America."
+          - text:
+              de: "Noch immer verdienen nicht alle Beteiligten gleich viel am Handel."
+              en: "Still not everyone involved earns the same from trade."
+            correct: true
+            info:
+              de: "Deshalb fragt man auch heute, ob ein Handel fair ist."
+              en: "That is why people still ask whether trade is fair."
+          - text:
+              de: "Waren aus Amerika kommen auch heute nur über Spanien nach Europa."
+              en: "Goods from America still reach Europe only by way of Spain."
+            correct: false
+            info:
+              de: "Heute handeln viele Länder direkt miteinander."
+              en: "Today many countries trade directly with each other."
+        explanation:
+          de: "Um 1500 begann der Handel rund um die Welt. Deshalb kommen bis heute viele Dinge in deinem Alltag von weit her."
+          en: "Trade around the world began around 1500. That is why many things in your daily life still come from far away."
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Wie machte Geld Kaufleute mächtig, und wer zahlte den Preis des Welthandels?**
+
+            "
+          en: "**Key question: How did money make merchants powerful, and who paid the price of world trade?**
+
+            "
+      - type: multiple-choice
+        id: urteil-belege3
+        text:
+          de: "Welche Aussagen belegen eine Antwort auf die Leitfrage? Wähle alles, was stimmt."
+          en: "Which statements support an answer to the key question? Choose everything that is right."
+        options:
+          - text:
+              de: "Fugger konnte vom Kaiser mit deutlichen Worten sein Geld fordern."
+              en: "Fugger could demand his money from the emperor in blunt words."
+            correct: true
+            info:
+              de: "Das zeigt, dass Geld ihm Macht gab."
+              en: "This shows that money gave him power."
+          - text:
+              de: "Fugger ließ in Augsburg eine Siedlung für arme Menschen bauen."
+              en: "Fugger had a settlement for poor people built in Augsburg."
+            correct: false
+            info:
+              de: "Das stimmt, sagt aber nichts über Macht oder über den Preis des Welthandels."
+              en: "That is true, but it says nothing about power or the price of world trade."
+          - text:
+              de: "Menschen in Amerika mussten in Silberminen Zwangsarbeit leisten."
+              en: "People in America had to do forced labour in silver mines."
+            correct: true
+            info:
+              de: "Sie zahlten mit für den Gewinn anderer."
+              en: "They were among those who paid for other people's profit."
+          - text:
+              de: "Kartoffeln und Tomaten kamen aus Amerika auch nach Europa."
+              en: "Potatoes and tomatoes also came from America to Europe."
+            correct: false
+            info:
+              de: "Das stimmt, sagt aber nicht, wer Macht bekam oder den Preis zahlte."
+              en: "That is true, but it does not say who gained power or paid the price."
+          - text:
+              de: "Rund 12 Millionen Menschen wurden aus Afrika verschleppt."
+              en: "About 12 million people were carried off from Africa."
+            correct: true
+            info:
+              de: "Sie verloren ihre Freiheit und oft ihr Leben."
+              en: "They lost their freedom and often their lives."
+        explanation:
+          de: "Gewinn und Leid waren sehr ungleich verteilt."
+          en: "Profit and suffering were very unequally shared."
+      - type: single-choice
+        id: urteil-art3
+        text:
+          de: "Welche Antwort auf die Leitfrage passt am besten?"
+          en: "Which answer to the key question fits best?"
+        options:
+          - text:
+              de: "Kaufleute wurden mächtig, weil Herrscher ihr Geld brauchten. Den Preis zahlten vor allem die Herrscher mit Zinsen."
+              en: "Merchants became powerful because rulers needed their money. Above all the rulers paid the price, with interest."
+            correct: false
+            info:
+              de: "Zinsen kosteten die Herrscher Geld. Versklavte verloren aber Freiheit und Leben."
+              en: "Interest cost the rulers money. But enslaved people lost freedom and life."
+          - text:
+              de: "Kaufleute wurden mächtig, weil Herrscher ihr Geld brauchten. Den Preis zahlten vor allem Versklavte und Menschen in Amerika."
+              en: "Merchants became powerful because rulers needed their money. Above all enslaved people and people in America paid the price."
+            correct: true
+            info:
+              de: "Diese Antwort sagt, wie Kaufleute mächtig wurden und wer dafür zahlte."
+              en: "This answer says how merchants became powerful and who paid for it."
+          - text:
+              de: "Kaufleute wurden mächtig, weil sie selbst Länder eroberten. Den Preis zahlten vor allem Versklavte und Menschen in Amerika."
+              en: "Merchants became powerful because they conquered countries themselves. Above all enslaved people and people in America paid the price."
+            correct: false
+            info:
+              de: "Fugger eroberte keine Länder. Seine Macht kam vom Geld."
+              en: "Fugger conquered no countries. His power came from money."
+        explanation:
+          de: "Eine gute Antwort erklärt beides, die Macht durch Geld und den Preis, den andere zahlten."
+          en: "A good answer explains both, the power through money and the price that others paid."
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: |
+            Beschreibe in eigenen Worten, in welcher Lage die versklavten Menschen im Dreieckshandel waren. Erkläre dann, was die Europäer dazu brachte, sie zu verschleppen.
+          en: |
+            Describe in your own words the situation of the enslaved people in the triangular trade. Then explain what led Europeans to carry them off.
+        points:
+          - text:
+              de: "Versklavte Menschen wurden verschleppt, verloren ihre Freiheit, mussten ohne Lohn arbeiten, und viele starben."
+              en: "Enslaved people were carried off, lost their freedom, had to work without pay, and many died."
+            source: /geld-und-welthandel/welthandel/#erklaerung
+          - text:
+              de: "Europäer wollten an Zucker, Tabak und Baumwolle viel verdienen und suchten dafür Arbeitskräfte, die sie nicht bezahlen mussten."
+              en: "Europeans wanted to earn a lot from sugar, tobacco and cotton and looked for workers they did not have to pay."
+            source: /geld-und-welthandel/welthandel/#erklaerung
+          - text:
+              de: "Ganze Sätze, die Gründe nennen (weil …, deshalb …)."
+              en: "Full sentences that give reasons (because …, so …)."
+            kind: form
+        solution:
+          de: |
+            Die versklavten Menschen wurden aus Afrika verschleppt und wie Waren verkauft. Sie verloren ihre Freiheit und mussten ohne Lohn arbeiten. Viele starben schon auf der Überfahrt.
+
+            Die Europäer verschleppten sie, weil sie mit Zucker, Tabak und Baumwolle viel verdienen wollten. Deshalb suchten sie Arbeitskräfte, die sie nicht bezahlen mussten. Das erklärt ihr Handeln, aber es war schweres Unrecht.
+          en: |
+            The enslaved people were carried off from Africa and sold like goods. They lost their freedom and had to work without pay. Many died already on the crossing.
+
+            The Europeans carried them off because they wanted to earn a lot from sugar, tobacco and cotton. So they looked for workers they did not have to pay. This explains what they did, but it was a grave injustice.
+scope:
+  de: |
+    Die Seite erklärt, wie nach 1492 ein Welthandel entstand. Pflanzen, Tiere und Waren wechselten zwischen den Erdteilen: Kartoffeln, Mais, Tomaten, Kakao, Tabak und Silber kamen aus Amerika, Pferde, Rinder, Weizen und Zuckerrohr dorthin. Silber fuhr mit den Manila-Galeonen nach Asien, weil China es begehrte, und wurde gegen Seide und Porzellan getauscht. Menschen in Amerika mussten in Silberminen wie Potosí Zwangsarbeit leisten. Rund 12 Millionen Menschen aus Afrika wurden versklavt und über den Atlantik gebracht, rund 2 Millionen starben auf der Überfahrt. Plantagenbesitzer wollten an Zucker, Tabak und Baumwolle verdienen und suchten unbezahlte Arbeitskräfte. Im Dreieckshandel gingen Waren und Waffen nach Westafrika, versklavte Menschen nach Amerika, Zucker und Tabak nach Europa; auch manche afrikanische Herrscher und Händler verkauften Gefangene. Das war schweres Unrecht. Quellen sind der Plan der Brookes (1788, von Gegnern des Sklavenhandels) und Olaudah Equianos Lebensgeschichte (1789).
+  en: |
+    The page explains how world trade arose after 1492. Plants, animals and goods moved between the continents: potatoes, maize, tomatoes, cocoa, tobacco and silver came from America, horses, cattle, wheat and sugar cane went there. Silver travelled on the Manila galleons to Asia because China wanted it, and was exchanged for silk and porcelain. People in America had to do forced labour in silver mines such as Potosí. About 12 million people from Africa were enslaved and taken across the Atlantic, about 2 million died on the crossing. Plantation owners wanted to earn from sugar, tobacco and cotton and looked for unpaid workers. In the triangular trade goods and weapons went to West Africa, enslaved people to America, sugar and tobacco to Europe; some African rulers and traders also sold captives. This was a grave injustice. The sources are the plan of the Brookes (1788, by opponents of the slave trade) and Olaudah Equiano's life story (1789).

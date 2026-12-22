@@ -1,0 +1,462 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Renaissance und Humanismus
+  en: Renaissance and humanism
+description:
+  de: Erklären, was Renaissance und Humanismus waren und wie sich dabei das Bild vom Menschen veränderte.
+  en: Explain what the Renaissance and humanism were and how the view of humans changed.
+competencies:
+  - renaissance-und-humanismus
+scope:
+  de: "Die Renaissance begann um 1350 in Italien; das Wort heißt Wiedergeburt, man wollte Kunst und Wissen der Antike neu beleben. Reiche Kaufleute und Bankiers wie die Medici in Florenz, das durch Handel reich war, bezahlten Künstler und Gelehrte und zeigten damit auch Reichtum und Bildung. Humanisten lasen antike Texte in der Originalsprache, glaubten an die Würde des Menschen und wollten Bildung für viele; die meisten blieben gläubig. Pico della Mirandola schrieb 1486, der Mensch habe keinen festen Platz und bestimme selbst, wer er sein will; die Rede ist ein Überrest, weil sie für Gelehrte von damals gedacht war. Die Perspektive lässt Linien auf einen Fluchtpunkt zulaufen, so wirkt ein Bild wie ein Raum (Masaccio, um 1425); im Mittelalter malte man oft Goldgrund und Wichtiges groß."
+  en: "The Renaissance began around 1350 in Italy; the word means rebirth, people wanted to revive the art and knowledge of antiquity. Rich merchants and bankers such as the Medici in Florence, a city made rich by trade, paid artists and scholars and so also showed their wealth and education. Humanists read ancient texts in the original language, believed in human dignity and wanted education for many; most remained believers. Pico della Mirandola wrote in 1486 that humans have no fixed place and decide for themselves who they want to be; the speech is a remnant because it was meant for scholars of that time. Perspective lets lines run to a vanishing point, so a picture looks like a space (Masaccio, about 1425); in the Middle Ages people often painted gold backgrounds and important things big."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Bild mit Tiefe
+      en: A picture with depth
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Was war um 1500 neu am Denken, und warum konnte es sich so schnell verbreiten?**
+
+            Auf dieser Seite lernst du: Was waren Renaissance und Humanismus, und wie veränderte sich dabei das Bild vom Menschen? Dafür brauchst du, was du über die Antike und den Glauben im Mittelalter weißt.
+
+            Wann war die Renaissance? Das zeigt der Zeitstrahl. Du liest ihn nur, bedienen musst du nichts. Der Balken oben zeigt die großen Zeiten der Geschichte. Beim Zeichen ≈ ist er stark verkürzt. Der dicke Strich darunter zeigt, wann die Renaissance war. Der „Ausschnitt“ vergrößert diese Jahre. Seine Nummern gehören zu den Ereignissen in der Liste.
+          en: |
+            **Key question of this chapter: What was new about thinking around 1500, and why could it spread so fast?**
+
+            On this page you learn: What were the Renaissance and humanism, and how did the view of humans change with them? For this you need what you know about antiquity and about faith in the Middle Ages.
+
+            When was the Renaissance? The timeline shows it. You only read it, there is nothing to operate. The bar at the top shows the great periods of history. At the sign ≈ it is strongly shortened. The thick line below shows when the Renaissance was. The "Close-up" enlarges these years. Its numbers belong to the events in the list.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1350
+            bis: 1550
+            name:
+              de: Renaissance
+              en: Renaissance
+          ereignisse:
+            - name:
+                de: Pico schreibt seine Rede
+                en: Pico writes his speech
+              jahr: 1486
+            - name:
+                de: Masaccio malt Bild B
+                en: Masaccio paints picture B
+              jahr: 1425
+          texte:
+            ausschnitt:
+              de: "Ausschnitt"
+              en: "Close-up"
+            massstab:
+              de: "Maßstab: die großen Epochen"
+              en: "Scale: the great periods"
+            kaestchen:
+              de: " "
+              en: " "
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            satz:
+              de: "Zeitstrahl: Die Renaissance liegt von 1350 bis 1550 am Ende des Mittelalters und am Anfang der Neuzeit."
+              en: "Timeline: The Renaissance lies from 1350 to 1550 at the end of the Middle Ages and the start of modern times."
+        nojs:
+          de: "Zeitstrahl: die Renaissance von 1350 bis 1550. Eingetragen: 1425 Masaccio malt Bild B, 1486 Pico schreibt seine Rede."
+          en: "Timeline: the Renaissance from 1350 to 1550. Marked: 1425 Masaccio paints picture B, 1486 Pico writes his speech."
+      - type: note
+        title:
+          de: "Merke: Perspektive"
+          en: "Remember: perspective"
+        blocks:
+          - type: text
+            text:
+              de: |
+                Bei der Perspektive laufen Linien auf einen Punkt zu, den Fluchtpunkt. Dinge, die weiter hinten sind, malt man kleiner. So wirkt ein flaches Bild wie ein Raum. Im Mittelalter malte man oft anders: mit Gold als Hintergrund, und Wichtiges groß.
+              en: |
+                With perspective, lines run to one point, the vanishing point. Things that are further back are painted smaller. So a flat picture looks like a room. In the Middle Ages people often painted differently: with a gold background and important things big.
+      - type: single-choice
+        id: bild-unterschied
+        text:
+          de: "In Bild B hat der Maler ein Gewölbe gemalt, also eine gebogene Decke. Was wollte er damit erreichen? Vergleiche mit Bild A."
+          en: "In picture B the painter painted a vault, that is, a curved ceiling. What did he want to achieve with it? Compare with picture A."
+        options:
+          - text:
+              de: "Er wollte mit dem Gewölbe zeigen, dass die Heiligen wichtiger sind als alle anderen Menschen."
+              en: "He wanted the vault to show that the holy figures are more important than all other people."
+            correct: false
+            info:
+              de: "Wichtiges zeigte man im Mittelalter durch Größe. Das Gewölbe lässt dagegen einen Raum entstehen."
+              en: "In the Middle Ages importance was shown by size. The vault, however, creates a space."
+          - text:
+              de: "Er wollte den Raum so zeigen, wie ein Mensch ihn mit seinen eigenen Augen sehen würde."
+              en: "He wanted to show the space the way a person would see it with their own eyes."
+            correct: true
+            info:
+              de: "Das ist Perspektive: Linien laufen auf einen Punkt zu. Deshalb wirkt das Bild tief wie ein Raum."
+              en: "That is perspective: lines run to one point. So the picture looks deep like a room."
+          - text:
+              de: "Er wollte ein Bauwerk aus der Antike genau abmalen, damit man es nicht vergessen würde."
+              en: "He wanted to copy a building from antiquity exactly so that it would not be forgotten."
+            correct: false
+            info:
+              de: "Die Renaissance bewunderte die Antike. Hier geht es dem Maler aber um die Tiefe im Bild."
+              en: "The Renaissance admired antiquity. But here the painter is concerned with depth in the picture."
+        explanation:
+          de: "In der Renaissance stand der Mensch mehr im Mittelpunkt. Deshalb malten Künstler den Raum so, wie ein Mensch ihn sieht."
+          en: "In the Renaissance humans stood more at the centre. So artists painted space the way a human sees it."
+        material:
+          - type: figure
+            image: images/madonna-goldgrund-sano-di-pietro-1450.jpg
+            alt:
+              de: Maria im dunkelblauen Mantel hält das Jesuskind im roten Gewand. Hinter ihnen liegt ein reich verzierter goldener Hintergrund, kein Raum.
+              en: Mary in a dark blue cloak holds the child Jesus in a red robe. Behind them is a richly decorated golden background, no space.
+            caption:
+              de: "Bild A: Sano di Pietro, Madonna mit Kind, um 1450, Siena. Der Hintergrund ist aus Gold, man sieht keinen Raum. So malte man im Mittelalter, und dieser Maler tat es noch immer."
+              en: "Picture A: Sano di Pietro, Madonna and Child, about 1450, Siena. The background is gold and there is no space. This is how people painted in the Middle Ages, and this painter still did."
+            source:
+              de: The Metropolitan Museum of Art, Open Access (CC0)
+              en: The Metropolitan Museum of Art, Open Access (CC0)
+            author: Sano di Pietro
+            licence: CC0-1.0
+          - type: figure
+            image: images/masaccio-trinitaet.jpg
+            alt:
+              de: Ein Wandbild in einer Kirche. Unter einem Rundbogen steht ein Gewölbe mit Kassetten, das in die Tiefe führt. Davor sieht man Christus am Kreuz, Maria, Johannes und zwei kniende Stifter.
+              en: A wall painting in a church. Under an arch stands a coffered vault that leads into depth. In front are Christ on the cross, Mary, John and two kneeling donors.
+            caption:
+              de: "Bild B: Masaccio, Die Heilige Dreifaltigkeit, Wandbild in Florenz, um 1425. Das Gewölbe wirkt wie ein echter Raum."
+              en: "Picture B: Masaccio, The Holy Trinity, wall painting in Florence, about 1425. The vault looks like a real space."
+            source:
+              de: Wikimedia Commons, Reproduktion eines gemeinfreien Gemäldes
+              en: Wikimedia Commons, reproduction of a public-domain painting
+            author: Masaccio
+            licence: gemeinfrei
+  - type: section
+    id: erklaerung
+    title:
+      de: Was ist neu?
+      en: What is new?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Renaissance** beginnt um 1350 in Italien. Das Wort heißt „Wiedergeburt“, weil man die Kunst und das Wissen der Antike neu beleben wollte.
+
+            **Das Geld** dafür kam aus Städten wie Florenz, die durch den Handel reich geworden waren. Reiche Kaufleute und Bankiers, zum Beispiel die Familie Medici, bezahlten Künstler und Gelehrte. So konnten sie auch allen zeigen, wie reich und gebildet sie waren. Die Künstler und Gelehrten brauchten dieses Geld, um arbeiten zu können.
+
+            **Die Humanisten** waren Gelehrte, die antike Texte in der Originalsprache lasen. Darin suchten sie Vorbilder und fragten: Was kann der Mensch? Sie glaubten an die Würde des Menschen: Jeder Mensch ist wertvoll und verdient Achtung. Deshalb wollten sie, dass viele sich bilden. Diese Denkweise heißt **Humanismus**.
+
+            **Der Glaube** blieb den meisten Humanisten trotzdem wichtig. Aber der Mensch stand nun mehr im Mittelpunkt als im Mittelalter.
+          en: |
+            **The Renaissance** begins in Italy around 1350. The word means "rebirth" because people wanted to bring the art and knowledge of antiquity back to life.
+
+            **The money** for this came from cities such as Florence, which had become rich through trade. Rich merchants and bankers, for example the Medici family, paid artists and scholars. In this way they could also show everyone how rich and educated they were. The artists and scholars needed this money to be able to work.
+
+            **The humanists** were scholars who read ancient texts in the original language. There they looked for role models and asked: What can humans do? They believed in human dignity: every human is valuable and deserves respect. So they wanted many people to get an education. This way of thinking is called **humanism**.
+
+            **Faith** still mattered to most humanists. But humans now stood more at the centre than in the Middle Ages.
+      - type: definition
+        term:
+          de: Renaissance
+          en: Renaissance
+        explanation:
+          de: "Die Zeit ab etwa 1350, in der man in Italien die Kunst und das Wissen der Antike neu belebte. Das Wort heißt „Wiedergeburt“."
+          en: The time from about 1350 when people in Italy brought the art and knowledge of antiquity back to life. The word means "rebirth".
+      - type: definition
+        term:
+          de: Humanismus
+          en: Humanism
+        explanation:
+          de: "Eine Denkweise, bei der der Mensch, seine Würde und seine Bildung im Mittelpunkt stehen."
+          en: A way of thinking that puts humans, their dignity and their education at the centre.
+      - type: single-choice
+        id: wo-begann
+        text:
+          de: "Warum begann die Renaissance gerade in Städten wie Florenz?"
+          en: "Why did the Renaissance begin in cities such as Florence?"
+        options:
+          - text:
+              de: "Die Bischöfe der Kirche hatten dort allen Künstlern neue Regeln für ihre Bilder gegeben."
+              en: "The bishops of the church had given all artists there new rules for their pictures."
+            correct: false
+            info:
+              de: "Die neuen Ideen kamen von Gelehrten und Künstlern, nicht aus Regeln der Bischöfe."
+              en: "The new ideas came from scholars and artists, not from bishops' rules."
+          - text:
+              de: "Die Humanisten waren dort selbst so reich, dass sie für ihre Arbeit kein Geld brauchten."
+              en: "The humanists there were so rich themselves that they needed no money for their work."
+            correct: false
+            info:
+              de: "Die Künstler und Gelehrten brauchten Geld. Sie bekamen es von reichen Kaufleuten."
+              en: "Artists and scholars needed money. They got it from rich merchants."
+          - text:
+              de: "Reiche Kaufleute und Bankiers konnten dort Künstler und Gelehrte für ihre Arbeit bezahlen."
+              en: "Rich merchants and bankers there could pay artists and scholars for their work."
+            correct: true
+            info:
+              de: "Künstler und Gelehrte brauchten Geld zum Arbeiten. Kaufleute gaben es ihnen."
+              en: "Artists and scholars needed money to work. Merchants gave it to them."
+        explanation:
+          de: "Der Handel machte Städte wie Florenz reich. Mit diesem Geld wurden Künstler und Gelehrte bezahlt."
+          en: "Trade made cities such as Florence rich. This money paid artists and scholars."
+  - type: section
+    id: quelle
+    title:
+      de: Eine Quelle lesen
+      en: Reading a source
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie sah ein Humanist den Menschen? Das zeigt eine berühmte Rede von 1486. Darin spricht Gott zum ersten Menschen. Das Zitat stammt aus dieser Rede.
+          en: |
+            How did a humanist see humans? A famous speech from 1486 shows it. In it God speaks to the first human. The quotation comes from this speech.
+      - type: figure
+        image: images/pico-della-mirandola-stimmer-1589.jpg
+        alt:
+          de: "Ein Holzschnitt im Profil: ein junger Mann mit Mütze und langem lockigem Haar hält ein Buch. Oben steht sein Name auf Latein."
+          en: "A woodcut in profile: a young man with a cap and long curly hair holds a book. His name is written above in Latin."
+        caption:
+          de: Giovanni Pico della Mirandola (1463 bis 1494), Holzschnitt von Tobias Stimmer, 1589. Das Bild entstand erst fast hundert Jahre nach Picos Tod.
+          en: Giovanni Pico della Mirandola (1463 to 1494), woodcut by Tobias Stimmer, 1589. The picture was made nearly a hundred years after Pico's death.
+        source:
+          de: Wellcome Collection (Public Domain Mark)
+          en: Wellcome Collection (Public Domain Mark)
+        author: Tobias Stimmer
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: „Wir haben dir keinen festen Platz gegeben und kein Aussehen, das nur dir gehört. Du sollst selbst bestimmen, wer du sein willst.“
+          en: '"We have given you no fixed place and no appearance that belongs only to you. You shall decide for yourself who you want to be."'
+        origin:
+          author:
+            de: Giovanni Pico della Mirandola
+            en: Giovanni Pico della Mirandola
+          work:
+            de: Rede über die Würde des Menschen
+            en: Oration on the Dignity of Man
+          year: 1486
+        source:
+          de: eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt
+          en: own translation from the Latin, freely translated and shortened
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wer sprach hier, für wen und warum? Diese Fragen beantwortet das Quellenkärtchen. Überrest: entstand für Menschen von damals (Brief, Rechnung). Tradition: sollte Späteren berichten (Chronik, Lebensgeschichte)."
+          en: "Who spoke here, for whom and why? The source card answers these questions. Remnant: made for people of that time (letter, bill). Tradition: meant to tell later people (chronicle, life story)."
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Picos Zitat
+          en: Source card for Pico's quotation
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Eine Stelle aus einer Rede, in der Gott zum ersten Menschen spricht"
+              en: "A passage from a speech in which God speaks to the first human"
+          - - de: Wer?
+              en: Who?
+            - de: Giovanni Pico della Mirandola, italienischer Gelehrter und Humanist
+              en: Giovanni Pico della Mirandola, Italian scholar and humanist
+          - - de: Wann?
+              en: When?
+            - de: "1486"
+              en: "1486"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gelehrte Männer, die darüber streiten sollten
+              en: For learned men who were meant to debate it
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte zeigen, dass der Mensch Würde hat und frei wählen kann.
+              en: He wanted to show that humans have dignity and can choose freely.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: Die Rede war für Gelehrte von damals gedacht."
+              en: "Remnant: The speech was meant for scholars of that time."
+      - type: single-choice
+        id: pico-sinn
+        text:
+          de: "Was folgt aus Picos Zitat für das Leben eines Menschen?"
+          en: "What follows from Pico's quotation for a person's life?"
+        options:
+          - text:
+              de: "Er kann selbst entscheiden, was er lernen und was für ein Mensch er werden will."
+              en: "People can decide for themselves what to learn and what kind of person to become."
+            correct: true
+            info:
+              de: "Laut Zitat hat der Mensch keinen festen Platz. Deshalb wählt er selbst."
+              en: "In the quotation humans have no fixed place. So they choose for themselves."
+          - text:
+              de: "Er hat von Gott eine Würde bekommen und soll deshalb an seinem festen Platz bleiben."
+              en: "People received dignity from God and should therefore stay in their fixed place."
+            correct: false
+            info:
+              de: "So dachte man im Mittelalter. Pico sagt dagegen: Der Mensch hat keinen festen Platz."
+              en: "That is how people thought in the Middle Ages. Pico says instead: Humans have no fixed place."
+          - text:
+              de: "Er soll genau so leben wie die Menschen der Antike, weil sie das beste Vorbild sind."
+              en: "People should live exactly like those of antiquity because they are the best model."
+            correct: false
+            info:
+              de: "Die Antike war vielen ein Vorbild. Im Zitat steht aber: Du sollst selbst bestimmen."
+              en: "Antiquity was a model for many. But the quotation says: You shall decide for yourself."
+        explanation:
+          de: "Das Zitat zeigt das neue Bild vom Menschen: Er ist frei und kann selbst etwas aus sich machen."
+          en: "The quotation shows the new view of humans: They are free and can make something of themselves."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: begriffe
+        text:
+          de: "Ordne jedem Begriff die passende Aussage zu."
+          en: "Match each term with the fitting statement."
+        pairs:
+          - left:
+              de: "Renaissance"
+              en: "Renaissance"
+            right:
+              de: "Was in der Antike gedacht und geschaffen wurde, soll wieder leben."
+              en: "What was thought and made in antiquity should live again."
+          - left:
+              de: "Humanismus"
+              en: "Humanism"
+            right:
+              de: "Weil jeder Mensch Würde hat, soll er sich bilden können."
+              en: "Because every human has dignity, they should be able to get an education."
+          - left:
+              de: "Medici"
+              en: "Medici"
+            right:
+              de: "Geld aus dem Handel macht die Arbeit von Künstlern möglich."
+              en: "Money from trade makes the work of artists possible."
+          - left:
+              de: "Perspektive"
+              en: "Perspective"
+            right:
+              de: "Linien laufen auf einen Punkt zu, so entsteht Tiefe."
+              en: "Lines run to one point, and so depth appears."
+        explanation:
+          de: "Die Renaissance ist eine Zeit, der Humanismus eine Denkweise in dieser Zeit. Die Medici gaben Geld für Kunst. Mit der Perspektive zeigten die Maler Tiefe."
+          en: "The Renaissance is a time, humanism a way of thinking in this time. The Medici gave money for art. With perspective painters showed depth."
+        distractors:
+          - de: "Wichtige Figuren werden größer gemalt als alle anderen."
+            en: "Important figures are painted bigger than all others."
+          - de: "Jeder Mensch bleibt an dem Platz, an dem er geboren ist."
+            en: "Every human stays in the place where they were born."
+      - type: multiple-choice
+        id: renaissance-merkmale
+        text:
+          de: "Was war in der Renaissance neu? Wähle alles, was stimmt."
+          en: "What was new in the Renaissance? Choose everything that is right."
+        options:
+          - text:
+              de: "Gelehrte geben ihren Glauben auf und lesen nur noch antike Texte."
+              en: "Scholars give up their faith and read nothing but ancient texts."
+            correct: false
+            info:
+              de: "Die meisten Humanisten blieben Christen, auch wenn sie neue Fragen stellten."
+              en: "Most humanists stayed Christians even though they asked new questions."
+          - text:
+              de: "Gelehrte suchen in antiken Texten Vorbilder für ihre eigene Zeit."
+              en: "Scholars look in ancient texts for models for their own time."
+            correct: true
+            info:
+              de: "Das ist das Wichtigste an der Renaissance: Man entdeckt die Antike neu."
+              en: "That is the most important thing about the Renaissance: People rediscover antiquity."
+          - text:
+              de: "Maler zeigen Räume so, wie das Auge eines Menschen sie sieht."
+              en: "Painters show spaces the way a human eye sees them."
+            correct: true
+            info:
+              de: "Dafür nutzten sie die Perspektive."
+              en: "For this they used perspective."
+          - text:
+              de: "Maler malen wichtige Personen größer, um ihre Würde zu zeigen."
+              en: "Painters paint important people bigger to show their dignity."
+            correct: false
+            info:
+              de: "So malte man oft im Mittelalter."
+              en: "This is how people often painted in the Middle Ages."
+          - text:
+              de: "Kaufleute bezahlen Kunst und zeigen damit auch ihren Reichtum."
+              en: "Merchants pay for art and so also show their wealth."
+            correct: true
+            info:
+              de: "Zum Beispiel taten das die Medici in Florenz."
+              en: "The Medici in Florence did this, for example."
+        explanation:
+          de: "Neu waren der Blick auf die Antike und auf den Menschen. Kaufleute bezahlten die Künstler, die diesen Blick in Bildern zeigten."
+          en: "New were the view of antiquity and of humans. Merchants paid the artists who showed this view in pictures."
+      - type: single-choice
+        id: nur-kunst
+        text:
+          de: "Warum war den Humanisten Bildung so wichtig?"
+          en: "Why was education so important to the humanists?"
+        options:
+          - text:
+              de: "Sie wollten, dass die Menschen durch Bildung ihren Glauben an Gott nach und nach aufgeben."
+              en: "They wanted people to give up their faith in God bit by bit through education."
+            correct: false
+            info:
+              de: "Die meisten Humanisten blieben gläubig. Sie wollten den Glauben nicht abschaffen."
+              en: "Most humanists remained believers. They did not want to abolish faith."
+          - text:
+              de: "Sie glaubten, dass jeder Mensch eine Würde hat und durch Lernen etwas aus sich machen kann."
+              en: "They believed that every human has dignity and can make something of themselves by learning."
+            correct: true
+            info:
+              de: "Weil sie dem Menschen viel zutrauten, sollte er sich bilden."
+              en: "Because they believed humans capable of much, humans should educate themselves."
+          - text:
+              de: "Sie wollten, dass vor allem Priester die antiken Texte lesen und sie allen anderen erklären."
+              en: "They wanted mainly priests to read the ancient texts and explain them to everyone else."
+            correct: false
+            info:
+              de: "Die Humanisten wollten Bildung für viele, nicht nur für Priester."
+              en: "The humanists wanted education for many, not just for priests."
+        explanation:
+          de: "Die Humanisten fragten neu nach dem Menschen. Trotzdem gaben die meisten ihren Glauben nicht auf."
+          en: "The humanists asked new questions about humans. Still, most did not give up their faith."

@@ -1,0 +1,148 @@
+# Gebiete und Wege der Weltkarte
+# Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2, Projektion der Grundkarte Welt (x = (Länge - -180) * 2.7778, y = (84 - Breite) * 2.2).
+# Gebiete, Wege und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden; Wege als schmale Bänder. Keine Atlanten abgezeichnet.
+- id: alte-welt
+  name: { de: "Alte Welt (Europa, Afrika, Asien)", en: "Old World (Europe, Africa, Asia)" }
+  kuerzel: A
+  muster: 1
+  pfad: M447.2 268.4L447.2 52.8L475.0 39.6L916.7 17.6L916.7 211.2L819.4 211.2L811.1 268.4Z
+  x: 569.4
+  y: 140.8
+- id: amerika-unbekannt
+  name: { de: "Amerika: den meisten Europäern unbekannt", en: "The Americas: unknown to most Europeans" }
+  kuerzel: U
+  muster: 4
+  pfad: M27.8 310.2L27.8 0.0L291.7 0.0L291.7 52.8L375.0 52.8L408.3 70.4L408.3 310.2Z
+  x: 291.7
+  y: 206.8
+- id: amerika-neu
+  name: { de: "Amerika: für Europäer neu", en: "The Americas: new to Europeans" }
+  kuerzel: N
+  muster: 3
+  pfad: M27.8 310.2L27.8 0.0L291.7 0.0L291.7 52.8L375.0 52.8L408.3 70.4L408.3 310.2Z
+  x: 291.7
+  y: 206.8
+- id: kolumbus
+  name: { de: Kolumbus 1492, en: Columbus 1492 }
+  kuerzel: K
+  muster: 2
+  pfad: M478.7 100.3L454.4 119.8L416.5 122.0L360.9 124.2L292.9 128.2L293.3 135.0L361.3 131.0L416.8 128.8L456.7 126.2L482.9 105.6Z
+  x: 375.0
+  y: 114.4
+  meer: true
+- id: da-gama
+  name: { de: da Gama 1497–1499, en: da Gama 1497–1499 }
+  kuerzel: D
+  muster: 5
+  pfad: M471.9 97.4L450.1 121.1L430.0 151.3L441.3 186.0L455.5 219.6L484.0 253.5L513.2 265.1L547.3 267.4L552.1 263.8L579.0 260.6L599.7 244.3L617.1 218.8L615.0 193.7L653.8 177.0L711.3 163.9L709.8 157.3L651.8 170.6L610.0 189.1L610.6 216.8L594.7 239.7L576.5 254.2L550.7 257.2L547.1 260.6L514.6 258.5L488.2 248.1L461.2 216.0L447.6 183.6L436.7 152.3L455.4 125.3L476.9 102.0Z
+  x: 588.9
+  y: 237.6
+  meer: true
+- id: magellan
+  name: { de: Magellan 1519–1522, en: Magellan 1519–1522 }
+  kuerzel: M
+  muster: 6
+  pfad: M480.2 101.1L453.2 120.8L427.7 152.2L413.8 183.0L378.1 233.1L331.1 270.2L305.6 296.9L251.6 269.8L168.0 225.7L84.5 199.2L15.2 170.7L1.5 164.1L-1.5 170.3L12.6 176.9L82.2 205.6L165.3 231.9L248.4 275.8L305.6 303.7L335.6 275.4L383.0 237.7L419.6 186.6L433.4 155.8L457.9 125.6L484.2 106.6ZM1000.4 163.8L902.3 151.9L842.5 159.2L850.5 183.3L842.6 201.8L776.8 230.0L666.2 256.2L556.2 258.5L516.2 226.3L436.6 151.0L484.6 106.3L479.8 101.4L430.0 152.6L511.6 231.3L554.9 265.1L667.1 263.0L778.8 236.4L846.3 207.4L857.3 183.2L845.9 165.1L902.1 158.7L999.6 170.6Z
+  x: 166.7
+  y: 250.8
+  meer: true
+- id: azteken
+  name: { de: Reich der Azteken, en: Aztec Empire }
+  kuerzel: Z
+  muster: 1
+  pfad: M216.7 137.5L238.9 137.5L238.9 151.8L216.7 151.8Z
+  x: 225.0
+  y: 140.8
+- id: inka
+  name: { de: Reich der Inka, en: Inca Empire }
+  kuerzel: I
+  muster: 4
+  pfad: M283.3 182.6L291.7 182.6L305.6 211.2L313.9 233.2L311.1 259.6L302.8 259.6L302.8 233.2L288.9 215.6L275.0 195.8Z
+  x: 300.0
+  y: 215.6
+- id: route-cortes
+  name: { de: Weg von Cortés 1519, en: Route of Cortés 1519 }
+  kuerzel: C
+  muster: 2
+  pfad: M232.9 141.0L229.3 141.4L225.0 140.6L224.4 143.7L229.1 144.6L233.2 144.1Z
+  x: 244.4
+  y: 136.4
+  meer: true
+- id: route-pizarro
+  name: { de: Weg von Pizarro 1532, en: Route of Pizarro 1532 }
+  kuerzel: P
+  muster: 5
+  pfad: M277.6 164.9L275.1 192.6L280.6 201.5L283.3 199.8L278.3 192.4L280.8 165.1Z
+  x: 250.0
+  y: 184.8
+  meer: true
+- id: neuspanien
+  name: { de: Neuspanien, en: New Spain }
+  kuerzel: S
+  muster: 3
+  pfad: M172.2 114.4L230.6 114.4L230.6 132.0L269.4 167.2L244.4 167.2L222.2 149.6L194.4 132.0Z
+  x: 205.6
+  y: 138.6
+- id: peru
+  name: { de: Vizekönigreich Peru, en: Viceroyalty of Peru }
+  kuerzel: V
+  muster: 6
+  pfad: M272.2 162.8L327.8 162.8L327.8 261.8L300.0 261.8L272.2 195.8Z
+  x: 305.6
+  y: 215.6
+- id: gewuerzweg
+  name: { de: Gewürzhandel über Land, en: Overland spice trade }
+  kuerzel: G
+  muster: 1
+  pfad: M712.4 157.2L657.1 122.4L603.8 102.4L570.4 93.5L535.3 81.7L533.1 88.1L568.5 100.1L601.7 108.8L654.0 128.4L708.7 162.9Z
+  x: 633.3
+  y: 114.4
+  meer: true
+- id: silberweg
+  name: { de: Silber aus Amerika, en: Silver from the Americas }
+  kuerzel: B
+  muster: 4
+  pfad: M233.8 145.9L272.8 137.5L361.6 122.2L482.7 106.8L481.8 100.0L360.6 115.4L271.6 130.9L232.3 139.2Z
+  x: 375.0
+  y: 112.2
+  meer: true
+- id: galeone
+  name: { de: Manila-Galeone, en: Manila galleon }
+  kuerzel: L
+  muster: 6
+  pfad: M222.7 144.0L139.0 133.0L55.3 137.4L-0.3 141.8L0.3 148.6L55.8 144.2L138.8 139.8L221.8 150.8ZM999.7 141.8L916.5 148.4L836.1 149.3L836.1 156.1L916.8 155.2L1000.3 148.6Z
+  x: 125.0
+  y: 127.6
+  meer: true
+- id: kapweg
+  name: { de: Gewürze über das Kap, en: Spices round the Cape }
+  kuerzel: W
+  muster: 5
+  pfad: M709.8 157.3L651.8 170.6L610.0 189.1L610.6 216.8L594.7 239.7L576.5 254.2L550.7 257.2L547.1 260.6L514.6 258.5L488.2 248.1L461.2 216.0L447.6 183.6L436.7 152.3L455.4 125.3L476.9 102.0L471.9 97.4L450.1 121.1L430.0 151.3L441.3 186.0L455.5 219.6L484.0 253.5L513.2 265.1L547.3 267.4L552.1 263.8L579.0 260.6L599.7 244.3L617.1 218.8L615.0 193.7L653.8 177.0L711.3 163.9Z
+  x: 588.9
+  y: 237.6
+  meer: true
+- id: waren
+  name: { de: Waren und Waffen, en: Goods and weapons }
+  kuerzel: X
+  muster: 2
+  pfad: M483.5 72.6L446.6 119.3L497.5 173.9L502.5 169.3L453.4 118.3L488.7 77.0Z
+  x: 405.6
+  y: 127.6
+  meer: true
+- id: versklavte
+  name: { de: Versklavte Menschen, en: Enslaved people }
+  kuerzel: Y
+  muster: 6
+  pfad: M499.4 168.3L430.8 181.4L334.2 155.1L332.4 161.7L430.3 188.2L500.6 174.9Z
+  x: 383.3
+  y: 202.4
+  meer: true
+- id: zuckerweg
+  name: { de: Zucker und Tabak, en: Sugar and tobacco }
+  kuerzel: Q
+  muster: 3
+  pfad: M335.8 154.1L376.5 110.9L487.0 82.5L485.3 75.9L373.5 104.7L330.9 149.5Z
+  x: 327.8
+  y: 96.8
+  meer: true
